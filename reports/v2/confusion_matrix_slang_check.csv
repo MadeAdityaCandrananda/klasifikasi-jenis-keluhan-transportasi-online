@@ -1,0 +1,7 @@
+,pred_Aplikasi,pred_Driver,pred_Lainnya,pred_Order,pred_Pembayaran,pred_Promo
+true_Aplikasi,3,0,0,0,0,0
+true_Driver,0,2,0,0,0,1
+true_Lainnya,0,0,2,0,0,1
+true_Order,0,0,0,3,0,0
+true_Pembayaran,0,0,0,0,3,0
+true_Promo,0,0,0,0,0,3

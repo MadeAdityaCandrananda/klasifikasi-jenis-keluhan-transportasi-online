@@ -1,0 +1,26 @@
+{
+  "id2label": {
+    "0": "Aplikasi",
+    "1": "Driver",
+    "2": "Lainnya",
+    "3": "Order",
+    "4": "Pembayaran",
+    "5": "Promo"
+  },
+  "label2id": {
+    "Aplikasi": 0,
+    "Driver": 1,
+    "Lainnya": 2,
+    "Order": 3,
+    "Pembayaran": 4,
+    "Promo": 5
+  },
+  "deskripsi": {
+    "Driver": "Keluhan perilaku/kinerja driver",
+    "Aplikasi": "Bug, crash, error UI/UX aplikasi",
+    "Pembayaran": "Saldo, charge, refund, metode bayar",
+    "Order": "Cancel, lama dapat driver, tracking, sistem order",
+    "Promo": "Kode promo, diskon, cashback, voucher promo",
+    "Lainnya": "CS, privasi, kebijakan, lainnya"
+  }
+}

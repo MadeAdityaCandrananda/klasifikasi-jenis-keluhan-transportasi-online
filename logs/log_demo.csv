@@ -1,0 +1,51 @@
+waktu,request_id,model_version,input_hash,panjang_input,teks_anonim,status,prediksi,confidence,top3,response_ms
+2026-12-20T05:21:34,c78256667d69,v1,182189c1dcbb,29,gk bs bayar pake qris dr kmrn,ok,Pembayaran,0.7959,"[[""Pembayaran"", 0.796], [""Lainnya"", 0.057], [""Promo"", 0.053]]",230.96
+2026-12-20T05:21:35,a019782f50f7,v1,3edd320d8d04,33,drvr nya gk sopan bgt pas nganter,confidence_rendah,Driver,0.4359,"[[""Driver"", 0.436], [""Lainnya"", 0.142], [""Pembayaran"", 0.124]]",121.92
+2026-12-20T05:21:35,53178cd044c1,v1,60947f960dd7,38,apk ny force close mulu tiap mau pesen,tidak_dikenali,Lainnya,0.2522,"[[""Lainnya"", 0.252], [""Pembayaran"", 0.19], [""Promo"", 0.167]]",206.45
+2026-12-20T05:21:35,857e2800bdad,v1,fbeb901cdff1,24,udh 40 mnt gk dpt driver,ok,Driver,0.8113,"[[""Driver"", 0.811], [""Order"", 0.08], [""Aplikasi"", 0.033]]",69.72
+2026-12-20T05:21:35,68cae5c3fd19,v1,f786c9d40439,26,kode promonya gk bs dipake,ok,Promo,0.7097,"[[""Promo"", 0.71], [""Pembayaran"", 0.089], [""Lainnya"", 0.064]]",159.77
+2026-12-20T05:21:35,70907b24904e,v1,e855b44ac3ce,25,cs ny ga bales2 chat saya,confidence_rendah,Lainnya,0.2223,"[[""Lainnya"", 0.222], [""Pembayaran"", 0.202], [""Promo"", 0.181]]",121.11
+2026-12-20T05:21:35,9f3b99f9ef0b,v1,d99b7736960f,32,pengemudi ngebut dan ugal ugalan,tidak_dikenali,Pembayaran,0.2576,"[[""Pembayaran"", 0.258], [""Lainnya"", 0.22], [""Driver"", 0.163]]",187.14
+2026-12-20T05:21:35,cb1c4700cf77,v1,26a8b48a80d9,24,sopir taksinya bau rokok,confidence_rendah,Driver,0.321,"[[""Driver"", 0.321], [""Lainnya"", 0.158], [""Pembayaran"", 0.156]]",3.39
+2026-12-20T05:21:35,de2bae1891a7,v1,79c1b62e44a3,34,aplikasinya sering error pas login,ok,Aplikasi,0.8711,"[[""Aplikasi"", 0.871], [""Pembayaran"", 0.041], [""Order"", 0.032]]",130.22
+2026-12-20T05:21:35,6c18caf91ce6,v1,c048172e9db1,30,orderan ny gk masuk2 ke driver,ok,Order,0.7044,"[[""Order"", 0.704], [""Driver"", 0.189], [""Pembayaran"", 0.036]]",2.92
+2026-12-20T05:21:36,c033411881c6,v1,146ca47535ce,31,voucher diskon ongkir gk muncul,ok,Promo,0.8232,"[[""Promo"", 0.823], [""Pembayaran"", 0.056], [""Lainnya"", 0.043]]",123.85
+2026-12-20T05:21:36,74f6fcde0967,v1,199c1583061c,27,refund blm masuk udh 5 hari,ok,Pembayaran,0.4954,"[[""Pembayaran"", 0.495], [""Promo"", 0.192], [""Lainnya"", 0.102]]",65.67
+2026-12-20T05:21:36,6fd5e0292a86,v1,67d9914ba02d,32,data saya dijual ke pihak ketiga,tidak_dikenali,Order,0.2686,"[[""Order"", 0.269], [""Promo"", 0.197], [""Lainnya"", 0.171]]",5.44
+2026-12-20T05:21:36,b7c3e9dd2ca2,v1,0c0c829e58d7,26,pesanan makanan ga dateng2,tidak_dikenali,Lainnya,0.2175,"[[""Lainnya"", 0.218], [""Order"", 0.209], [""Promo"", 0.188]]",66.03
+2026-12-20T05:21:36,a77c85b7c041,v1,150f968fb8d8,25,app lemot bgt abis update,confidence_rendah,Lainnya,0.2667,"[[""Lainnya"", 0.267], [""Aplikasi"", 0.215], [""Order"", 0.187]]",86.85
+2026-12-20T05:21:36,4b344b5a748a,v1,d78a1b02cbab,23,promo cashback gk cair2,ok,Promo,0.8591,"[[""Promo"", 0.859], [""Lainnya"", 0.036], [""Pembayaran"", 0.03]]",121.72
+2026-12-20T05:21:36,ef6e228cb348,v1,d7366f80e181,27,tarif tiba2 naik tanpa info,confidence_rendah,Driver,0.3636,"[[""Driver"", 0.364], [""Pembayaran"", 0.253], [""Lainnya"", 0.153]]",2.1
+2026-12-20T05:21:36,e5e4bf7f4ca2,v1,ad7577516b6e,31,byr pake kartu kredit gagal trs,ok,Pembayaran,0.5102,"[[""Pembayaran"", 0.51], [""Order"", 0.143], [""Promo"", 0.119]]",5.36
+2026-12-20T05:21:36,5464513659c9,v1,e2dc4a344114,20,ojol nya nyasar mulu,tidak_dikenali,Pembayaran,0.2243,"[[""Pembayaran"", 0.224], [""Driver"", 0.215], [""Lainnya"", 0.211]]",117.92
+2026-12-20T05:21:36,cac794f94038,v1,382e436a62ab,55,driver minta saya bayar tunai padahal sudah pakai gopay,ok,Driver,0.8313,"[[""Driver"", 0.831], [""Pembayaran"", 0.098], [""Promo"", 0.028]]",66.25
+2026-12-20T05:21:36,a4533c3ed125,v1,e3b0c44298fc,0,,kosong,,,[],0.02
+2026-12-20T05:21:36,439bdcbe3f9b,v1,017baecf31b9,10,<ANGKA> !!!,bukan_teks,,,[],0.01
+2026-12-20T05:21:36,6fa6d23c9cfa,v1,2689367b205c,2,ok,terlalu_pendek,,,[],0.01
+2026-12-20T05:21:36,95f41f5c0446,v1,152a64f40ae7,37,makasih ya perjalanan hari ini lancar,confidence_rendah,Pembayaran,0.3595,"[[""Pembayaran"", 0.359], [""Lainnya"", 0.197], [""Promo"", 0.137]]",73.96
+2026-12-20T05:21:36,0a8257182bae,v1,a2e7ff15214c,13,asdfgh qwerty,tidak_dikenali,Lainnya,0.3263,"[[""Lainnya"", 0.326], [""Pembayaran"", 0.214], [""Promo"", 0.133]]",124.98
+2026-12-20T05:21:54,26553743a7d8,v2,182189c1dcbb,29,gk bs bayar pake qris dr kmrn,ok,Pembayaran,0.9121,"[[""Pembayaran"", 0.912], [""Promo"", 0.039], [""Driver"", 0.018]]",119.29
+2026-12-20T05:21:54,deffa535a67c,v2,3edd320d8d04,33,drvr nya gk sopan bgt pas nganter,ok,Driver,0.9148,"[[""Driver"", 0.915], [""Order"", 0.036], [""Promo"", 0.017]]",127.89
+2026-12-20T05:21:54,5cd47a0f948d,v2,60947f960dd7,38,apk ny force close mulu tiap mau pesen,ok,Aplikasi,0.9,"[[""Aplikasi"", 0.9], [""Order"", 0.024], [""Lainnya"", 0.022]]",156.57
+2026-12-20T05:21:54,e9dd4ea03026,v2,fbeb901cdff1,24,udh 40 mnt gk dpt driver,ok,Order,0.9137,"[[""Order"", 0.914], [""Driver"", 0.051], [""Pembayaran"", 0.011]]",56.79
+2026-12-20T05:21:55,7dec0fbf0207,v2,f786c9d40439,26,kode promonya gk bs dipake,ok,Promo,0.9837,"[[""Promo"", 0.984], [""Pembayaran"", 0.007], [""Order"", 0.004]]",103.43
+2026-12-20T05:21:55,a44846031e0c,v2,e855b44ac3ce,25,cs ny ga bales2 chat saya,confidence_rendah,Promo,0.27,"[[""Promo"", 0.27], [""Aplikasi"", 0.178], [""Order"", 0.153]]",55.35
+2026-12-20T05:21:55,d1f32edef19f,v2,d99b7736960f,32,pengemudi ngebut dan ugal ugalan,ok,Driver,0.9122,"[[""Driver"", 0.912], [""Pembayaran"", 0.029], [""Order"", 0.024]]",170.91
+2026-12-20T05:21:55,2f402ddea59e,v2,26a8b48a80d9,24,sopir taksinya bau rokok,ok,Driver,0.9213,"[[""Driver"", 0.921], [""Order"", 0.029], [""Pembayaran"", 0.016]]",2.81
+2026-12-20T05:21:55,46718be235d0,v2,79c1b62e44a3,34,aplikasinya sering error pas login,ok,Aplikasi,0.9785,"[[""Aplikasi"", 0.979], [""Pembayaran"", 0.009], [""Order"", 0.006]]",127.46
+2026-12-20T05:21:55,3b7592f438a3,v2,c048172e9db1,30,orderan ny gk masuk2 ke driver,ok,Order,0.9208,"[[""Order"", 0.921], [""Driver"", 0.062], [""Promo"", 0.007]]",1.46
+2026-12-20T05:21:55,a3246809cc7b,v2,146ca47535ce,31,voucher diskon ongkir gk muncul,ok,Promo,0.9901,"[[""Promo"", 0.99], [""Pembayaran"", 0.004], [""Order"", 0.002]]",125.88
+2026-12-20T05:21:55,415cdae06842,v2,199c1583061c,27,refund blm masuk udh 5 hari,ok,Pembayaran,0.8098,"[[""Pembayaran"", 0.81], [""Promo"", 0.085], [""Lainnya"", 0.04]]",63.7
+2026-12-20T05:21:55,9663e58cb2ac,v2,67d9914ba02d,32,data saya dijual ke pihak ketiga,ok,Lainnya,0.7604,"[[""Lainnya"", 0.76], [""Order"", 0.102], [""Promo"", 0.053]]",5.32
+2026-12-20T05:21:55,36c2e007a6a1,v2,0c0c829e58d7,26,pesanan makanan ga dateng2,ok,Order,0.8162,"[[""Order"", 0.816], [""Lainnya"", 0.074], [""Promo"", 0.044]]",3.89
+2026-12-20T05:21:55,b33078165a02,v2,150f968fb8d8,25,app lemot bgt abis update,ok,Aplikasi,0.9571,"[[""Aplikasi"", 0.957], [""Lainnya"", 0.022], [""Order"", 0.01]]",62.66
+2026-12-20T05:21:55,e5f308d261dc,v2,d78a1b02cbab,23,promo cashback gk cair2,ok,Promo,0.9875,"[[""Promo"", 0.988], [""Lainnya"", 0.003], [""Order"", 0.003]]",57.82
+2026-12-20T05:21:55,4faeabc2a44a,v2,d7366f80e181,27,tarif tiba2 naik tanpa info,ok,Lainnya,0.7291,"[[""Lainnya"", 0.729], [""Driver"", 0.146], [""Pembayaran"", 0.079]]",1.96
+2026-12-20T05:21:55,330b7d0b4ff2,v2,ad7577516b6e,31,byr pake kartu kredit gagal trs,ok,Pembayaran,0.9357,"[[""Pembayaran"", 0.936], [""Promo"", 0.026], [""Driver"", 0.016]]",1.26
+2026-12-20T05:21:55,b236f85a9b19,v2,e2dc4a344114,20,ojol nya nyasar mulu,ok,Driver,0.961,"[[""Driver"", 0.961], [""Pembayaran"", 0.01], [""Aplikasi"", 0.009]]",62.73
+2026-12-20T05:21:55,5c0411866f75,v2,382e436a62ab,55,driver minta saya bayar tunai padahal sudah pakai gopay,ok,Driver,0.9716,"[[""Driver"", 0.972], [""Pembayaran"", 0.022], [""Promo"", 0.003]]",65.64
+2026-12-20T05:21:55,474a182c624e,v2,e3b0c44298fc,0,,kosong,,,[],0.02
+2026-12-20T05:21:55,b6db4fa75b4c,v2,017baecf31b9,10,<ANGKA> !!!,bukan_teks,,,[],0.01
+2026-12-20T05:21:55,689ac1585f14,v2,2689367b205c,2,ok,terlalu_pendek,,,[],0.01
+2026-12-20T05:21:55,8e8f511663cd,v2,152a64f40ae7,37,makasih ya perjalanan hari ini lancar,ok,Pembayaran,0.6163,"[[""Pembayaran"", 0.616], [""Lainnya"", 0.161], [""Driver"", 0.097]]",72.46
+2026-12-20T05:21:56,7376afaddb33,v2,a2e7ff15214c,13,asdfgh qwerty,tidak_dikenali,Lainnya,0.4757,"[[""Lainnya"", 0.476], [""Pembayaran"", 0.215], [""Promo"", 0.092]]",124.66

@@ -1,0 +1,26 @@
+id,teks,label_user,status,prediksi,confidence,benar,response_ms,pesan
+F01,gk bs bayar pake qris dr kmrn,Pembayaran,ok,Pembayaran,0.912,True,119.29,
+F02,drvr nya gk sopan bgt pas nganter,Driver,ok,Driver,0.915,True,127.89,
+F03,apk ny force close mulu tiap mau pesen,Aplikasi,ok,Aplikasi,0.9,True,156.57,
+F04,udh 40 mnt gk dpt driver,Order,ok,Order,0.914,True,56.79,
+F05,kode promonya gk bs dipake,Promo,ok,Promo,0.984,True,103.43,
+F06,cs ny ga bales2 chat saya,Lainnya,confidence_rendah,Promo,0.27,False,55.35,Model kurang yakin (confidence < 0.45). Kemungkinan: Promo atau Aplikasi.
+F07,pengemudi ngebut dan ugal ugalan,Driver,ok,Driver,0.912,True,170.91,
+F08,sopir taksinya bau rokok,Driver,ok,Driver,0.921,True,2.81,
+F09,aplikasinya sering error pas login,Aplikasi,ok,Aplikasi,0.979,True,127.46,
+F10,orderan ny gk masuk2 ke driver,Order,ok,Order,0.921,True,1.46,
+F11,voucher diskon ongkir gk muncul,Promo,ok,Promo,0.99,True,125.88,
+F12,refund blm masuk udh 5 hari,Pembayaran,ok,Pembayaran,0.81,True,63.7,
+F13,data saya dijual ke pihak ketiga,Lainnya,ok,Lainnya,0.76,True,5.32,
+F14,pesanan makanan ga dateng2,Order,ok,Order,0.816,True,3.89,
+F15,app lemot bgt abis update,Aplikasi,ok,Aplikasi,0.957,True,62.66,
+F16,promo cashback gk cair2,Promo,ok,Promo,0.988,True,57.82,
+F17,tarif tiba2 naik tanpa info,Lainnya,ok,Lainnya,0.729,True,1.96,
+F18,byr pake kartu kredit gagal trs,Pembayaran,ok,Pembayaran,0.936,True,1.26,
+F19,ojol nya nyasar mulu,Driver,ok,Driver,0.961,True,62.73,
+F20,driver minta saya bayar tunai padahal sudah pakai gopay,Driver,ok,Driver,0.972,True,65.64,
+F21,,,kosong,,0.0,,0.02,Input kosong. Tuliskan keluhan Anda terlebih dahulu.
+F22,123456 !!!,,bukan_teks,,0.0,,0.01,Input tidak berisi kata. Gunakan kalimat berbahasa Indonesia.
+F23,ok,,terlalu_pendek,,0.0,,0.01,Input terlalu pendek (minimal 5 karakter).
+F24,makasih ya perjalanan hari ini lancar,,ok,Pembayaran,0.616,,72.46,
+F25,asdfgh qwerty,,tidak_dikenali,Lainnya,0.476,,124.66,Tidak ada kata yang dikenali model. Hasil tidak dapat dipercaya; kemungkinan bukan keluhan transportasi online.

@@ -1,0 +1,901 @@
+id,teks,label,rating,aplikasi,tanggal,panjang_karakter
+DRI0070,udah driver bilang location salah terus padahal udah bener tolong dibantu,Driver,3,Maxim,2024-01-21,73
+LAI0077,tolong ada fitur yang dijanjikan tapi belum ada dong,Lainnya,2,Maxim,2024-03-18,52
+APL0081,hai aplikasi lambat banget loading driver frustasi banget,Aplikasi,1,Grab,2024-06-27,57
+ORD0138,lagi sistem order sering error di jam peak,Order,1,Grab,2024-09-27,42
+DRI0039,"lagi driver merokok di dalam mobil, bau banget dong",Driver,1,Maxim,2025-03-24,51
+PRO0131,"tolong kode promo case sensitive, ribet frustasi banget",Promo,3,Gojek,2025-01-17,55
+APL0149,"tolong aplikasi sering crash di hp saya, frustasi frustasi banget",Aplikasi,3,Grab,2025-08-12,65
+DRI0110,baru aja driver gak pakai masker dan kurang ramah dong,Driver,1,Gojek,2024-04-17,54
+DRI0072,barusan driver bilang orderan sepi jadi minta naik tarif banget,Driver,2,Grab,2024-01-30,63
+DRI0086,kenapa drivernya minta tip padahal tarif sudah sesuai apliksi kapan dibenerin,Driver,2,Grab,2025-01-23,77
+DRI0139,"lagi drivernya motornya rusak, banyak getar ya",Driver,3,Gojek,2025-03-01,46
+ORD0083,hari ini order food lama banget sampai kecewa,Order,1,Gojek,2025-04-08,45
+LAI0051,hai cs lambat merespon keluhan saya,Lainnya,3,Gojek,2025-03-23,35
+DRI0120,"barusan driver datang telat banget, lebih dari 20 menit kecewa",Driver,1,Maxim,2025-04-02,62
+PRO0111,baru aja voucher gratis ongkir gak berfungsi,Promo,3,Gojek,2025-01-17,44
+ORD0140,"lama banget dapet drivernya, nunggu 30 menit pls",Order,3,Maxim,2024-10-07,48
+APL0018,kenapa apliksi ga support bahasa Indonesia dengan baik,Aplikasi,1,Grab,2024-12-13,54
+PEM0122,lagi sistem pembayaran sering down banget,Pembayaran,1,Gojek,2024-04-02,41
+PEM0147,"barusan saldo gopay terpotong dua kali, minta refund tolong dibantu",Pembayaran,2,Gojek,2024-02-03,67
+DRI0067,hari ini driver minta dibayar cash padahal pilih gopay kapan dibenerin,Driver,1,Gojek,2024-10-19,70
+APL0061,aplikasi gak bisa refresh lokasi kecewa,Aplikasi,1,Maxim,2024-03-28,39
+PRO0141,udah voucher hangus tanpa pemberitahuan pls,Promo,2,Grab,2024-07-25,43
+PRO0088,hari ini kode referral gak valid terus,Promo,1,Maxim,2024-08-09,38
+PEM0033,tolong gopay saya di-hold tanpa pemberitahuan tolong dibantu,Pembayaran,3,Grab,2025-02-02,60
+ORD0092,udah order dibatalkan sistem tanpa alasan kecewa,Order,1,Grab,2025-07-14,48
+PEM0044,udah kode promo gak terapply di pembayaran nih,Pembayaran,1,Gojek,2025-07-31,46
+DRI0030,"udah driver ugal-ugalan, ngebut di jalanan sempit kapan dibenerin",Driver,1,Grab,2024-06-17,65
+LAI0087,lagi proses verifikasi akun lama dong,Lainnya,1,Gojek,2024-07-26,37
+PRO0058,lagi promo flash sale habis dalam hitungan detik tolong dibantu,Promo,1,Gojek,2025-06-19,63
+ORD0072,"barusan minimal order gak jelas, tiba-tiba naik kapan dibenerin",Order,1,Grab,2025-01-23,63
+APL0110,"aplikasi gak bisa login, minta verifikasi terus kecewa",Aplikasi,3,Gojek,2025-01-24,54
+LAI0006,hai dokumentasi bantuan kurang lengkap kapan dibenerin,Lainnya,3,Grab,2024-10-21,54
+APL0148,aplikasi gak support bahasa Indonesia dengan baik banget,Aplikasi,1,Gojek,2025-07-06,56
+ORD0081,udah order dibatalkan driver setelah lama nunggu,Order,1,Maxim,2024-11-07,48
+PRO0015,voucher hangus tanpa pemberitahuan dong,Promo,2,Gojek,2025-03-21,39
+PRO0075,lagi batas pemakaian promo terlalu ketat,Promo,3,Gojek,2025-07-03,40
+DRI0023,"mohon drivernya motornya rusak, banyak getar",Driver,1,Gojek,2024-03-10,44
+ORD0139,estimasi waktu order gak akurat sama sekali banget,Order,2,Grab,2025-04-25,50
+PEM0131,tolong refund ke rekening lama prosesnya,Pembayaran,3,Grab,2024-10-29,40
+APL0059,aplikasi update malah makin lemot banget,Aplikasi,2,Gojek,2024-03-05,40
+DRI0063,"hai drivernya nya kasar banget, bilang-bilang aneh pas di jalan tolong dibantu",Driver,3,Grab,2025-06-14,78
+APL0089,hari ini fitur chat di apliksi sering error nih,Aplikasi,2,Maxim,2024-04-05,47
+PEM0070,barusan voucher ga bisa dipakai padahal masih valid dong,Pembayaran,1,Gojek,2025-07-09,56
+PRO0144,udah promo cashback gak masuk ke saldo frustasi banget,Promo,1,Maxim,2025-08-02,54
+PRO0052,notifikasi promo spam terus,Promo,1,Grab,2024-04-16,27
+PRO0025,udah cashback promo lama cairnya kecewa,Promo,1,Maxim,2025-04-14,39
+APL0065,"lagi aplikasi sering crash di hp saya, frustasi frustasi banget",Aplikasi,3,Maxim,2025-04-20,63
+ORD0069,lagi gak bisa order karena error lokasi pls,Order,1,Grab,2024-04-05,43
+ORD0044,tlg gagal order karena koneksi apliksi nih,Order,1,Gojek,2025-07-26,42
+LAI0082,hai komplain lewat app ga ditanggapi,Lainnya,1,Gojek,2025-04-01,36
+ORD0003,hai order ga bisa diubah alamat drop,Order,1,Grab,2024-03-16,36
+PEM0052,barusan invoice gak sesuai dengan yang dibayar banget,Pembayaran,3,Gojek,2025-05-27,53
+ORD0099,udah gagal order karena koneksi aplikasi banget,Order,3,Maxim,2024-10-21,47
+APL0130,"aplikasi gak bisa login, minta verifikasi terus nih",Aplikasi,1,Grab,2024-12-03,51
+APL0097,barusan versi terbaru apliksi malah banyak error tolong dibantu,Aplikasi,1,Maxim,2024-12-01,63
+APL0063,baru aja versi terbaru aplikasi malah banyak error,Aplikasi,1,Grab,2024-01-17,50
+DRI0137,kenapa driver ngomel-ngomel karena macet banget,Driver,3,Maxim,2024-07-13,47
+PEM0096,"lagi saldo gopay terpotong dua kali, minta refund pls",Pembayaran,2,Grab,2025-03-06,53
+PEM0002,hari ini ada biaya tambahan yang ga dijelaskan kapan dibenerin,Pembayaran,3,Maxim,2025-01-25,62
+ORD0093,mohon gagal order karena koneksi apliksi banget,Order,3,Maxim,2024-12-19,47
+DRI0044,hari ini driver minta alamat lengkap padahal sudah di maps tlg dibantu,Driver,3,Maxim,2024-06-01,70
+PEM0090,"hai pembayaran cash ditolak driver, harus transfer frustasi banget",Pembayaran,1,Grab,2025-03-26,66
+PRO0139,kenapa promo stack gak bisa digabung kecewa,Promo,1,Maxim,2025-04-19,43
+PEM0148,lagi pembayaran cashless sering bermasalah kecewa,Pembayaran,2,Grab,2024-05-24,49
+APL0058,"hari ini notifikasi order gak masuk, ketinggalan kecewa",Aplikasi,1,Grab,2024-08-31,55
+APL0048,tlg aplikasi force close terus saat pembayaran kecewa,Aplikasi,2,Grab,2024-02-14,53
+PRO0068,kenapa kode promo expired padahal baru didapat tolong dibantu,Promo,1,Grab,2024-09-13,61
+ORD0066,tlg sistem order sering error di jam peak dong,Order,3,Grab,2024-04-13,46
+PEM0028,hai pembayaran qris gagal terus nih,Pembayaran,2,Grab,2025-07-07,35
+PEM0149,mohon tagihan lebih mahal dari yang tertera di aplikasi pls,Pembayaran,1,Grab,2024-12-09,59
+PRO0026,barusan cashback promo lama cairnya,Promo,2,Maxim,2024-08-13,35
+ORD0133,"hai orderan hilang di sistem, gak ada konfirmasi",Order,2,Grab,2025-08-15,48
+LAI0076,barusan ada perubahan tarif mendadak dong,Lainnya,2,Grab,2024-05-13,41
+PEM0014,udah biaya admin aneh muncul tiba-tiba kecewa,Pembayaran,3,Grab,2024-12-11,45
+DRI0136,"kenapa driver ngegas terus, bikin deg-degan",Driver,3,Maxim,2024-02-20,43
+LAI0093,mohon ada fitur yang dijanjikan tapi belum ada dong,Lainnya,3,Grab,2024-01-20,51
+PEM0061,hari ini pembayaran dengan kartu kredit error pls,Pembayaran,2,Grab,2024-04-26,49
+ORD0043,hari ini estimasi waktu order gak akurat sama sekali kapan dibenerin,Order,2,Gojek,2024-11-03,68
+DRI0060,kenapa driver minta tip padahal tarif sudah sesuai aplikasi frustasi banget,Driver,1,Maxim,2024-08-28,75
+PRO0064,barusan cashback promo lama cairnya kapan dibenerin,Promo,1,Gojek,2024-11-24,51
+ORD0075,mohon order history hilang di aplikasi pls,Order,2,Grab,2024-04-07,42
+APL0024,aplikasi hang saat pilih metode bayar banget,Aplikasi,1,Grab,2024-07-28,44
+ORD0086,barusan order cancel tapi saldo tetap terpotong banget,Order,2,Grab,2024-08-08,54
+DRI0066,baru aja driver bilang orderan sepi jadi minta naik tarif ya,Driver,1,Maxim,2024-09-10,60
+LAI0070,udah fitur loyalty point kurang menarik pls,Lainnya,1,Maxim,2024-04-09,43
+LAI0027,tolong fitur baru malah bikin ribet nih,Lainnya,2,Gojek,2025-06-10,39
+PEM0081,"baru aja metode pembayaran error, coba berkali-kali gagal nih",Pembayaran,2,Gojek,2025-08-14,61
+ORD0035,tolong order dibatalkan sistem tanpa alasan kecewa,Order,2,Maxim,2024-11-08,50
+APL0068,baru aja apliksi keluar sendiri tanpa alasan nih,Aplikasi,1,Gojek,2024-12-31,48
+ORD0125,barusan gak bisa order karena error lokasi,Order,2,Maxim,2025-04-17,42
+PEM0046,"baru aja metode pembayaran error, coba berkali-kali gagal nih",Pembayaran,2,Gojek,2025-05-26,61
+ORD0095,baru aja gagal order karena koneksi aplikasi kecewa,Order,2,Grab,2025-06-30,51
+LAI0050,lagi ada isu privasi yang mengkhawatirkan tolong dibantu,Lainnya,3,Gojek,2024-05-08,56
+LAI0059,baru aja cs lambat merespon keluhan saya kapan dibenerin,Lainnya,3,Grab,2024-12-05,56
+LAI0028,hari ini ada perubahan tarif mendadak pls,Lainnya,3,Maxim,2024-10-17,41
+PEM0098,mohon gopay saya di-hold tanpa pemberitahuan,Pembayaran,2,Grab,2025-06-02,44
+DRI0076,udah driver minta dibayar cash padahal pilih gopay nih,Driver,3,Gojek,2025-07-06,54
+APL0046,"tolong notifikasi order ga masuk, ketinggalan dong",Aplikasi,2,Maxim,2025-07-06,50
+PRO0031,"tlg promo area terbatas, ga cover lokasi saya dong",Promo,3,Maxim,2025-05-19,50
+LAI0001,lagi ada bug di fitur chat cs dong,Lainnya,1,Maxim,2024-06-14,34
+ORD0120,udah order dibatalkan driver setelah lama nunggu,Order,1,Maxim,2025-02-04,48
+PEM0105,tlg saldo ovo gak terdeteksi di aplikasi nih,Pembayaran,1,Grab,2024-12-09,44
+ORD0062,hari ini status order stuck di mencari driver nih,Order,2,Maxim,2024-04-17,49
+PEM0038,tolong saldo terpotong tapi orderan ga jalan tolong dibantu,Pembayaran,1,Gojek,2025-05-19,59
+LAI0145,lagi fitur loyalty point kurang menarik dong,Lainnya,1,Gojek,2025-07-18,44
+APL0077,"barusan maps di aplikasi gak akurat, lokasi driver salah ya",Aplikasi,3,Gojek,2024-10-12,59
+PRO0069,hai promo gak bisa dipakai padahal syarat terpenuhi banget,Promo,1,Gojek,2024-02-04,58
+APL0054,hai aplikasi gak bisa refresh lokasi banget,Aplikasi,1,Gojek,2025-02-28,43
+PRO0145,tolong voucher gratis ongkir ga berfungsi ya,Promo,2,Grab,2024-11-11,44
+APL0042,tolong apliksi ga support bahasa Indonesia dengan baik pls,Aplikasi,1,Maxim,2024-11-13,58
+LAI0124,kenapa pelayanan customer service kurang memuaskan tolong dibantu,Lainnya,2,Maxim,2025-07-09,65
+LAI0044,baru aja fitur baru malah bikin ribet frustasi banget,Lainnya,2,Gojek,2024-07-19,53
+LAI0024,ada bug di fitur chat cs kecewa,Lainnya,1,Maxim,2024-04-15,31
+ORD0031,udah orderan masuk tapi driver gak datang dong,Order,2,Gojek,2025-04-01,46
+LAI0084,udah pengalaman overall kurang nyaman kecewa,Lainnya,2,Grab,2025-05-04,44
+ORD0015,hai gak ada driver di area saya padahal jam sepi tolong dibantu,Order,2,Maxim,2025-08-07,63
+LAI0057,kenapa dokumentasi bantuan kurang lengkap kapan dibenerin,Lainnya,2,Gojek,2024-03-31,57
+LAI0135,hai ada perubahan tarif mendadak,Lainnya,2,Grab,2024-12-09,32
+DRI0096,hai driver ngomel-ngomel karena macet,Driver,2,Gojek,2024-12-14,37
+LAI0141,mohon kebijakan perusahaan kurang jelas frustasi banget,Lainnya,1,Grab,2024-05-31,55
+PEM0026,mohon biaya admin aneh muncul tiba-tiba kecewa,Pembayaran,1,Maxim,2024-10-14,46
+APL0144,hai aplikasi lambat banget loading driver ya,Aplikasi,1,Gojek,2024-08-16,44
+APL0060,barusan apliksi makan baterai banyak banget frustasi banget,Aplikasi,1,Grab,2024-05-27,59
+PEM0140,"tlg pembayaran double charge, minta bantuan cs kapan dibenerin",Pembayaran,2,Gojek,2024-08-12,62
+LAI0033,barusan fitur loyalty point kurang menarik ya,Lainnya,3,Gojek,2025-04-24,45
+DRI0078,"barusan drivernya nya kasar banget, bilang-bilang aneh pas di jalan ya",Driver,1,Gojek,2025-07-31,70
+APL0115,"barusan gps di apliksi berantakan, drivernya susah cari kapan dibenerin",Aplikasi,2,Gojek,2024-11-01,71
+LAI0079,kenapa keamanan data pribadi kurang dijaga,Lainnya,1,Grab,2024-09-21,42
+PEM0128,"baru aja metode pembayaran error, coba berkali-kali gagal ya",Pembayaran,1,Gojek,2024-05-05,60
+DRI0141,baru aja driver minta dibayar cash padahal pilih gopay nih,Driver,1,Gojek,2025-04-24,58
+ORD0132,hai batasan order harian gak transparan nih,Order,2,Grab,2024-07-20,43
+PRO0143,baru aja promo minimal order terlalu tinggi pls,Promo,3,Maxim,2025-06-07,47
+PEM0063,"lagi pembayaran cash ditolak drivernya, harus transfer dong",Pembayaran,1,Maxim,2024-05-24,59
+DRI0065,"hari ini driver salah alamat drop off, bikin bingung kecewa",Driver,2,Grab,2025-05-31,59
+LAI0039,hari ini layanan di daerah saya kurang bagus ya,Lainnya,1,Maxim,2024-08-01,47
+APL0141,lagi aplikasi gak bisa refresh lokasi dong,Aplikasi,1,Gojek,2025-04-28,42
+PRO0003,hai batas pemakaian promo terlalu ketat ya,Promo,1,Maxim,2025-06-28,42
+LAI0107,kenapa saran untuk perbaikan sistem banget,Lainnya,2,Gojek,2024-02-14,42
+ORD0036,udah order cancel tapi saldo tetap terpotong tolong dibantu,Order,1,Grab,2025-04-22,59
+APL0085,barusan apliksi ga bisa refresh lokasi dong,Aplikasi,1,Grab,2025-04-05,43
+APL0100,"aplikasi sering crash di hp saya, frustasi nih",Aplikasi,3,Grab,2025-04-26,46
+DRI0049,"udah driver nyasar terus, gak ngerti jalan sama sekali",Driver,2,Grab,2024-12-24,54
+PRO0057,hari ini promo gak berlaku untuk metode bayar tertentu nih,Promo,1,Grab,2024-04-01,58
+PEM0009,baru aja voucher gak bisa dipakai padahal masih valid banget,Pembayaran,2,Maxim,2024-09-02,60
+PRO0109,hai promo yang diiklankan beda dengan realita dong,Promo,1,Grab,2024-07-14,50
+APL0125,kenapa apliksi force close terus saat pembayaran,Aplikasi,1,Grab,2024-12-09,48
+LAI0144,baru aja ada bug di fitur chat cs nih,Lainnya,2,Maxim,2024-05-30,37
+APL0015,udah aplikasi lambat banget loading driver,Aplikasi,1,Maxim,2024-04-16,42
+ORD0063,hai batasan order harian ga transparan nih,Order,1,Grab,2024-07-23,42
+DRI0033,drivernya bilang orderan sepi jadi minta naik tarif pls,Driver,2,Gojek,2025-06-27,55
+DRI0031,"udah driver nya kasar banget, bilang-bilang aneh pas di jalan nih",Driver,1,Maxim,2025-03-09,65
+PRO0073,kenapa promo cashback ga masuk ke saldo kecewa,Promo,1,Maxim,2024-02-13,46
+PEM0104,"pembayaran cash ditolak driver, harus transfer ya",Pembayaran,2,Gojek,2024-09-22,49
+ORD0068,lagi status tracking order gak update tlg dibantu,Order,1,Gojek,2024-01-10,49
+PEM0130,"udah saldo gopay terpotong dua kali, minta refund tolong dibantu",Pembayaran,1,Grab,2024-10-08,64
+DRI0109,tolong driver cancel orderan terus padahal udah nunggu lama kapan dibenerin,Driver,1,Maxim,2024-07-04,75
+DRI0077,mohon driver tiba-tiba cancel tanpa alasan yang jelas dong,Driver,1,Gojek,2024-09-10,58
+PEM0112,saldo terpotong tapi orderan ga jalan tolong dibantu,Pembayaran,1,Grab,2024-11-14,52
+PEM0012,lagi saldo ovo ga terdeteksi di apliksi tolong dibantu,Pembayaran,3,Gojek,2024-05-29,54
+DRI0082,hai driver gak bisa bahasa Indonesia dengan baik kecewa,Driver,2,Gojek,2025-01-14,55
+PEM0021,hai voucher ga bisa dipakai padahal masih valid frustasi bgt,Pembayaran,2,Grab,2024-09-15,60
+PRO0049,lagi diskon 50% gak muncul di aplikasi nih,Promo,2,Grab,2024-10-04,42
+PRO0093,"udah promo area terbatas, gak cover lokasi saya tolong dibantu",Promo,1,Maxim,2025-07-30,62
+PEM0060,hari ini voucher gak bisa dipakai padahal masih valid ya,Pembayaran,1,Maxim,2024-09-25,56
+ORD0037,barusan orderan masuk tapi driver gak datang tlg dibantu,Order,3,Maxim,2025-01-18,56
+ORD0014,udah orderan masuk tapi driver gak datang frustasi banget,Order,2,Grab,2024-08-29,57
+DRI0005,"udah driver nyasar terus, gak ngerti jalan sama sekali dong",Driver,2,Maxim,2025-01-05,59
+DRI0054,udah driver cancel orderan terus padahal udah nunggu lama,Driver,3,Grab,2024-07-20,57
+PRO0134,barusan cashback promo lama cairnya kapan dibenerin,Promo,1,Grab,2025-03-13,51
+ORD0012,mohon order cancel tapi saldo tetap terpotong nih,Order,3,Gojek,2024-04-09,49
+PEM0023,kenapa biaya admin aneh muncul tiba-tiba dong,Pembayaran,1,Grab,2024-04-05,45
+PEM0067,baru aja saldo terpotong tapi orderan gak jalan tolong dibantu,Pembayaran,2,Gojek,2025-05-15,62
+DRI0097,kenapa drivernya cancel orderan terus padahal udah nunggu lama kapan dibenerin,Driver,2,Maxim,2024-03-16,78
+PEM0144,"lagi pembayaran double charge, minta bantuan cs ya",Pembayaran,2,Maxim,2025-05-13,50
+ORD0126,hai gagal order karena koneksi aplikasi nih,Order,1,Grab,2025-08-17,43
+LAI0147,barusan pelayanan customer service kurang memuaskan banget,Lainnya,1,Gojek,2024-07-19,58
+ORD0128,baru aja order food lama banget sampai kapan dibenerin,Order,3,Gojek,2025-08-21,54
+LAI0029,tolong layanan di daerah saya kurang bagus dong,Lainnya,2,Gojek,2025-03-30,47
+DRI0025,"barusan drivernya motornya rusak, banyak getar kapan dibenerin",Driver,2,Gojek,2024-07-13,62
+DRI0084,tolong drivernya minta alamat lengkap padahal sudah di maps tolong dibantu,Driver,3,Maxim,2024-10-03,74
+DRI0010,"udah drivernya motornya kotor dan bau, ga nyaman nih",Driver,2,Gojek,2024-11-18,52
+PEM0034,hai saldo ovo ga terdeteksi di apliksi dong,Pembayaran,1,Gojek,2024-10-03,43
+APL0094,"tolong aplikasi sering crash di hp saya, frustasi kapan dibenerin",Aplikasi,1,Grab,2024-05-27,65
+PRO0078,hari ini cashback promo lama cairnya nih,Promo,2,Maxim,2024-07-10,40
+PEM0006,hai saldo ovo gak terdeteksi di aplikasi frustasi bgt,Pembayaran,1,Maxim,2025-01-21,53
+ORD0141,barusan order cancel tapi saldo tetap terpotong frustasi banget,Order,2,Maxim,2025-01-09,63
+DRI0118,hari ini driver minta alamat lengkap padahal sudah di maps ya,Driver,2,Gojek,2024-05-19,61
+APL0140,"udah aplikasi error terus pas mau order, loading lama nih",Aplikasi,2,Gojek,2024-03-15,57
+PEM0016,baru aja sistem pembayaran sering down ya,Pembayaran,3,Maxim,2024-03-01,41
+DRI0029,hari ini drivernya minta alamat lengkap padahal sudah di maps dong,Driver,1,Gojek,2024-04-05,66
+DRI0055,hai driver gak pakai masker dan kurang ramah pls,Driver,1,Maxim,2024-11-03,48
+PEM0117,tolong pembayaran gagal terus padahal saldo cukup nih,Pembayaran,2,Maxim,2025-02-26,53
+ORD0149,"kenapa orderan cancel otomatis terus, ga ada drivernya dong",Order,2,Gojek,2025-05-08,59
+LAI0100,udah overall service quality menurun ya,Lainnya,1,Gojek,2024-01-08,39
+PEM0068,barusan tagihan lebih mahal dari yang tertera di aplikasi,Pembayaran,1,Gojek,2024-10-08,57
+DRI0081,hai driver bilang location salah terus padahal udah bener kecewa,Driver,1,Maxim,2024-11-04,64
+PRO0029,"lagi kode promo case sensitive, ribet pls",Promo,1,Grab,2024-07-13,41
+PEM0075,tolong sistem pembayaran sering down pls,Pembayaran,2,Maxim,2024-09-30,40
+LAI0112,tolong fitur loyalty point kurang menarik tolong dibantu,Lainnya,1,Grab,2025-01-02,56
+PEM0126,voucher gak bisa dipakai padahal masih valid,Pembayaran,1,Grab,2024-07-21,44
+LAI0037,barusan overall service quality menurun ya,Lainnya,3,Grab,2024-04-19,42
+ORD0119,hai orderan masuk tapi driver gak datang nih,Order,1,Grab,2024-10-15,44
+PRO0097,hari ini promo gak berlaku untuk metode bayar tertentu kecewa,Promo,1,Grab,2025-04-16,61
+APL0136,hai apliksi lambat banget loading drivernya kecewa,Aplikasi,2,Maxim,2024-07-26,50
+PRO0114,"hari ini syarat promo ribet banget, susah dipenuhi frustasi banget",Promo,2,Maxim,2024-05-24,66
+ORD0089,"barusan minimal order gak jelas, tiba-tiba naik kapan dibenerin",Order,1,Gojek,2025-08-15,63
+PEM0057,"hari ini refund lama banget, udah seminggu belum masuk ya",Pembayaran,2,Grab,2024-08-25,57
+LAI0018,tolong ada isu privasi yang mengkhawatirkan kecewa,Lainnya,1,Maxim,2024-11-18,50
+LAI0095,baru aja ada iklan terlalu banyak di apliksi kecewa,Lainnya,1,Grab,2024-04-26,51
+PRO0118,hari ini voucher hangus tanpa pemberitahuan dong,Promo,2,Gojek,2025-06-28,48
+PEM0094,"kenapa saldo gopay terpotong dua kali, minta refund banget",Pembayaran,3,Grab,2025-02-05,58
+ORD0050,hai gak bisa order karena error lokasi kapan dibenerin,Order,1,Gojek,2024-02-29,54
+PEM0065,tolong sistem pembayaran sering down frustasi banget,Pembayaran,1,Grab,2024-11-18,52
+PRO0130,barusan promo yang diiklankan beda dengan realita banget,Promo,1,Gojek,2025-01-02,56
+ORD0032,barusan sistem order sering error di jam peak frustasi bgt,Order,1,Grab,2024-04-02,58
+PEM0109,pembayaran gagal terus padahal saldo cukup banget,Pembayaran,1,Gojek,2024-07-02,49
+ORD0023,kenapa ga bisa order karena error lokasi tolong dibantu,Order,3,Gojek,2025-02-15,55
+APL0142,udah aplikasi hang saat pilih metode bayar ya,Aplikasi,3,Grab,2025-03-06,45
+DRI0007,"kenapa driver ngegas terus, bikin deg-degan kapan dibenerin",Driver,1,Gojek,2024-12-29,59
+ORD0001,"orderan cancel otomatis terus, gak ada driver tolong dibantu",Order,1,Grab,2025-02-27,60
+APL0005,kenapa apliksi force close terus saat pembayaran,Aplikasi,1,Grab,2024-03-06,48
+PEM0051,hai ada biaya tambahan yang ga dijelaskan,Pembayaran,3,Maxim,2025-06-15,41
+PEM0129,refund ke rekening lama prosesnya ya,Pembayaran,3,Grab,2025-02-08,36
+DRI0101,"mohon drivernya nyasar terus, ga ngerti jalan sama sekali bgt",Driver,1,Maxim,2024-06-26,61
+APL0049,mohon aplikasi lambat banget loading driver kapan dibenerin,Aplikasi,2,Maxim,2024-08-27,59
+PRO0013,"udah promo area terbatas, gak cover lokasi saya ya",Promo,3,Grab,2024-08-23,50
+ORD0078,lagi sistem order sering error di jam peak banget,Order,2,Maxim,2024-08-16,49
+LAI0065,baru aja layanan di daerah saya kurang bagus ya,Lainnya,1,Gojek,2024-03-27,47
+PEM0080,baru aja tagihan lebih mahal dari yang tertera di aplikasi pls,Pembayaran,2,Grab,2024-08-11,62
+PEM0000,barusan invoice ga sesuai dengan yang dibayar pls,Pembayaran,3,Gojek,2025-06-17,49
+PEM0116,"udah saldo gopay terpotong dua kali, minta refund nih",Pembayaran,1,Grab,2025-03-05,53
+LAI0128,hai proses verifikasi akun lama kapan dibenerin,Lainnya,3,Maxim,2024-08-02,47
+PEM0019,pembayaran dengan kartu kredit error,Pembayaran,1,Maxim,2025-06-26,36
+DRI0002,hari ini drivernya bilang location salah terus padahal udah bener tolong dibantu,Driver,1,Maxim,2024-06-12,80
+APL0104,udah aplikasi update malah makin lemot pls,Aplikasi,1,Gojek,2024-05-27,42
+ORD0057,lagi sistem order sering error di jam peak banget,Order,2,Gojek,2024-01-20,49
+ORD0049,udah order food lama banget sampai kecewa,Order,1,Maxim,2024-11-19,41
+APL0116,kenapa aplikasi hang saat pilih metode bayar banget,Aplikasi,2,Maxim,2024-12-23,51
+APL0008,baru aja apliksi update malah makin lemot kapan dibenerin,Aplikasi,2,Gojek,2024-05-31,57
+ORD0071,udah sistem order sering error di jam peak ya,Order,1,Gojek,2024-06-12,45
+LAI0086,hari ini ada fitur yang dijanjikan tapi belum ada pls,Lainnya,1,Grab,2024-04-02,53
+ORD0117,baru aja order dibatalkan driver setelah lama nunggu tlg dibantu,Order,3,Maxim,2024-05-01,64
+PEM0032,udah invoice gak sesuai dengan yang dibayar dong,Pembayaran,1,Gojek,2024-03-16,48
+PEM0132,hari ini ada biaya tambahan yang ga dijelaskan kapan dibenerin,Pembayaran,1,Gojek,2025-03-05,62
+PEM0005,hari ini sistem pembayaran sering down ya,Pembayaran,1,Grab,2024-03-21,41
+PEM0136,lagi saldo terpotong tapi orderan gak jalan kecewa,Pembayaran,1,Maxim,2024-09-10,50
+ORD0076,baru aja estimasi waktu order gak akurat sama sekali pls,Order,1,Maxim,2025-07-25,56
+PEM0108,hai gopay saya di-hold tanpa pemberitahuan kecewa,Pembayaran,3,Gojek,2025-06-05,49
+LAI0143,baru aja fitur baru malah bikin ribet pls,Lainnya,2,Grab,2025-06-03,41
+PEM0059,udah ada biaya tambahan yang gak dijelaskan,Pembayaran,3,Maxim,2024-03-05,43
+ORD0135,lagi order dibatalkan sistem tanpa alasan tolong dibantu,Order,3,Gojek,2024-10-24,56
+PRO0055,"lagi promo area terbatas, gak cover lokasi saya kapan dibenerin",Promo,1,Grab,2025-07-15,63
+PRO0059,"kenapa promo area terbatas, gak cover lokasi saya kapan dibenerin",Promo,2,Grab,2025-05-03,65
+APL0062,hai aplikasi lambat banget loading driver frustasi banget,Aplikasi,2,Gojek,2025-07-21,57
+LAI0078,kenapa fitur loyalty point kurang menarik tolong dibantu,Lainnya,1,Gojek,2024-09-20,56
+DRI0079,kenapa drivernya minta alamat lengkap padahal sudah di maps pls,Driver,3,Gojek,2024-04-27,63
+DRI0148,"tolong driver motornya rusak, banyak getar tolong dibantu",Driver,2,Grab,2025-02-21,57
+APL0109,kenapa tampilan aplikasi berantakan di hp saya,Aplikasi,3,Maxim,2025-08-15,46
+ORD0144,hai estimasi waktu order gak akurat sama sekali frustasi banget,Order,1,Grab,2024-06-10,63
+LAI0092,mohon ada iklan terlalu banyak di aplikasi frustasi banget,Lainnya,2,Maxim,2024-06-01,58
+PEM0082,baru aja invoice gak sesuai dengan yang dibayar pls,Pembayaran,1,Maxim,2024-04-11,51
+ORD0033,"udah orderan cancel otomatis terus, ga ada drivernya",Order,1,Maxim,2024-08-14,52
+DRI0133,"hari ini drivernya datang telat banget, lebih dari 20 menit ya",Driver,2,Maxim,2024-11-02,62
+ORD0018,barusan order dibatalkan sistem tanpa alasan nih,Order,1,Grab,2024-03-30,48
+ORD0098,gagal order karena koneksi aplikasi pls,Order,3,Gojek,2025-07-29,39
+ORD0056,hari ini order gak bisa diubah alamat drop kecewa,Order,3,Grab,2024-05-17,49
+PRO0053,tolong batas pemakaian promo terlalu ketat dong,Promo,1,Gojek,2024-08-22,47
+PRO0038,"udah kode promo case sensitive, ribet banget",Promo,1,Grab,2025-02-14,44
+LAI0002,barusan ada bug di fitur chat cs kecewa,Lainnya,2,Grab,2025-08-15,39
+APL0131,barusan tampilan apliksi berantakan di hp saya,Aplikasi,1,Maxim,2024-03-04,46
+PRO0087,lagi kode promo expired padahal baru didapat frustasi banget,Promo,1,Maxim,2024-02-29,60
+PRO0105,mohon diskon promo ga terapply di total bayar tolong dibantu,Promo,1,Gojek,2024-12-10,60
+APL0146,"baru aja apliksi ga bisa login, minta verifikasi terus pls",Aplikasi,3,Gojek,2024-04-25,58
+APL0022,"kenapa maps di aplikasi gak akurat, lokasi driver salah kapan dibenerin",Aplikasi,2,Grab,2025-02-28,71
+LAI0113,lagi ada perubahan tarif mendadak ya,Lainnya,1,Gojek,2024-05-19,36
+ORD0017,"tolong orderan dobel, dua driver datang",Order,2,Maxim,2024-07-25,39
+LAI0062,barusan ada bug di fitur chat cs,Lainnya,2,Grab,2024-03-19,32
+LAI0058,hai ada gangguan server sering frustasi banget,Lainnya,1,Maxim,2024-12-17,46
+DRI0090,"hai drivernya nya kasar banget, bilang-bilang aneh pas di jalan nih",Driver,1,Grab,2025-08-18,67
+LAI0091,baru aja proses verifikasi akun lama,Lainnya,3,Grab,2024-02-13,36
+APL0031,hari ini apliksi update malah makin lemot frustasi banget,Aplikasi,1,Gojek,2024-05-31,57
+LAI0111,baru aja keamanan data pribadi kurang dijaga kecewa,Lainnya,1,Maxim,2024-08-09,51
+LAI0052,tolong keamanan data pribadi kurang dijaga tolong dibantu,Lainnya,3,Maxim,2025-03-11,57
+DRI0069,"mohon driver merokok di dalam mobil, bau banget dong",Driver,2,Gojek,2025-03-01,52
+DRI0131,"tolong drivernya ugal-ugalan, ngebut di jalanan sempit ya",Driver,2,Grab,2024-09-03,57
+ORD0148,order dibatalkan sistem tanpa alasan ya,Order,2,Maxim,2025-07-31,39
+ORD0027,"mohon orderan hilang di sistem, ga ada konfirmasi kapan dibenerin",Order,3,Maxim,2025-05-11,65
+DRI0135,"udah driver chat kasar, gak sopan sama penumpang kecewa",Driver,3,Gojek,2024-10-29,55
+APL0014,aplikasi keluar sendiri tanpa alasan kecewa,Aplikasi,3,Grab,2024-05-05,43
+DRI0028,hari ini drivernya bilang location salah terus padahal udah bener kapan dibenerin,Driver,2,Gojek,2024-09-12,81
+ORD0047,barusan order history hilang di apliksi kecewa,Order,2,Maxim,2024-05-02,46
+APL0043,tlg versi terbaru aplikasi malah banyak error kecewa,Aplikasi,2,Maxim,2025-01-20,52
+PEM0011,baru aja saldo terpotong tapi orderan ga jalan kapan dibenerin,Pembayaran,2,Gojek,2024-11-23,62
+PRO0123,tolong voucher hangus tanpa pemberitahuan dong,Promo,3,Grab,2024-08-20,46
+PRO0040,mohon kode referral gak valid terus frustasi banget,Promo,1,Grab,2024-06-02,51
+ORD0087,"lagi orderan dobel, dua driver datang dong",Order,3,Grab,2024-05-06,42
+DRI0140,tolong driver bilang location salah terus padahal udah bener frustasi banget,Driver,2,Gojek,2024-10-06,76
+APL0023,hari ini fitur chat di aplikasi sering error dong,Aplikasi,3,Maxim,2025-05-13,49
+DRI0006,hai driver bilang location salah terus padahal udah bener,Driver,1,Gojek,2024-08-26,57
+ORD0131,baru aja order gak bisa diubah alamat drop pls,Order,1,Maxim,2024-06-28,46
+PEM0077,"mohon pembayaran cash ditolak driver, harus transfer ya",Pembayaran,3,Grab,2025-02-06,55
+DRI0073,"udah driver motornya kotor dan bau, gak nyaman ya",Driver,2,Gojek,2025-06-30,49
+PRO0018,mohon promo ga bisa dipakai padahal syarat terpenuhi frustasi bgt,Promo,2,Maxim,2025-06-06,65
+PEM0031,"kenapa saldo gopay terpotong dua kali, minta refund kapan dibenerin",Pembayaran,2,Gojek,2025-03-18,67
+LAI0136,lagi ada fitur yang dijanjikan tapi belum ada pls,Lainnya,2,Grab,2025-07-15,49
+DRI0145,mohon driver gak bisa bahasa Indonesia dengan baik dong,Driver,3,Maxim,2024-11-05,55
+APL0084,"hai maps di aplikasi gak akurat, lokasi driver salah nih",Aplikasi,2,Grab,2025-06-22,56
+APL0070,"tolong bug di aplikasi, orderan dobel terus kapan dibenerin",Aplikasi,2,Gojek,2024-09-30,59
+ORD0134,mohon order history hilang di aplikasi,Order,2,Maxim,2025-04-28,38
+LAI0053,baru aja kebijakan perusahaan kurang jelas frustasi banget,Lainnya,2,Gojek,2024-12-29,58
+DRI0132,"tolong driver motornya rusak, banyak getar banget",Driver,1,Grab,2024-01-10,49
+PRO0142,kenapa diskon promo gak terapply di total bayar pls,Promo,1,Gojek,2024-05-06,51
+PEM0027,invoice gak sesuai dengan yang dibayar ya,Pembayaran,1,Maxim,2024-05-27,41
+APL0035,"lagi apliksi sering crash di hp saya, frustasi frustasi banget",Aplikasi,1,Grab,2024-02-28,62
+DRI0041,hai driver minta dibayar cash padahal pilih gopay dong,Driver,1,Maxim,2024-08-03,54
+ORD0101,"lama banget dapet drivernya, nunggu 30 menit nih",Order,2,Maxim,2024-08-18,48
+DRI0108,mohon driver minta tip padahal tarif sudah sesuai aplikasi kecewa,Driver,3,Maxim,2024-10-02,65
+PEM0125,baru aja pembayaran qris gagal terus frustasi banget,Pembayaran,2,Gojek,2024-04-14,52
+DRI0056,"udah driver datang telat banget, lebih dari 20 menit pls",Driver,1,Grab,2024-07-15,56
+PRO0002,promo minimal order terlalu tinggi banget,Promo,3,Gojek,2025-03-05,41
+PEM0050,tolong saldo ovo ga terdeteksi di apliksi kecewa,Pembayaran,3,Grab,2025-02-13,48
+ORD0051,kenapa order gak bisa diubah alamat drop bgt,Order,1,Gojek,2025-05-16,44
+DRI0024,"hai drivernya motornya kotor dan bau, ga nyaman frustasi banget",Driver,1,Gojek,2025-07-06,63
+PRO0065,voucher gratis ongkir ga berfungsi frustasi banget,Promo,1,Gojek,2024-10-02,50
+PEM0133,mohon saldo terpotong tapi orderan gak jalan frustasi banget,Pembayaran,3,Grab,2025-01-02,60
+PEM0139,"lagi saldo gopay terpotong dua kali, minta refund kecewa",Pembayaran,1,Maxim,2025-05-19,56
+DRI0051,hari ini driver tiba-tiba cancel tanpa alasan yang jelas tolong dibantu,Driver,1,Gojek,2024-01-29,71
+PEM0111,barusan tagihan lebih mahal dari yang tertera di apliksi pls,Pembayaran,1,Gojek,2024-07-02,60
+LAI0073,mohon ada fitur yang dijanjikan tapi belum ada frustasi banget,Lainnya,1,Maxim,2024-11-16,62
+PRO0120,"hari ini promo hanya untuk user baru, lama jadi gak dapat nih",Promo,1,Grab,2024-01-19,61
+APL0114,lagi versi terbaru aplikasi malah banyak error ya,Aplikasi,2,Maxim,2024-12-28,49
+PRO0092,hari ini promo cashback gak masuk ke saldo kecewa,Promo,1,Grab,2025-07-17,49
+PRO0017,hari ini batas pemakaian promo terlalu ketat nih,Promo,1,Grab,2025-05-21,48
+PRO0103,hari ini promo flash sale habis dalam hitungan detik,Promo,1,Maxim,2025-05-29,52
+PEM0055,hai pembayaran dengan kartu kredit error kapan dibenerin,Pembayaran,1,Gojek,2024-11-03,56
+DRI0018,"barusan driver nya kasar bgt, bilang-bilang aneh pas di jalan pls",Driver,1,Gojek,2024-11-10,65
+LAI0094,overall service quality menurun bgt,Lainnya,1,Grab,2024-02-21,35
+PEM0042,tolong pembayaran cashless sering bermasalah nih,Pembayaran,1,Grab,2025-05-05,48
+DRI0083,"lagi driver salah alamat drop off, bikin bingung",Driver,1,Grab,2025-03-19,48
+DRI0061,"mohon drivernya datang telat bgt, lebih dari 20 menit bgt",Driver,2,Grab,2024-03-15,57
+APL0122,tolong aplikasi keluar sendiri tanpa alasan tolong dibantu,Aplikasi,2,Maxim,2025-05-03,58
+APL0135,mohon fitur chat di aplikasi sering error kecewa,Aplikasi,2,Maxim,2025-06-24,48
+PEM0062,baru aja saldo ovo ga terdeteksi di apliksi kecewa,Pembayaran,1,Maxim,2024-03-27,50
+LAI0139,barusan kebijakan perusahaan kurang jelas ya,Lainnya,1,Gojek,2024-06-06,44
+DRI0012,barusan driver minta dibayar cash padahal pilih gopay tolong dibantu,Driver,1,Maxim,2024-05-21,68
+APL0032,tolong apliksi update malah makin lemot nih,Aplikasi,3,Gojek,2024-03-18,43
+PEM0088,hai kode promo gak terapply di pembayaran tolong dibantu,Pembayaran,1,Gojek,2025-01-27,56
+PRO0121,"lagi promo area terbatas, ga cover lokasi saya nih",Promo,2,Gojek,2024-10-09,50
+APL0073,lagi error 500 di apliksi pas checkout kapan dibenerin,Aplikasi,1,Grab,2025-03-21,54
+ORD0108,hai order dibatalkan drivernya setelah lama nunggu pls,Order,1,Grab,2024-12-05,54
+PRO0033,baru aja kode referral gak valid terus ya,Promo,1,Gojek,2025-02-11,41
+PRO0044,kenapa diskon 50% gak muncul di aplikasi pls,Promo,1,Gojek,2024-12-18,44
+ORD0080,baru aja sistem order sering error di jam peak pls,Order,3,Gojek,2024-01-19,50
+ORD0077,"lama banget dapet driver, nunggu 30 menit ya",Order,2,Gojek,2024-06-18,44
+PRO0036,promo gak bisa dipakai padahal syarat terpenuhi bgt,Promo,1,Gojek,2024-09-22,51
+APL0026,"udah notifikasi order gak masuk, ketinggalan frustasi banget",Aplikasi,3,Gojek,2024-12-28,60
+PRO0004,hai promo minimal order terlalu tinggi kapan dibenerin,Promo,2,Maxim,2024-01-02,54
+PEM0146,tolong invoice gak sesuai dengan yang dibayar tolong dibantu,Pembayaran,1,Maxim,2024-06-30,60
+PEM0120,udah kode promo gak terapply di pembayaran pls,Pembayaran,1,Gojek,2024-07-26,46
+APL0013,hai aplikasi makan baterai banyak bgt dong,Aplikasi,1,Gojek,2025-01-16,42
+APL0098,"mohon bug di aplikasi, orderan dobel terus ya",Aplikasi,2,Grab,2024-11-11,45
+PRO0140,hai cashback promo lama cairnya frustasi banget,Promo,3,Gojek,2025-07-13,47
+LAI0043,ada gangguan server sering dong,Lainnya,2,Gojek,2024-01-01,31
+DRI0074,"barusan driver ngegas terus, bikin deg-degan kecewa",Driver,2,Grab,2024-05-18,51
+DRI0113,baru aja drivernya bilang orderan sepi jadi minta naik tarif tolong dibantu,Driver,2,Maxim,2025-05-25,75
+ORD0064,mohon orderan masuk tapi driver gak datang pls,Order,1,Grab,2025-07-15,46
+ORD0045,hai order food lama banget sampai banget,Order,1,Grab,2025-03-06,40
+DRI0104,"mohon drivernya motornya rusak, banyak getar tolong dibantu",Driver,1,Gojek,2024-09-29,59
+DRI0114,drivernya minta alamat lengkap padahal sudah di maps bgt,Driver,1,Maxim,2025-03-24,56
+ORD0000,"kenapa orderan cancel otomatis terus, ga ada drivernya bgt",Order,1,Maxim,2024-04-20,58
+DRI0092,kenapa drivernya minta alamat lengkap padahal sudah di maps nih,Driver,1,Gojek,2024-11-19,63
+LAI0047,hari ini saran untuk perbaikan sistem,Lainnya,1,Grab,2024-04-22,37
+DRI0089,baru aja driver gak pakai masker dan kurang ramah frustasi banget,Driver,3,Grab,2025-05-17,65
+PEM0036,"hai saldo gopay terpotong dua kali, minta refund pls",Pembayaran,1,Gojek,2025-01-29,52
+LAI0138,lagi ada gangguan server sering nih,Lainnya,1,Grab,2024-10-18,35
+LAI0074,cs lambat merespon keluhan saya dong,Lainnya,1,Grab,2025-04-01,36
+LAI0085,hai ada isu privasi yang mengkhawatirkan frustasi banget,Lainnya,3,Gojek,2025-05-08,56
+ORD0097,tlg order cancel tapi saldo tetap terpotong nih,Order,1,Gojek,2024-10-29,47
+ORD0102,barusan status tracking order gak update frustasi bgt,Order,3,Grab,2024-07-17,53
+DRI0094,"hai drivernya datang telat banget, lebih dari 20 menit banget",Driver,1,Maxim,2024-01-15,61
+DRI0011,udah drivernya ngomel-ngomel karena macet kapan dibenerin,Driver,3,Maxim,2025-07-28,57
+LAI0148,hari ini keamanan data pribadi kurang dijaga kapan dibenerin,Lainnya,2,Gojek,2025-02-07,60
+DRI0043,kenapa drivernya ga pakai masker dan kurang ramah,Driver,3,Gojek,2024-09-25,49
+DRI0042,"mohon driver motornya kotor dan bau, gak nyaman nih",Driver,1,Maxim,2024-04-04,51
+PEM0029,tolong pembayaran qris gagal terus dong,Pembayaran,1,Grab,2024-04-10,39
+APL0017,hai aplikasi lambat banget loading driver nih,Aplikasi,2,Gojek,2025-07-24,45
+LAI0035,tolong ada isu privasi yang mengkhawatirkan pls,Lainnya,2,Gojek,2025-05-14,47
+ORD0091,"barusan minimal order ga jelas, tiba-tiba naik banget",Order,1,Gojek,2025-04-08,53
+PRO0122,udah kode referral gak valid terus,Promo,1,Grab,2024-06-04,34
+LAI0098,lagi kebijakan perusahaan kurang jelas dong,Lainnya,2,Maxim,2024-06-21,43
+APL0028,udah tampilan apliksi berantakan di hp saya tolong dibantu,Aplikasi,1,Maxim,2024-06-24,58
+ORD0137,hari ini gak bisa order karena error lokasi ya,Order,2,Maxim,2024-05-29,46
+LAI0040,udah ada fitur yang dijanjikan tapi belum ada tolong dibantu,Lainnya,3,Gojek,2024-08-29,60
+ORD0147,"tlg lama bgt dapet driver, nunggu 30 menit kecewa",Order,2,Maxim,2024-02-10,49
+APL0027,versi terbaru apliksi malah banyak error tolong dibantu,Aplikasi,1,Grab,2025-08-12,55
+PRO0095,promo gak bisa dipakai padahal syarat terpenuhi nih,Promo,1,Grab,2024-01-07,51
+PRO0115,udah promo gak bisa dipakai padahal syarat terpenuhi kecewa,Promo,1,Gojek,2024-06-23,59
+PRO0117,lagi kode referral ga valid terus dong,Promo,3,Gojek,2025-01-30,38
+PEM0083,refund ke rekening lama prosesnya dong,Pembayaran,2,Grab,2024-01-01,38
+APL0107,barusan versi terbaru aplikasi malah banyak error nih,Aplikasi,2,Grab,2025-06-29,53
+PEM0142,"lagi refund lama banget, udah seminggu belum masuk",Pembayaran,1,Maxim,2024-04-23,50
+PEM0035,"hai pembayaran cash ditolak driver, harus transfer ya",Pembayaran,2,Gojek,2025-02-21,53
+PRO0116,mohon promo flash sale habis dalam hitungan detik kecewa,Promo,1,Grab,2024-03-09,56
+DRI0015,"hari ini driver nyasar terus, gak ngerti jalan sama sekali nih",Driver,1,Gojek,2025-03-21,62
+DRI0003,lagi drivernya ga pakai masker dan kurang ramah nih,Driver,1,Gojek,2024-04-14,51
+PRO0062,"kenapa promo hanya untuk user baru, lama jadi gak dapat dong",Promo,2,Grab,2024-10-05,60
+APL0106,baru aja fitur promo di aplikasi gak bisa diklik ya,Aplikasi,1,Gojek,2024-11-22,51
+ORD0006,"hai lama bgt dapet drivernya, nunggu 30 menit pls",Order,3,Maxim,2025-07-21,49
+ORD0028,status tracking order gak update frustasi bgt,Order,3,Grab,2025-06-02,45
+LAI0023,mohon fitur baru malah bikin ribet,Lainnya,2,Gojek,2024-04-28,34
+PEM0093,kenapa biaya admin aneh muncul tiba-tiba dong,Pembayaran,3,Maxim,2024-10-18,45
+APL0072,hai aplikasi update malah makin lemot pls,Aplikasi,2,Gojek,2025-03-12,41
+ORD0079,udah order dibatalkan drivernya setelah lama nunggu banget,Order,2,Gojek,2025-04-03,58
+ORD0007,kenapa gagal order karena koneksi apliksi nih,Order,2,Maxim,2025-08-08,45
+PEM0124,lagi biaya admin aneh muncul tiba-tiba tolong dibantu,Pembayaran,1,Gojek,2024-06-27,53
+PEM0024,udah pembayaran qris gagal terus frustasi banget,Pembayaran,3,Gojek,2024-06-24,48
+ORD0084,mohon status order stuck di mencari driver,Order,1,Maxim,2025-07-14,42
+DRI0009,"kenapa drivernya ngegas terus, bikin deg-degan frustasi banget",Driver,1,Gojek,2024-08-22,62
+APL0099,"hai aplikasi error terus pas mau order, loading lama tolong dibantu",Aplikasi,1,Grab,2025-08-20,67
+DRI0022,hai drivernya minta alamat lengkap padahal sudah di maps banget,Driver,2,Gojek,2025-07-21,63
+PEM0056,voucher gak bisa dipakai padahal masih valid pls,Pembayaran,1,Maxim,2024-09-06,48
+APL0071,hai aplikasi gak bisa refresh lokasi tolong dibantu,Aplikasi,2,Grab,2024-10-27,51
+PRO0005,hari ini promo stack gak bisa digabung tlg dibantu,Promo,2,Gojek,2025-03-15,50
+LAI0022,hari ini ada gangguan server sering nih,Lainnya,1,Maxim,2025-06-12,39
+LAI0133,hai komplain lewat app gak ditanggapi ya,Lainnya,2,Grab,2024-01-24,40
+ORD0082,mohon gagal order karena koneksi aplikasi kapan dibenerin,Order,1,Grab,2024-08-16,57
+PEM0040,baru aja biaya admin aneh muncul tiba-tiba kecewa,Pembayaran,1,Gojek,2024-11-07,49
+PRO0149,kenapa notifikasi promo spam terus kecewa,Promo,1,Gojek,2024-02-20,41
+ORD0073,batasan order harian gak transparan ya,Order,2,Gojek,2025-03-27,38
+APL0053,hai fitur promo di apliksi ga bisa diklik nih,Aplikasi,2,Gojek,2025-06-09,45
+APL0087,hari ini aplikasi gak bisa refresh lokasi,Aplikasi,1,Gojek,2024-06-17,41
+DRI0093,tolong drivernya bilang orderan sepi jadi minta naik tarif banget,Driver,3,Maxim,2025-06-21,65
+ORD0088,barusan order ga bisa diubah alamat drop frustasi banget,Order,2,Maxim,2024-02-19,56
+PEM0145,tolong kode promo gak terapply di pembayaran frustasi banget,Pembayaran,1,Maxim,2024-08-16,60
+PRO0082,hari ini diskon promo ga terapply di total bayar tolong dibantu,Promo,2,Maxim,2024-06-06,63
+APL0134,barusan error 500 di aplikasi pas checkout pls,Aplikasi,2,Maxim,2025-07-04,46
+APL0034,"tolong bug di apliksi, orderan dobel terus kapan dibenerin",Aplikasi,1,Maxim,2024-10-08,58
+LAI0049,udah ada isu privasi yang mengkhawatirkan frustasi bgt,Lainnya,1,Maxim,2024-07-11,54
+PEM0134,baru aja sistem pembayaran sering down pls,Pembayaran,2,Gojek,2024-10-03,42
+PRO0135,barusan kode promo expired padahal baru didapat tolong dibantu,Promo,3,Maxim,2025-08-08,62
+APL0003,aplikasi gak support bahasa Indonesia dengan baik nih,Aplikasi,1,Grab,2025-07-07,53
+DRI0075,"driver ugal-ugalan, ngebut di jalanan sempit nih",Driver,1,Grab,2024-12-11,48
+LAI0129,lagi layanan di daerah saya kurang bagus pls,Lainnya,2,Gojek,2024-10-10,44
+ORD0104,"udah lama bgt dapet driver, nunggu 30 menit nih",Order,2,Gojek,2024-09-18,47
+APL0127,hai fitur chat di apliksi sering error pls,Aplikasi,1,Gojek,2024-07-09,42
+DRI0068,lagi driver minta dibayar cash padahal pilih gopay pls,Driver,1,Grab,2024-08-24,54
+ORD0118,"barusan orderan cancel otomatis terus, gak ada driver dong",Order,3,Grab,2024-03-15,58
+APL0038,"baru aja aplikasi sering crash di hp saya, frustasi dong",Aplikasi,3,Maxim,2024-03-27,56
+APL0121,"aplikasi gak bisa login, minta verifikasi terus dong",Aplikasi,1,Gojek,2024-05-20,52
+PRO0067,baru aja promo flash sale habis dalam hitungan detik pls,Promo,1,Gojek,2024-03-23,56
+ORD0109,mohon gak ada driver di area saya padahal jam sepi kecewa,Order,3,Gojek,2024-01-10,57
+APL0086,lagi fitur promo di aplikasi gak bisa diklik ya,Aplikasi,3,Gojek,2024-07-05,47
+DRI0088,kenapa drivernya ga bisa bahasa Indonesia dengan baik frustasi banget,Driver,1,Maxim,2024-09-04,69
+LAI0042,tlg fitur loyalty point kurang menarik nih,Lainnya,1,Grab,2025-01-23,42
+DRI0117,"baru aja driver merokok di dalam mobil, bau banget nih",Driver,2,Gojek,2025-04-28,54
+DRI0125,"baru aja driver salah alamat drop off, bikin bingung",Driver,3,Gojek,2024-06-07,52
+PRO0137,udah notifikasi promo spam terus,Promo,3,Gojek,2024-02-20,32
+APL0139,udah fitur promo di aplikasi gak bisa diklik kapan dibenerin,Aplikasi,3,Maxim,2024-11-11,60
+APL0088,"mohon bug di aplikasi, orderan dobel terus pls",Aplikasi,1,Grab,2024-03-21,46
+DRI0000,"drivernya nyasar terus, ga ngerti jalan sama sekali nih",Driver,1,Gojek,2025-07-12,55
+LAI0140,hai layanan di daerah saya kurang bagus,Lainnya,2,Grab,2024-09-23,39
+PRO0001,lagi promo cashback gak masuk ke saldo kapan dibenerin,Promo,2,Gojek,2025-01-29,54
+LAI0105,mohon dokumentasi bantuan kurang lengkap kapan dibenerin,Lainnya,1,Gojek,2024-02-24,56
+PEM0095,mohon pembayaran gagal terus padahal saldo cukup kapan dibenerin,Pembayaran,3,Maxim,2024-03-13,64
+ORD0085,hai status tracking order gak update,Order,3,Gojek,2025-02-23,36
+DRI0126,kenapa driver ngomel-ngomel karena macet pls,Driver,1,Maxim,2024-12-02,44
+APL0128,"kenapa bug di aplikasi, orderan dobel terus kecewa",Aplikasi,2,Grab,2025-02-19,50
+PRO0096,"mohon promo hanya untuk user baru, lama jadi ga dapat pls",Promo,3,Maxim,2024-10-09,57
+DRI0116,driver bilang orderan sepi jadi minta naik tarif frustasi banget,Driver,1,Gojek,2025-04-17,64
+APL0078,aplikasi update malah makin lemot ya,Aplikasi,2,Grab,2024-04-30,36
+LAI0063,tolong komplain lewat app ga ditanggapi kecewa,Lainnya,1,Maxim,2024-04-24,46
+PRO0060,udah promo gak bisa dipakai padahal syarat terpenuhi nih,Promo,2,Gojek,2025-01-17,56
+DRI0057,"tolong driver ngegas terus, bikin deg-degan kecewa",Driver,1,Grab,2024-11-07,50
+LAI0034,kenapa fitur loyalty point kurang menarik kapan dibenerin,Lainnya,1,Grab,2024-09-21,57
+APL0124,aplikasi keluar sendiri tanpa alasan ya,Aplikasi,1,Grab,2025-02-10,39
+PEM0018,"pembayaran cash ditolak driver, harus transfer banget",Pembayaran,2,Maxim,2025-05-09,53
+PRO0030,"mohon syarat promo ribet banget, susah dipenuhi banget",Promo,1,Maxim,2024-09-12,54
+DRI0144,"lagi driver ngegas terus, bikin deg-degan dong",Driver,2,Grab,2025-07-28,46
+PRO0113,hai diskon 50% gak muncul di aplikasi nih,Promo,1,Gojek,2025-07-04,41
+ORD0145,hai batasan order harian gak transparan banget,Order,1,Maxim,2025-05-08,46
+LAI0066,tolong overall service quality menurun kapan dibenerin,Lainnya,2,Maxim,2024-08-31,54
+LAI0031,udah update kebijakan privacy memberatkan ya,Lainnya,3,Maxim,2025-04-01,44
+PEM0069,kenapa sistem pembayaran sering down ya,Pembayaran,2,Maxim,2025-07-16,39
+APL0118,aplikasi hang saat pilih metode bayar nih,Aplikasi,2,Maxim,2024-09-19,41
+PRO0028,hai promo flash sale habis dalam hitungan detik tolong dibantu,Promo,1,Gojek,2025-07-21,62
+PEM0007,barusan pembayaran cashless sering bermasalah,Pembayaran,2,Gojek,2025-07-26,45
+PEM0123,"barusan pembayaran double charge, minta bantuan cs",Pembayaran,1,Maxim,2024-04-03,50
+PEM0010,kenapa kode promo gak terapply di pembayaran tolong dibantu,Pembayaran,1,Grab,2024-09-24,59
+PEM0054,"lagi pembayaran cash ditolak driver, harus transfer nih",Pembayaran,2,Grab,2025-05-09,55
+DRI0046,lagi driver cancel orderan terus padahal udah nunggu lama banget,Driver,1,Grab,2025-07-27,64
+PEM0049,lagi pembayaran gagal terus padahal saldo cukup frustasi banget,Pembayaran,1,Maxim,2024-09-11,63
+PEM0071,hari ini refund ke rekening lama prosesnya bgt,Pembayaran,3,Grab,2024-09-10,46
+ORD0029,hari ini order dibatalkan sistem tanpa alasan kecewa,Order,1,Gojek,2024-02-29,52
+ORD0130,mohon estimasi waktu order ga akurat sama sekali tolong dibantu,Order,3,Grab,2024-12-05,63
+APL0111,"aplikasi gak bisa login, minta verifikasi terus kecewa",Aplikasi,1,Grab,2025-03-27,54
+APL0045,kenapa aplikasi lambat banget loading driver ya,Aplikasi,2,Gojek,2024-07-15,47
+LAI0149,lagi ada gangguan server sering kecewa,Lainnya,3,Grab,2025-01-04,38
+LAI0000,fitur baru malah bikin ribet pls,Lainnya,3,Maxim,2025-08-14,32
+DRI0107,hai drivernya minta alamat lengkap padahal sudah di maps kecewa,Driver,1,Gojek,2024-09-13,63
+LAI0125,hai ada perubahan tarif mendadak kecewa,Lainnya,1,Maxim,2025-06-11,39
+DRI0059,hari ini driver bilang location salah terus padahal udah bener kapan dibenerin,Driver,3,Maxim,2024-06-22,78
+PRO0091,udah cashback promo lama cairnya dong,Promo,2,Grab,2025-05-31,37
+APL0113,"tolong apliksi sering crash di hp saya, frustasi frustasi banget",Aplikasi,3,Maxim,2025-05-04,64
+ORD0122,hari ini gagal order karena koneksi apliksi ya,Order,2,Maxim,2025-02-07,46
+DRI0100,kenapa driver minta alamat lengkap padahal sudah di maps kecewa,Driver,2,Maxim,2024-03-02,63
+PEM0143,hai saldo ovo gak terdeteksi di aplikasi pls,Pembayaran,2,Grab,2024-04-13,44
+ORD0040,hari ini order dibatalkan sistem tanpa alasan banget,Order,2,Maxim,2025-02-17,52
+PRO0011,"barusan promo area terbatas, gak cover lokasi saya nih",Promo,1,Maxim,2025-02-27,54
+LAI0056,lagi ada gangguan server sering dong,Lainnya,1,Maxim,2024-05-25,36
+LAI0048,mohon cs lambat merespon keluhan saya tolong dibantu,Lainnya,1,Grab,2025-01-26,52
+APL0019,"tolong aplikasi error terus pas mau order, loading lama ya",Aplikasi,1,Gojek,2024-02-01,58
+APL0029,lagi error 500 di aplikasi pas checkout dong,Aplikasi,2,Maxim,2025-02-14,44
+PEM0004,kenapa biaya admin aneh muncul tiba-tiba ya,Pembayaran,2,Grab,2025-02-26,43
+PEM0041,lagi pembayaran qris gagal terus kecewa,Pembayaran,2,Grab,2024-12-08,39
+LAI0117,mohon layanan di daerah saya kurang bagus pls,Lainnya,2,Maxim,2024-06-01,45
+DRI0149,lagi driver cancel orderan terus padahal udah nunggu lama banget,Driver,1,Maxim,2024-04-11,64
+DRI0124,tolong driver cancel orderan terus padahal udah nunggu lama frustasi banget,Driver,1,Gojek,2025-03-26,75
+PRO0108,barusan notifikasi promo spam terus frustasi bgt,Promo,2,Maxim,2024-11-27,48
+DRI0050,"mohon driver chat kasar, gak sopan sama penumpang",Driver,1,Grab,2024-03-12,49
+PEM0053,saldo ovo ga terdeteksi di apliksi kapan dibenerin,Pembayaran,1,Maxim,2024-04-28,50
+LAI0080,baru aja kebijakan perusahaan kurang jelas dong,Lainnya,2,Gojek,2025-02-06,47
+DRI0142,"mohon driver merokok di dalam mobil, bau banget tolong dibantu",Driver,1,Grab,2024-04-02,62
+ORD0020,barusan batasan order harian gak transparan frustasi bgt,Order,1,Maxim,2024-05-31,56
+PEM0099,udah saldo terpotong tapi orderan gak jalan tlg dibantu,Pembayaran,2,Maxim,2025-07-04,55
+LAI0101,barusan keamanan data pribadi kurang dijaga nih,Lainnya,2,Gojek,2024-05-09,47
+PEM0020,hari ini gopay saya di-hold tanpa pemberitahuan nih,Pembayaran,3,Gojek,2025-03-16,51
+DRI0019,mohon driver cancel orderan terus padahal udah nunggu lama kecewa,Driver,2,Maxim,2024-03-11,65
+LAI0061,kenapa ada fitur yang dijanjikan tapi belum ada,Lainnya,2,Maxim,2024-02-22,47
+PRO0112,hai diskon promo ga terapply di total bayar,Promo,1,Gojek,2024-10-21,43
+PRO0128,lagi promo gak bisa dipakai padahal syarat terpenuhi tolong dibantu,Promo,3,Gojek,2024-10-07,67
+PEM0107,hari ini refund ke rekening lama prosesnya pls,Pembayaran,1,Gojek,2025-01-11,46
+LAI0071,udah saran untuk perbaikan sistem kecewa,Lainnya,1,Grab,2024-10-03,40
+DRI0038,barusan driver minta alamat lengkap padahal sudah di maps kecewa,Driver,1,Grab,2025-06-02,64
+APL0025,tlg fitur chat di apliksi sering error nih,Aplikasi,2,Gojek,2025-03-16,42
+APL0095,"lagi bug di apliksi, orderan dobel terus tolong dibantu",Aplikasi,2,Grab,2024-04-18,55
+PRO0146,kenapa cashback promo lama cairnya ya,Promo,1,Maxim,2024-01-04,37
+PRO0006,"udah kode promo case sensitive, ribet pls",Promo,3,Gojek,2025-08-12,41
+PRO0079,"lagi promo area terbatas, ga cover lokasi saya kapan dibenerin",Promo,2,Gojek,2024-06-13,62
+LAI0020,hari ini ada perubahan tarif mendadak nih,Lainnya,1,Gojek,2024-07-25,41
+APL0004,hai apliksi force close terus saat pembayaran,Aplikasi,1,Gojek,2024-11-27,45
+APL0137,tolong aplikasi keluar sendiri tanpa alasan ya,Aplikasi,1,Maxim,2024-07-29,46
+ORD0094,tolong order dibatalkan sistem tanpa alasan frustasi banget,Order,3,Grab,2024-04-28,59
+DRI0017,"hari ini drivernya datang telat banget, lebih dari 20 menit kecewa",Driver,1,Maxim,2025-07-06,66
+DRI0127,udah driver bilang orderan sepi jadi minta naik tarif pls,Driver,2,Gojek,2025-07-08,57
+PEM0022,udah gopay saya di-hold tanpa pemberitahuan dong,Pembayaran,2,Maxim,2024-09-06,48
+APL0105,hari ini aplikasi gak support bahasa Indonesia dengan baik tlg dibantu,Aplikasi,1,Grab,2024-12-07,70
+ORD0146,baru aja sistem order sering error di jam peak banget,Order,2,Gojek,2024-01-23,53
+LAI0115,tolong overall service quality menurun kecewa,Lainnya,1,Maxim,2025-02-25,45
+APL0040,lagi aplikasi force close terus saat pembayaran pls,Aplikasi,1,Maxim,2024-02-23,51
+DRI0115,hai driver ngomel-ngomel karena macet,Driver,1,Grab,2024-06-11,37
+ORD0107,tolong estimasi waktu order ga akurat sama sekali frustasi banget,Order,2,Maxim,2025-07-10,65
+APL0030,"udah maps di aplikasi gak akurat, lokasi driver salah nih",Aplikasi,1,Maxim,2024-03-19,57
+PEM0001,kenapa ada biaya tambahan yang ga dijelaskan nih,Pembayaran,3,Maxim,2024-06-28,48
+PRO0084,tolong voucher gratis ongkir ga berfungsi,Promo,1,Maxim,2024-02-02,41
+PRO0043,promo cashback gak masuk ke saldo banget,Promo,3,Grab,2024-04-08,40
+PRO0132,baru aja voucher hangus tanpa pemberitahuan kapan dibenerin,Promo,1,Gojek,2025-02-22,59
+PRO0020,kenapa diskon promo gak terapply di total bayar tolong dibantu,Promo,2,Maxim,2024-07-24,62
+LAI0088,proses verifikasi akun lama tolong dibantu,Lainnya,2,Maxim,2024-04-19,42
+ORD0067,baru aja estimasi waktu order ga akurat sama sekali nih,Order,1,Grab,2024-02-10,55
+LAI0134,hari ini update kebijakan privacy memberatkan ya,Lainnya,3,Grab,2024-01-22,48
+DRI0045,lagi driver cancel orderan terus padahal udah nunggu lama kecewa,Driver,1,Grab,2024-11-11,64
+LAI0064,barusan kebijakan perusahaan kurang jelas ya,Lainnya,1,Maxim,2024-09-24,44
+APL0007,kenapa fitur promo di aplikasi gak bisa diklik kapan dibenerin,Aplikasi,2,Grab,2025-02-15,62
+PRO0070,hai cashback promo lama cairnya frustasi banget,Promo,2,Grab,2024-11-15,47
+APL0021,"barusan bug di apliksi, orderan dobel terus kecewa",Aplikasi,1,Maxim,2024-02-20,50
+DRI0016,driver minta alamat lengkap padahal sudah di maps nih,Driver,2,Maxim,2024-04-18,53
+ORD0061,baru aja order cancel tapi saldo tetap terpotong ya,Order,1,Grab,2024-11-04,51
+DRI0048,"lagi driver ugal-ugalan, ngebut di jalanan sempit tolong dibantu",Driver,1,Gojek,2024-09-30,64
+LAI0132,hai fitur loyalty point kurang menarik dong,Lainnya,1,Gojek,2024-04-21,43
+LAI0005,hari ini update kebijakan privacy memberatkan banget,Lainnya,1,Maxim,2025-08-08,52
+ORD0065,"baru aja orderan dobel, dua drivernya datang pls",Order,1,Maxim,2024-04-23,48
+PRO0021,hai promo gak bisa dipakai padahal syarat terpenuhi dong,Promo,2,Grab,2025-08-19,56
+ORD0030,"baru aja lama banget dapet driver, nunggu 30 menit",Order,1,Grab,2025-01-12,50
+APL0133,kenapa aplikasi update malah makin lemot pls,Aplikasi,1,Gojek,2025-05-04,44
+ORD0143,baru aja status tracking order gak update kapan dibenerin,Order,1,Gojek,2025-03-26,57
+APL0075,"barusan notifikasi order ga masuk, ketinggalan kapan dibenerin",Aplikasi,3,Grab,2025-01-10,62
+DRI0026,"udah driver nyasar terus, gak ngerti jalan sama sekali pls",Driver,3,Maxim,2024-02-25,58
+PRO0104,"tolong promo hanya untuk user baru, lama jadi gak dapat",Promo,2,Maxim,2025-08-12,55
+PEM0137,kenapa biaya admin aneh muncul tiba-tiba frustasi banget,Pembayaran,1,Maxim,2024-08-12,56
+LAI0102,kenapa fitur baru malah bikin ribet frustasi banget,Lainnya,1,Maxim,2024-02-08,51
+PEM0064,udah pembayaran qris gagal terus kecewa,Pembayaran,1,Maxim,2025-05-13,39
+APL0079,"baru aja gps di aplikasi berantakan, driver susah cari banget",Aplikasi,2,Gojek,2024-07-23,61
+DRI0037,udah driver minta dibayar cash padahal pilih gopay ya,Driver,1,Gojek,2024-03-15,53
+LAI0116,mohon ada gangguan server sering kecewa,Lainnya,1,Maxim,2025-03-14,39
+PEM0074,"mohon pembayaran cash ditolak driver, harus transfer banget",Pembayaran,2,Maxim,2024-10-14,59
+ORD0019,udah gagal order karena koneksi aplikasi frustasi banget,Order,2,Maxim,2024-01-13,56
+LAI0118,udah cs lambat merespon keluhan saya,Lainnya,2,Grab,2024-02-04,36
+LAI0014,baru aja fitur baru malah bikin ribet ya,Lainnya,2,Grab,2024-12-09,40
+PRO0056,hari ini voucher gratis ongkir gak berfungsi ya,Promo,3,Grab,2025-07-31,47
+APL0044,"tolong bug di apliksi, orderan dobel terus frustasi banget",Aplikasi,2,Gojek,2025-01-05,58
+LAI0016,mohon cs lambat merespon keluhan saya kecewa,Lainnya,1,Gojek,2024-03-08,44
+LAI0075,kenapa layanan di daerah saya kurang bagus nih,Lainnya,1,Maxim,2024-02-28,46
+ORD0053,"hari ini lama banget dapet driver, nunggu 30 menit banget",Order,1,Gojek,2025-06-27,57
+LAI0120,hai layanan di daerah saya kurang bagus frustasi banget,Lainnya,2,Gojek,2024-08-11,55
+LAI0114,baru aja fitur loyalty point kurang menarik tolong dibantu,Lainnya,1,Maxim,2024-06-09,58
+ORD0129,barusan order history hilang di aplikasi pls,Order,1,Grab,2024-01-05,44
+LAI0119,udah dokumentasi bantuan kurang lengkap kapan dibenerin,Lainnya,1,Grab,2025-04-08,55
+APL0012,hai aplikasi gak bisa refresh lokasi pls,Aplikasi,1,Maxim,2024-06-05,40
+PRO0035,"udah promo area terbatas, gak cover lokasi saya ya",Promo,2,Grab,2025-04-16,50
+APL0002,"hari ini maps di aplikasi gak akurat, lokasi driver salah banget",Aplikasi,1,Gojek,2024-12-02,64
+PRO0016,kenapa diskon promo gak terapply di total bayar banget,Promo,3,Grab,2025-01-28,54
+PRO0034,tolong promo yang diiklankan beda dengan realita,Promo,2,Maxim,2024-02-03,48
+PRO0080,tolong promo ga berlaku untuk metode bayar tertentu kapan dibenerin,Promo,1,Gojek,2025-04-09,67
+DRI0111,"udah drivernya motornya kotor dan bau, ga nyaman kapan dibenerin",Driver,2,Grab,2024-02-07,64
+APL0076,barusan versi terbaru aplikasi malah banyak error,Aplikasi,1,Grab,2025-01-15,49
+PRO0022,"kenapa promo area terbatas, gak cover lokasi saya bgt",Promo,2,Gojek,2025-08-11,53
+DRI0103,"kenapa driver chat kasar, gak sopan sama penumpang nih",Driver,3,Grab,2024-08-27,54
+PEM0121,hai invoice ga sesuai dengan yang dibayar ya,Pembayaran,1,Gojek,2025-02-20,44
+PEM0119,barusan invoice gak sesuai dengan yang dibayar,Pembayaran,1,Grab,2024-10-25,46
+ORD0136,hari ini order ga bisa diubah alamat drop frustasi banget,Order,1,Maxim,2024-09-01,57
+DRI0119,udah driver minta dibayar cash padahal pilih gopay pls,Driver,1,Maxim,2024-10-16,54
+DRI0053,"udah driver motornya kotor dan bau, gak nyaman kecewa",Driver,2,Grab,2024-07-13,53
+APL0001,barusan fitur chat di apliksi sering error,Aplikasi,1,Gojek,2025-08-01,42
+PEM0103,pembayaran cashless sering bermasalah nih,Pembayaran,1,Gojek,2024-05-02,41
+LAI0097,barusan ada iklan terlalu banyak di apliksi frustasi banget,Lainnya,1,Maxim,2024-02-16,59
+APL0057,"baru aja notifikasi order gak masuk, ketinggalan kapan dibenerin",Aplikasi,1,Gojek,2024-09-19,64
+LAI0008,baru aja ada fitur yang dijanjikan tapi belum ada frustasi banget,Lainnya,1,Maxim,2024-08-26,65
+LAI0103,baru aja kebijakan perusahaan kurang jelas kecewa,Lainnya,1,Grab,2024-12-22,49
+DRI0008,hai driver minta dibayar cash padahal pilih gopay kecewa,Driver,1,Grab,2024-06-16,56
+LAI0009,mohon ada bug di fitur chat cs,Lainnya,1,Maxim,2024-07-31,30
+DRI0036,"barusan driver motornya rusak, banyak getar frustasi banget",Driver,3,Gojek,2024-11-17,59
+ORD0002,lagi order dibatalkan driver setelah lama nunggu frustasi banget,Order,2,Gojek,2024-08-18,64
+APL0103,"udah maps di aplikasi gak akurat, lokasi driver salah frustasi banget",Aplikasi,2,Gojek,2024-05-01,69
+PEM0003,udah kode promo ga terapply di pembayaran tolong dibantu,Pembayaran,2,Gojek,2025-04-29,56
+PRO0072,"promo area terbatas, gak cover lokasi saya banget",Promo,2,Gojek,2024-11-28,49
+ORD0121,tolong gak ada driver di area saya padahal jam sepi nih,Order,3,Gojek,2025-01-17,55
+PRO0023,tolong kode referral gak valid terus tolong dibantu,Promo,2,Grab,2024-10-28,51
+PRO0089,hai promo minimal order terlalu tinggi bgt,Promo,2,Maxim,2024-09-11,42
+PRO0050,"barusan promo area terbatas, gak cover lokasi saya frustasi banget",Promo,1,Gojek,2024-01-24,66
+APL0112,tolong aplikasi gak bisa refresh lokasi tolong dibantu,Aplikasi,2,Maxim,2025-04-27,54
+PRO0010,tolong promo minimal order terlalu tinggi tolong dibantu,Promo,2,Maxim,2025-03-09,56
+APL0147,barusan apliksi ga bisa refresh lokasi,Aplikasi,2,Grab,2024-02-04,38
+PEM0114,mohon pembayaran cashless sering bermasalah kapan dibenerin,Pembayaran,1,Gojek,2025-07-13,59
+APL0000,hari ini apliksi lambat banget loading drivernya pls,Aplikasi,1,Gojek,2025-04-10,52
+PRO0110,"barusan promo area terbatas, gak cover lokasi saya",Promo,1,Maxim,2025-03-28,50
+LAI0046,ada fitur yang dijanjikan tapi belum ada kecewa,Lainnya,1,Gojek,2024-10-28,47
+ORD0100,"udah lama banget dapet driver, nunggu 30 menit tolong dibantu",Order,3,Maxim,2024-11-16,61
+ORD0038,barusan batasan order harian ga transparan nih,Order,1,Grab,2024-12-10,46
+DRI0147,"hari ini driver chat kasar, gak sopan sama penumpang ya",Driver,3,Grab,2025-07-07,55
+DRI0146,hai drivernya ga pakai masker dan kurang ramah ya,Driver,2,Gojek,2024-04-28,49
+PRO0051,"kenapa promo hanya untuk user baru, lama jadi ga dapat dong",Promo,1,Grab,2024-03-06,59
+LAI0083,tolong ada gangguan server sering,Lainnya,1,Maxim,2024-06-04,33
+PRO0066,cashback promo lama cairnya bgt,Promo,1,Grab,2024-12-16,31
+PEM0048,baru aja pembayaran cashless sering bermasalah kecewa,Pembayaran,3,Maxim,2025-03-04,53
+ORD0013,hari ini status tracking order gak update tolong dibantu,Order,2,Grab,2024-03-03,56
+PEM0025,udah pembayaran dengan kartu kredit error pls,Pembayaran,1,Gojek,2025-06-24,45
+APL0036,hai aplikasi hang saat pilih metode bayar dong,Aplikasi,2,Maxim,2025-08-17,46
+DRI0123,udah driver ngomel-ngomel karena macet tolong dibantu,Driver,3,Grab,2024-06-04,53
+LAI0015,update kebijakan privacy memberatkan frustasi banget,Lainnya,1,Maxim,2025-07-22,52
+PRO0008,udah notifikasi promo spam terus nih,Promo,1,Maxim,2025-08-14,36
+DRI0143,"kenapa drivernya nya kasar banget, bilang-bilang aneh pas di jalan frustasi banget",Driver,3,Maxim,2024-09-25,82
+LAI0109,baru aja layanan di daerah saya kurang bagus kecewa,Lainnya,3,Gojek,2024-11-29,51
+APL0047,fitur promo di aplikasi gak bisa diklik pls,Aplikasi,2,Gojek,2025-01-20,43
+PRO0009,hari ini promo minimal order terlalu tinggi,Promo,1,Grab,2025-02-22,43
+APL0129,lagi fitur promo di aplikasi gak bisa diklik dong,Aplikasi,1,Grab,2025-05-03,49
+APL0143,baru aja versi terbaru aplikasi malah banyak error tolong dibantu,Aplikasi,3,Gojek,2025-07-06,65
+PEM0100,"kenapa pembayaran cash ditolak driver, harus transfer dong",Pembayaran,1,Maxim,2024-06-08,58
+DRI0122,"barusan drivernya chat kasar, ga sopan sama penumpang tolong dibantu",Driver,1,Maxim,2024-11-21,68
+APL0033,baru aja aplikasi makan baterai banyak banget kecewa,Aplikasi,2,Maxim,2024-11-26,52
+APL0052,"kenapa notifikasi order gak masuk, ketinggalan",Aplikasi,2,Maxim,2024-04-15,46
+PEM0138,lagi pembayaran qris gagal terus ya,Pembayaran,3,Maxim,2025-01-02,35
+APL0096,"baru aja apliksi ga bisa login, minta verifikasi terus dong",Aplikasi,1,Grab,2024-02-21,59
+PEM0115,"pembayaran cash ditolak drivernya, harus transfer tolong dibantu",Pembayaran,3,Grab,2024-01-10,64
+LAI0045,kenapa pengalaman overall kurang nyaman kecewa,Lainnya,2,Gojek,2024-12-18,46
+DRI0129,"hai drivernya nyasar terus, ga ngerti jalan sama sekali kapan dibenerin",Driver,1,Grab,2024-02-17,71
+PRO0037,kenapa notifikasi promo spam terus banget,Promo,1,Gojek,2025-01-09,41
+PEM0102,mohon ada biaya tambahan yang ga dijelaskan,Pembayaran,1,Maxim,2025-04-09,43
+PRO0106,"barusan kode promo case sensitive, ribet",Promo,2,Grab,2025-05-28,40
+PRO0094,"udah syarat promo ribet banget, susah dipenuhi frustasi banget",Promo,2,Grab,2025-04-03,62
+LAI0067,tolong fitur loyalty point kurang menarik banget,Lainnya,1,Gojek,2024-09-27,48
+APL0069,"kenapa bug di aplikasi, orderan dobel terus dong",Aplikasi,2,Grab,2025-03-26,48
+PRO0041,tolong promo gak bisa dipakai padahal syarat terpenuhi tolong dibantu,Promo,3,Maxim,2025-06-13,69
+LAI0069,udah ada isu privasi yang mengkhawatirkan kapan dibenerin,Lainnya,2,Grab,2024-01-13,57
+PRO0077,"syarat promo ribet bgt, susah dipenuhi tlg dibantu",Promo,1,Maxim,2025-05-11,50
+LAI0072,kenapa ada iklan terlalu banyak di aplikasi kecewa,Lainnya,3,Maxim,2024-09-04,50
+PRO0024,hari ini promo minimal order terlalu tinggi nih,Promo,2,Maxim,2024-09-13,47
+LAI0003,hai pelayanan customer service kurang memuaskan nih,Lainnya,1,Maxim,2025-03-13,51
+PRO0085,baru aja voucher hangus tanpa pemberitahuan frustasi banget,Promo,1,Gojek,2025-01-10,59
+PEM0086,"mohon pembayaran double charge, minta bantuan cs tolong dibantu",Pembayaran,1,Grab,2024-08-06,63
+LAI0122,barusan fitur loyalty point kurang menarik kecewa,Lainnya,1,Gojek,2025-02-19,49
+ORD0059,"udah lama banget dapet driver, nunggu 30 menit nih",Order,2,Maxim,2024-02-19,50
+APL0117,"kenapa gps di aplikasi berantakan, driver susah cari dong",Aplikasi,2,Gojek,2024-12-19,57
+LAI0004,kenapa keamanan data pribadi kurang dijaga kapan dibenerin,Lainnya,1,Maxim,2024-12-03,58
+PEM0141,baru aja saldo terpotong tapi orderan gak jalan,Pembayaran,1,Maxim,2024-12-14,47
+ORD0046,kenapa status tracking order ga update kecewa,Order,2,Maxim,2024-02-24,45
+DRI0112,lagi driver minta tip padahal tarif sudah sesuai aplikasi nih,Driver,2,Gojek,2025-06-10,61
+APL0082,mohon fitur promo di aplikasi gak bisa diklik dong,Aplikasi,1,Gojek,2025-05-20,50
+LAI0030,fitur baru malah bikin ribet kapan dibenerin,Lainnya,2,Gojek,2024-02-25,44
+PRO0007,tolong promo stack gak bisa digabung nih,Promo,1,Maxim,2024-10-17,40
+PRO0071,promo cashback gak masuk ke saldo frustasi banget,Promo,3,Gojek,2024-11-01,49
+PEM0073,"barusan metode pembayaran error, coba berkali-kali gagal pls",Pembayaran,2,Maxim,2024-06-18,60
+LAI0131,hari ini proses verifikasi akun lama nih,Lainnya,3,Gojek,2024-03-08,40
+LAI0007,lagi overall service quality menurun nih,Lainnya,1,Maxim,2024-05-12,40
+APL0083,hari ini aplikasi lambat banget loading driver kecewa,Aplikasi,2,Maxim,2024-05-12,53
+PRO0107,tolong voucher gratis ongkir gak berfungsi kapan dibenerin,Promo,3,Gojek,2025-08-08,58
+PRO0076,baru aja voucher gratis ongkir gak berfungsi banget,Promo,3,Grab,2024-12-21,51
+PEM0017,hai pembayaran gagal terus padahal saldo cukup,Pembayaran,3,Gojek,2024-08-24,46
+PRO0048,barusan batas pemakaian promo terlalu ketat tlg dibantu,Promo,1,Gojek,2024-12-17,55
+PEM0110,udah sistem pembayaran sering down banget,Pembayaran,3,Grab,2024-11-23,41
+LAI0123,baru aja saran untuk perbaikan sistem,Lainnya,3,Maxim,2024-12-06,37
+PEM0058,"tolong refund lama banget, udah seminggu belum masuk tolong dibantu",Pembayaran,1,Maxim,2025-04-05,67
+APL0108,kenapa tampilan aplikasi berantakan di hp saya kapan dibenerin,Aplikasi,3,Grab,2024-04-22,62
+PRO0027,"lagi promo hanya untuk user baru, lama jadi gak dapat tolong dibantu",Promo,1,Gojek,2024-09-26,68
+PRO0032,hari ini promo gak bisa dipakai padahal syarat terpenuhi,Promo,1,Maxim,2025-05-19,56
+APL0132,baru aja apliksi update malah makin lemot nih,Aplikasi,3,Maxim,2024-11-14,45
+PEM0076,tolong voucher gak bisa dipakai padahal masih valid tolong dibantu,Pembayaran,3,Maxim,2024-05-09,66
+PEM0084,"tolong metode pembayaran error, coba berkali-kali gagal nih",Pembayaran,1,Maxim,2024-04-05,59
+APL0074,"hai aplikasi sering crash di hp saya, frustasi tolong dibantu",Aplikasi,3,Gojek,2024-06-12,61
+LAI0104,hari ini cs lambat merespon keluhan saya banget,Lainnya,1,Maxim,2025-01-05,47
+PRO0136,hari ini notifikasi promo spam terus,Promo,1,Maxim,2024-09-08,36
+ORD0022,udah status tracking order gak update nih,Order,2,Gojek,2025-04-29,41
+PEM0047,"mohon pembayaran double charge, minta bantuan cs nih",Pembayaran,2,Grab,2024-03-16,52
+ORD0055,hari ini order dibatalkan driver setelah lama nunggu kecewa,Order,1,Grab,2024-11-01,59
+PRO0039,tolong cashback promo lama cairnya kecewa,Promo,1,Maxim,2024-04-12,41
+LAI0137,kenapa fitur loyalty point kurang menarik kecewa,Lainnya,1,Gojek,2024-09-23,48
+LAI0099,hari ini saran untuk perbaikan sistem ya,Lainnya,1,Gojek,2024-05-16,40
+LAI0060,kenapa saran untuk perbaikan sistem nih,Lainnya,2,Maxim,2024-11-07,39
+PRO0019,"barusan promo hanya untuk user baru, lama jadi gak dapat ya",Promo,3,Gojek,2024-01-01,59
+LAI0017,komplain lewat app gak ditanggapi pls,Lainnya,1,Maxim,2025-08-07,37
+PRO0045,hai promo stack gak bisa digabung pls,Promo,1,Maxim,2025-08-13,37
+LAI0010,udah update kebijakan privacy memberatkan,Lainnya,3,Gojek,2024-08-05,41
+ORD0106,kenapa batasan order harian gak transparan kapan dibenerin,Order,1,Maxim,2024-11-21,58
+LAI0108,hari ini pelayanan customer service kurang memuaskan ya,Lainnya,2,Gojek,2024-04-28,55
+ORD0127,lagi order food lama banget sampai ya,Order,1,Gojek,2024-03-12,37
+DRI0085,baru aja driver bilang orderan sepi jadi minta naik tarif kapan dibenerin,Driver,1,Gojek,2024-11-26,73
+APL0092,barusan fitur chat di aplikasi sering error tlg dibantu,Aplikasi,3,Grab,2025-07-12,55
+PRO0098,tolong voucher gratis ongkir gak berfungsi nih,Promo,1,Grab,2024-09-19,46
+APL0009,"kenapa notifikasi order gak masuk, ketinggalan kecewa",Aplikasi,1,Maxim,2025-01-25,53
+ORD0074,"kenapa orderan hilang di sistem, ga ada konfirmasi pls",Order,2,Maxim,2025-08-13,54
+DRI0035,"barusan driver nyasar terus, gak ngerti jalan sama sekali bgt",Driver,1,Maxim,2025-03-05,61
+ORD0090,hai order dibatalkan sistem tanpa alasan tolong dibantu,Order,1,Grab,2025-05-31,55
+APL0020,mohon fitur promo di aplikasi gak bisa diklik tolong dibantu,Aplikasi,1,Maxim,2024-11-15,60
+PRO0054,baru aja promo flash sale habis dalam hitungan detik ya,Promo,1,Maxim,2024-02-05,55
+LAI0127,hari ini kebijakan perusahaan kurang jelas dong,Lainnya,1,Gojek,2024-12-08,47
+LAI0011,kenapa ada perubahan tarif mendadak nih,Lainnya,2,Grab,2025-07-17,39
+LAI0096,barusan overall service quality menurun banget,Lainnya,1,Grab,2025-02-15,46
+PRO0133,udah kode referral gak valid terus banget,Promo,1,Gojek,2024-03-08,41
+DRI0095,tlg drivernya bilang orderan sepi jadi minta naik tarif nih,Driver,1,Maxim,2024-05-09,59
+ORD0113,hai orderan masuk tapi drivernya ga datang dong,Order,2,Gojek,2025-06-30,47
+APL0090,barusan apliksi force close terus saat pembayaran kecewa,Aplikasi,3,Maxim,2024-12-11,56
+ORD0124,"hari ini minimal order ga jelas, tiba-tiba naik ya",Order,1,Gojek,2024-07-17,50
+PRO0090,hari ini promo cashback gak masuk ke saldo frustasi bgt,Promo,3,Grab,2025-08-13,55
+ORD0010,udah gak ada driver di area saya padahal jam sepi kapan dibenerin,Order,1,Grab,2025-07-11,65
+ORD0103,tlg order ga bisa diubah alamat drop dong,Order,2,Grab,2024-05-02,41
+LAI0036,baru aja keamanan data pribadi kurang dijaga dong,Lainnya,1,Grab,2024-10-16,49
+APL0056,"hai bug di aplikasi, orderan dobel terus pls",Aplikasi,1,Maxim,2025-04-28,44
+PEM0092,"hai pembayaran cash ditolak driver, harus transfer kecewa",Pembayaran,2,Gojek,2024-11-18,57
+PEM0097,tolong sistem pembayaran sering down kapan dibenerin,Pembayaran,1,Gojek,2024-03-10,52
+LAI0012,hai cs lambat merespon keluhan saya pls,Lainnya,2,Gojek,2024-01-30,39
+APL0067,fitur chat di aplikasi sering error banget,Aplikasi,1,Grab,2025-06-11,42
+DRI0004,"hai driver ngegas terus, bikin deg-degan pls",Driver,1,Maxim,2025-04-15,44
+PRO0042,baru aja diskon 50% ga muncul di apliksi nih,Promo,1,Gojek,2025-02-11,44
+LAI0054,udah kebijakan perusahaan kurang jelas kecewa,Lainnya,3,Maxim,2024-08-30,45
+PRO0012,baru aja notifikasi promo spam terus ya,Promo,1,Maxim,2024-11-10,39
+PRO0138,baru aja promo flash sale habis dalam hitungan detik tolong dibantu,Promo,1,Gojek,2025-04-17,67
+ORD0096,"minimal order ga jelas, tiba-tiba naik frustasi banget",Order,1,Gojek,2024-02-27,54
+PRO0125,tolong notifikasi promo spam terus banget,Promo,3,Gojek,2024-07-26,41
+PRO0083,lagi promo flash sale habis dalam hitungan detik tlg dibantu,Promo,2,Gojek,2024-03-09,60
+DRI0098,tolong driver cancel orderan terus padahal udah nunggu lama ya,Driver,1,Gojek,2024-09-11,62
+PRO0127,hai diskon 50% gak muncul di aplikasi frustasi banget,Promo,1,Gojek,2024-11-21,53
+ORD0123,hai gagal order karena koneksi apliksi nih,Order,3,Gojek,2024-12-18,42
+PEM0106,hari ini gopay saya di-hold tanpa pemberitahuan dong,Pembayaran,3,Grab,2024-03-19,52
+ORD0052,barusan order dibatalkan sistem tanpa alasan tolong dibantu,Order,2,Gojek,2025-01-27,59
+DRI0047,tolong driver gak bisa bahasa Indonesia dengan baik banget,Driver,1,Gojek,2025-02-26,58
+DRI0032,baru aja drivernya bilang orderan sepi jadi minta naik tarif ya,Driver,1,Maxim,2025-08-16,63
+APL0050,"kenapa aplikasi gak bisa login, minta verifikasi terus kapan dibenerin",Aplikasi,3,Grab,2025-08-07,70
+DRI0134,kenapa driver gak pakai masker dan kurang ramah kapan dibenerin,Driver,2,Gojek,2025-05-09,63
+DRI0027,"driver nyasar terus, gak ngerti jalan sama sekali tolong dibantu",Driver,1,Gojek,2024-09-11,64
+LAI0038,hai proses verifikasi akun lama nih,Lainnya,2,Maxim,2024-09-01,35
+APL0080,"hai notifikasi order ga masuk, ketinggalan kapan dibenerin",Aplikasi,1,Maxim,2024-11-23,58
+ORD0039,kenapa order food lama banget sampai nih,Order,3,Gojek,2024-11-01,40
+PEM0078,"barusan pembayaran cash ditolak driver, harus transfer nih",Pembayaran,1,Grab,2024-04-05,58
+APL0138,baru aja tampilan aplikasi berantakan di hp saya dong,Aplikasi,1,Gojek,2025-04-09,53
+PEM0118,baru aja saldo ovo gak terdeteksi di aplikasi dong,Pembayaran,3,Gojek,2025-02-07,50
+PRO0074,"barusan kode promo case sensitive, ribet ya",Promo,1,Gojek,2025-05-26,43
+PEM0091,"tolong metode pembayaran error, coba berkali-kali gagal tolong dibantu",Pembayaran,1,Gojek,2024-03-29,70
+ORD0142,"hari ini orderan hilang di sistem, gak ada konfirmasi nih",Order,2,Grab,2025-02-19,57
+ORD0048,hari ini order dibatalkan driver setelah lama nunggu nih,Order,1,Gojek,2024-05-20,56
+DRI0138,tolong driver minta dibayar cash padahal pilih gopay dong,Driver,1,Gojek,2025-03-27,57
+DRI0062,barusan driver gak pakai masker dan kurang ramah banget,Driver,2,Gojek,2024-09-06,55
+ORD0021,barusan order history hilang di aplikasi dong,Order,1,Maxim,2024-10-19,45
+PRO0047,barusan voucher hangus tanpa pemberitahuan nih,Promo,1,Grab,2024-12-11,46
+DRI0128,hai driver gak bisa bahasa Indonesia dengan baik banget,Driver,1,Grab,2024-04-02,55
+LAI0126,saran untuk perbaikan sistem dong,Lainnya,1,Grab,2025-01-09,33
+ORD0070,tolong order food lama banget sampai dong,Order,1,Maxim,2025-01-29,41
+DRI0064,hari ini driver cancel orderan terus padahal udah nunggu lama bgt,Driver,1,Maxim,2025-04-20,65
+DRI0014,udah driver minta tip padahal tarif sudah sesuai aplikasi tolong dibantu,Driver,1,Gojek,2025-07-20,72
+APL0006,lagi error 500 di aplikasi pas checkout frustasi banget,Aplikasi,1,Maxim,2024-02-14,55
+DRI0040,"barusan drivernya datang telat banget, lebih dari 20 menit frustasi banget",Driver,1,Gojek,2024-04-16,74
+ORD0042,order dibatalkan driver setelah lama nunggu kecewa,Order,1,Maxim,2024-12-17,50
+PEM0079,kenapa saldo terpotong tapi orderan gak jalan pls,Pembayaran,2,Maxim,2024-01-03,49
+APL0037,"baru aja aplikasi sering crash di hp saya, frustasi kecewa",Aplikasi,2,Gojek,2025-05-28,58
+LAI0013,lagi ada perubahan tarif mendadak pls,Lainnya,2,Maxim,2024-02-06,37
+APL0066,tolong apliksi makan baterai banyak banget ya,Aplikasi,2,Grab,2024-02-07,45
+LAI0041,barusan keamanan data pribadi kurang dijaga kapan dibenerin,Lainnya,1,Gojek,2025-07-22,59
+DRI0052,tolong driver minta dibayar cash padahal pilih gopay kecewa,Driver,1,Grab,2025-03-20,59
+PEM0037,"udah pembayaran double charge, minta bantuan cs tolong dibantu",Pembayaran,2,Maxim,2024-09-05,62
+PRO0148,"barusan syarat promo ribet banget, susah dipenuhi kapan dibenerin",Promo,2,Gojek,2024-01-07,65
+PRO0119,mohon promo cashback gak masuk ke saldo frustasi banget,Promo,3,Gojek,2024-01-23,55
+PRO0124,"barusan promo hanya untuk user baru, lama jadi gak dapat ya",Promo,2,Grab,2024-12-03,59
+APL0145,"kenapa aplikasi error terus pas mau order, loading lama kapan dibenerin",Aplikasi,2,Gojek,2025-01-23,71
+PRO0101,udah promo yang diiklankan beda dengan realita dong,Promo,1,Grab,2024-12-22,51
+APL0101,aplikasi keluar sendiri tanpa alasan dong,Aplikasi,3,Grab,2025-01-09,41
+PRO0126,hari ini promo flash sale habis dalam hitungan detik ya,Promo,1,Gojek,2025-08-01,55
+ORD0011,lagi gak bisa order karena error lokasi tolong dibantu,Order,1,Grab,2025-03-26,54
+ORD0005,baru aja batasan order harian gak transparan,Order,2,Gojek,2025-03-20,44
+LAI0146,ada bug di fitur chat cs tolong dibantu,Lainnya,1,Grab,2024-04-04,39
+APL0119,mohon aplikasi makan baterai banyak banget banget,Aplikasi,2,Gojek,2024-10-05,49
+APL0051,kenapa error 500 di aplikasi pas checkout tolong dibantu,Aplikasi,1,Maxim,2024-07-23,56
+APL0011,mohon aplikasi keluar sendiri tanpa alasan tolong dibantu,Aplikasi,1,Grab,2025-04-09,57
+ORD0105,baru aja order food lama banget sampai ya,Order,2,Maxim,2024-02-22,41
+PRO0129,"hai syarat promo ribet banget, susah dipenuhi ya",Promo,2,Maxim,2024-09-30,48
+PEM0101,udah kode promo gak terapply di pembayaran kecewa,Pembayaran,3,Grab,2024-03-08,49
+PRO0102,hai promo stack gak bisa digabung banget,Promo,1,Gojek,2025-01-26,40
+ORD0026,kenapa order dibatalkan sistem tanpa alasan kapan dibenerin,Order,3,Maxim,2025-03-02,59
+LAI0021,hari ini fitur loyalty point kurang menarik,Lainnya,1,Grab,2024-07-13,43
+DRI0105,driver minta tip padahal tarif sudah sesuai aplikasi ya,Driver,2,Grab,2024-10-22,55
+ORD0115,"hai minimal order ga jelas, tiba-tiba naik ya",Order,1,Gojek,2024-03-30,45
+PEM0089,hai voucher gak bisa dipakai padahal masih valid pls,Pembayaran,2,Maxim,2024-05-16,52
+DRI0001,"udah drivernya motornya rusak, banyak getar",Driver,2,Maxim,2024-01-28,43
+LAI0089,baru aja saran untuk perbaikan sistem dong,Lainnya,1,Gojek,2024-05-23,42
+ORD0111,udah order food lama banget sampai dong,Order,1,Maxim,2024-01-26,39
+DRI0080,"hai drivernya datang telat banget, lebih dari 20 menit kecewa",Driver,3,Grab,2025-01-19,61
+APL0055,hari ini versi terbaru apliksi malah banyak error pls,Aplikasi,1,Gojek,2024-08-17,53
+DRI0034,hari ini driver cancel orderan terus padahal udah nunggu lama dong,Driver,1,Grab,2024-08-28,66
+LAI0025,ada bug di fitur chat cs kecewa,Lainnya,1,Gojek,2024-11-24,31
+ORD0058,tolong estimasi waktu order gak akurat sama sekali banget,Order,1,Grab,2024-05-06,57
+PEM0127,hai saldo ovo gak terdeteksi di aplikasi kecewa,Pembayaran,1,Gojek,2024-01-23,47
+ORD0004,udah gak bisa order karena error lokasi ya,Order,1,Maxim,2024-12-12,42
+PEM0066,pembayaran cashless sering bermasalah pls,Pembayaran,1,Maxim,2025-01-28,41
+DRI0091,hari ini driver ngomel-ngomel karena macet frustasi banget,Driver,2,Grab,2024-12-04,58
+PEM0039,tolong tagihan lebih mahal dari yang tertera di apliksi tolong dibantu,Pembayaran,1,Grab,2025-01-04,70
+ORD0114,"mohon orderan hilang di sistem, gak ada konfirmasi banget",Order,1,Maxim,2024-07-29,57
+PEM0045,hari ini invoice gak sesuai dengan yang dibayar ya,Pembayaran,3,Maxim,2025-04-17,50
+LAI0026,kenapa ada perubahan tarif mendadak nih,Lainnya,3,Grab,2024-04-30,39
+APL0091,"apliksi sering crash di hp saya, frustasi dong",Aplikasi,2,Maxim,2024-09-28,46
+DRI0013,hai driver ngomel-ngomel karena macet,Driver,1,Maxim,2025-03-08,37
+PEM0015,baru aja pembayaran dengan kartu kredit error kapan dibenerin,Pembayaran,1,Maxim,2024-05-23,61
+PRO0000,"udah promo hanya untuk user baru, lama jadi ga dapat kecewa",Promo,1,Grab,2025-06-07,59
+PEM0087,tolong tagihan lebih mahal dari yang tertera di apliksi kecewa,Pembayaran,1,Maxim,2024-01-09,62
+APL0123,kenapa fitur chat di apliksi sering error pls,Aplikasi,1,Gojek,2025-08-10,45
+APL0016,mohon fitur promo di aplikasi gak bisa diklik ya,Aplikasi,1,Maxim,2024-12-24,48
+LAI0090,ada perubahan tarif mendadak kecewa,Lainnya,2,Grab,2024-11-11,35
+LAI0142,hari ini fitur loyalty point kurang menarik ya,Lainnya,1,Grab,2025-02-18,46
+PRO0046,tolong notifikasi promo spam terus nih,Promo,2,Gojek,2025-04-02,38
+LAI0068,tolong pelayanan customer service kurang memuaskan kapan dibenerin,Lainnya,3,Gojek,2025-06-29,66
+ORD0034,mohon estimasi waktu order gak akurat sama sekali nih,Order,3,Grab,2024-01-10,53
+LAI0130,lagi keamanan data pribadi kurang dijaga pls,Lainnya,1,Maxim,2025-04-26,44
+ORD0054,"orderan cancel otomatis terus, ga ada drivernya banget",Order,1,Gojek,2024-05-12,54
+LAI0081,hai ada gangguan server sering ya,Lainnya,2,Grab,2024-04-18,33
+APL0093,baru aja aplikasi hang saat pilih metode bayar banget,Aplikasi,1,Gojek,2025-04-09,53
+ORD0116,"tolong lama banget dapet driver, nunggu 30 menit nih",Order,1,Grab,2024-09-21,52
+ORD0112,hari ini status tracking order gak update frustasi bgt,Order,3,Grab,2024-07-16,54
+PRO0086,hai batas pemakaian promo terlalu ketat,Promo,2,Grab,2024-03-22,39
+APL0039,aplikasi force close terus saat pembayaran banget,Aplikasi,2,Maxim,2025-06-19,49
+LAI0032,kenapa saran untuk perbaikan sistem pls,Lainnya,3,Gojek,2025-06-30,39
+PRO0099,barusan diskon promo gak terapply di total bayar tolong dibantu,Promo,1,Grab,2024-11-28,63
+ORD0025,kenapa order food lama banget sampai nih,Order,3,Gojek,2024-04-10,40
+PRO0081,udah promo gak berlaku untuk metode bayar tertentu ya,Promo,1,Grab,2024-09-01,53
+ORD0060,status order stuck di mencari driver,Order,2,Maxim,2024-05-06,36
+DRI0058,udah driver bilang location salah terus padahal udah bener kecewa,Driver,2,Maxim,2025-03-28,65
+ORD0024,lagi order dibatalkan drivernya setelah lama nunggu banget,Order,1,Gojek,2025-01-16,58
+ORD0110,baru aja status tracking order gak update banget,Order,2,Gojek,2024-09-06,48
+LAI0106,tlg ada iklan terlalu banyak di aplikasi kapan dibenerin,Lainnya,1,Maxim,2024-02-25,56
+PRO0147,kode referral gak valid terus kapan dibenerin,Promo,1,Gojek,2025-05-20,45
+APL0102,apliksi lambat banget loading drivernya tolong dibantu,Aplikasi,1,Grab,2025-07-20,54
+DRI0021,mohon driver bilang orderan sepi jadi minta naik tarif nih,Driver,1,Maxim,2025-03-24,58
+PEM0013,hari ini gopay saya di-hold tanpa pemberitahuan kecewa,Pembayaran,1,Grab,2024-07-19,54
+ORD0009,status order stuck di mencari drivernya banget,Order,1,Gojek,2025-04-29,46
+APL0010,kenapa fitur promo di aplikasi gak bisa diklik kapan dibenerin,Aplikasi,3,Maxim,2024-04-27,62
+APL0126,hari ini error 500 di aplikasi pas checkout frustasi banget,Aplikasi,2,Grab,2025-04-24,59
+APL0041,"hai bug di apliksi, orderan dobel terus pls",Aplikasi,1,Maxim,2024-09-15,43
+PEM0085,kenapa saldo ovo gak terdeteksi di aplikasi dong,Pembayaran,1,Grab,2024-02-23,48
+LAI0055,kenapa dokumentasi bantuan kurang lengkap tolong dibantu,Lainnya,1,Maxim,2024-02-08,56
+PEM0113,hari ini tagihan lebih mahal dari yang tertera di apliksi kapan dibenerin,Pembayaran,2,Maxim,2024-11-07,73
+ORD0041,tolong order food lama banget sampai,Order,1,Grab,2025-03-04,36
+PEM0043,"udah refund lama banget, udah seminggu belum masuk pls",Pembayaran,2,Gojek,2025-08-12,54
+LAI0019,kenapa pelayanan customer service kurang memuaskan tolong dibantu,Lainnya,1,Grab,2025-04-07,65
+PEM0008,mohon pembayaran dengan kartu kredit error pls,Pembayaran,1,Maxim,2024-07-13,46
+PRO0061,hari ini promo stack gak bisa digabung tlg dibantu,Promo,3,Grab,2025-02-03,50
+DRI0130,kenapa driver cancel orderan terus padahal udah nunggu lama pls,Driver,2,Maxim,2025-02-25,63
+PRO0063,kenapa notifikasi promo spam terus tlg dibantu,Promo,1,Gojek,2024-10-23,46
+LAI0121,kenapa saran untuk perbaikan sistem bgt,Lainnya,2,Gojek,2024-11-08,39
+DRI0099,udah driver bilang orderan sepi jadi minta naik tarif kecewa,Driver,2,Grab,2025-01-24,60
+PEM0072,baru aja pembayaran gagal terus padahal saldo cukup nih,Pembayaran,2,Gojek,2024-04-30,55
+DRI0087,"baru aja drivernya nya kasar banget, bilang-bilang aneh pas di jalan pls",Driver,1,Grab,2024-12-14,72
+ORD0008,tolong sistem order sering error di jam peak,Order,1,Gojek,2025-05-06,44
+PEM0030,hai biaya admin aneh muncul tiba-tiba pls,Pembayaran,2,Grab,2025-02-10,41
+APL0064,"lagi maps di aplikasi gak akurat, lokasi driver salah banget",Aplikasi,2,Gojek,2024-12-06,60
+ORD0016,barusan order history hilang di apliksi ya,Order,1,Gojek,2024-06-20,42
+DRI0121,lagi driver ngomel-ngomel karena macet pls,Driver,2,Gojek,2024-11-25,42
+PRO0014,hai promo cashback gak masuk ke saldo banget,Promo,2,Gojek,2024-02-23,44
+DRI0020,"tlg driver merokok di dalam mobil, bau bgt kapan dibenerin",Driver,2,Gojek,2025-03-09,58
+PRO0100,baru aja promo cashback gak masuk ke saldo kecewa,Promo,3,Gojek,2024-11-03,49
+DRI0071,"baru aja driver ngegas terus, bikin deg-degan",Driver,2,Maxim,2025-03-05,45
+DRI0106,"baru aja driver nyasar terus, gak ngerti jalan sama sekali nih",Driver,2,Grab,2025-07-06,62
+APL0120,barusan apliksi update malah makin lemot kecewa,Aplikasi,2,Maxim,2024-08-19,47
+LAI0110,lagi ada iklan terlalu banyak di apliksi banget,Lainnya,1,Gojek,2025-01-19,47
+PEM0135,"lagi saldo gopay terpotong dua kali, minta refund kecewa",Pembayaran,1,Grab,2024-02-29,56
+DRI0102,tolong driver minta tip padahal tarif sudah sesuai aplikasi,Driver,2,Gojek,2024-10-25,59

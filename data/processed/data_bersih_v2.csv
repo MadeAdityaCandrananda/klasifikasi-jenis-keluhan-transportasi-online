@@ -1,0 +1,901 @@
+id,teks,teks_clean,label,group,split
+DRI0070,udah driver bilang location salah terus padahal udah bener tolong dibantu,udah driver bilang location salah terus padahal udah bener bantu,Driver,driver bilang location salah terus padahal udah bener,train
+LAI0077,tolong ada fitur yang dijanjikan tapi belum ada dong,fitur janji,Lainnya,ada fitur yang dijanjikan tapi belum ada,train
+APL0081,hai aplikasi lambat banget loading driver frustasi banget,aplikasi lambat loading driver,Aplikasi,aplikasi lambat banget loading driver,train
+ORD0138,lagi sistem order sering error di jam peak,sistem order sering error jam peak,Order,sistem order sering error di jam peak,val
+DRI0039,"lagi driver merokok di dalam mobil, bau banget dong",driver rokok mobil bau,Driver,"driver merokok di dalam mobil, bau",train
+PRO0131,"tolong kode promo case sensitive, ribet frustasi banget",kode promo case sensitive ribet,Promo,"kode promo case sensitive, ribet",test
+APL0149,"tolong aplikasi sering crash di hp saya, frustasi frustasi banget",aplikasi sering crash,Aplikasi,"aplikasi sering crash di hp saya, frustasi",train
+DRI0110,baru aja driver gak pakai masker dan kurang ramah dong,baru aja driver gak pakai masker kurang ramah,Driver,driver gak pakai masker dan kurang ramah,train
+DRI0072,barusan driver bilang orderan sepi jadi minta naik tarif banget,barusan driver bilang order sepi jadi minta naik tarif,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+DRI0086,kenapa drivernya minta tip padahal tarif sudah sesuai apliksi kapan dibenerin,driver minta tip padahal tarif sesuai aplikasi kapan dibenerin,Driver,driver minta tip padahal tarif sudah sesuai aplikasi,train
+DRI0139,"lagi drivernya motornya rusak, banyak getar ya",driver motor rusak banyak getar,Driver,"driver motornya rusak, banyak getar",val
+ORD0083,hari ini order food lama banget sampai kecewa,hari order food lama,Order,order food lama banget sampai,train
+LAI0051,hai cs lambat merespon keluhan saya,lambat merespon keluh,Lainnya,cs lambat merespon keluhan saya,train
+DRI0120,"barusan driver datang telat banget, lebih dari 20 menit kecewa",barusan driver datang telat lebih menit,Driver,"driver datang telat banget, lebih dari 20 menit",val
+PRO0111,baru aja voucher gratis ongkir gak berfungsi,baru aja voucher gratis ongkir gak fungsi,Promo,voucher gratis ongkir gak berfungsi,train
+ORD0140,"lama banget dapet drivernya, nunggu 30 menit pls",lama dapet driver nunggu menit,Order,"lama banget dapet driver, nunggu 30 menit",train
+APL0018,kenapa apliksi ga support bahasa Indonesia dengan baik,aplikasi gak support bahasa indonesia baik,Aplikasi,aplikasi gak support bahasa indonesia dengan baik,train
+PEM0122,lagi sistem pembayaran sering down banget,sistem bayar sering down,Pembayaran,sistem pembayaran sering down,train
+PEM0147,"barusan saldo gopay terpotong dua kali, minta refund tolong dibantu",barusan saldo gopay potong kali minta refund bantu,Pembayaran,"saldo gopay terpotong dua kali, minta refund",train
+DRI0067,hari ini driver minta dibayar cash padahal pilih gopay kapan dibenerin,hari driver minta bayar cash padahal pilih gopay kapan dibenerin,Driver,driver minta dibayar cash padahal pilih gopay,train
+APL0061,aplikasi gak bisa refresh lokasi kecewa,aplikasi gak refresh lokasi,Aplikasi,aplikasi gak bisa refresh lokasi,train
+PRO0141,udah voucher hangus tanpa pemberitahuan pls,udah voucher hangus pemberitahuan,Promo,voucher hangus tanpa pemberitahuan,train
+PRO0088,hari ini kode referral gak valid terus,hari kode referral gak valid terus,Promo,kode referral gak valid terus,train
+PEM0033,tolong gopay saya di-hold tanpa pemberitahuan tolong dibantu,gopay hold pemberitahuan bantu,Pembayaran,gopay saya di-hold tanpa pemberitahuan,test
+ORD0092,udah order dibatalkan sistem tanpa alasan kecewa,udah order batal sistem alas,Order,order dibatalkan sistem tanpa alasan,train
+PEM0044,udah kode promo gak terapply di pembayaran nih,udah kode promo gak terapply bayar,Pembayaran,kode promo gak terapply di pembayaran,train
+DRI0030,"udah driver ugal-ugalan, ngebut di jalanan sempit kapan dibenerin",udah driver ugal ugalan ngebut jalan sempit kapan dibenerin,Driver,"driver ugal-ugalan, ngebut di jalanan sempit",test
+LAI0087,lagi proses verifikasi akun lama dong,proses verifikasi akun lama,Lainnya,proses verifikasi akun lama,train
+PRO0058,lagi promo flash sale habis dalam hitungan detik tolong dibantu,promo flash sale habis hitung detik bantu,Promo,promo flash sale habis dalam hitungan detik,train
+ORD0072,"barusan minimal order gak jelas, tiba-tiba naik kapan dibenerin",barusan minimal order gak jelas tiba tiba naik kapan dibenerin,Order,"minimal order gak jelas, tiba-tiba naik",test
+APL0110,"aplikasi gak bisa login, minta verifikasi terus kecewa",aplikasi gak login minta verifikasi terus,Aplikasi,"aplikasi gak bisa login, minta verifikasi terus",train
+LAI0006,hai dokumentasi bantuan kurang lengkap kapan dibenerin,dokumentasi bantu kurang lengkap kapan dibenerin,Lainnya,dokumentasi bantuan kurang lengkap,test
+APL0148,aplikasi gak support bahasa Indonesia dengan baik banget,aplikasi gak support bahasa indonesia baik,Aplikasi,aplikasi gak support bahasa indonesia dengan baik,train
+ORD0081,udah order dibatalkan driver setelah lama nunggu,udah order batal driver lama nunggu,Order,order dibatalkan driver setelah lama nunggu,val
+PRO0015,voucher hangus tanpa pemberitahuan dong,voucher hangus pemberitahuan,Promo,voucher hangus tanpa pemberitahuan,train
+PRO0075,lagi batas pemakaian promo terlalu ketat,batas pakai promo terlalu ketat,Promo,batas pemakaian promo terlalu ketat,train
+DRI0023,"mohon drivernya motornya rusak, banyak getar",driver motor rusak banyak getar,Driver,"driver motornya rusak, banyak getar",val
+ORD0139,estimasi waktu order gak akurat sama sekali banget,estimasi waktu order gak akurat sama sekali,Order,estimasi waktu order gak akurat sama sekali,train
+PEM0131,tolong refund ke rekening lama prosesnya,refund rekening lama proses,Pembayaran,refund ke rekening lama prosesnya,val
+APL0059,aplikasi update malah makin lemot banget,aplikasi update malah makin lambat,Aplikasi,aplikasi update malah makin lemot,train
+DRI0063,"hai drivernya nya kasar banget, bilang-bilang aneh pas di jalan tolong dibantu",driver kasar bilang bilang aneh pas jalan bantu,Driver,"driver nya kasar banget, bilang-bilang aneh pas di jalan",test
+APL0089,hari ini fitur chat di apliksi sering error nih,hari fitur chat aplikasi sering error,Aplikasi,fitur chat di aplikasi sering error,train
+PEM0070,barusan voucher ga bisa dipakai padahal masih valid dong,barusan voucher gak pakai padahal valid,Pembayaran,voucher gak bisa dipakai padahal masih valid,val
+PRO0144,udah promo cashback gak masuk ke saldo frustasi banget,udah promo cashback gak masuk saldo,Promo,promo cashback gak masuk ke saldo,train
+PRO0052,notifikasi promo spam terus,notifikasi promo spam terus,Promo,notifikasi promo spam terus,train
+PRO0025,udah cashback promo lama cairnya kecewa,udah cashback promo lama cair,Promo,cashback promo lama cairnya,test
+APL0065,"lagi aplikasi sering crash di hp saya, frustasi frustasi banget",aplikasi sering crash,Aplikasi,"aplikasi sering crash di hp saya, frustasi",train
+ORD0069,lagi gak bisa order karena error lokasi pls,gak order error lokasi,Order,gak bisa order karena error lokasi,train
+ORD0044,tlg gagal order karena koneksi apliksi nih,gagal order koneksi aplikasi,Order,gagal order karena koneksi aplikasi,train
+LAI0082,hai komplain lewat app ga ditanggapi,komplain lewat aplikasi gak tanggap,Lainnya,komplain lewat app gak ditanggapi,train
+ORD0003,hai order ga bisa diubah alamat drop,order gak ubah alamat drop,Order,order gak bisa diubah alamat drop,val
+PEM0052,barusan invoice gak sesuai dengan yang dibayar banget,barusan invoice gak sesuai bayar,Pembayaran,invoice gak sesuai dengan yang dibayar,train
+ORD0099,udah gagal order karena koneksi aplikasi banget,udah gagal order koneksi aplikasi,Order,gagal order karena koneksi aplikasi,train
+APL0130,"aplikasi gak bisa login, minta verifikasi terus nih",aplikasi gak login minta verifikasi terus,Aplikasi,"aplikasi gak bisa login, minta verifikasi terus",train
+APL0097,barusan versi terbaru apliksi malah banyak error tolong dibantu,barusan versi baru aplikasi malah banyak error bantu,Aplikasi,versi terbaru aplikasi malah banyak error,train
+APL0063,baru aja versi terbaru aplikasi malah banyak error,baru aja versi baru aplikasi malah banyak error,Aplikasi,versi terbaru aplikasi malah banyak error,train
+DRI0137,kenapa driver ngomel-ngomel karena macet banget,driver ngomel ngomel macet,Driver,driver ngomel-ngomel karena macet,train
+PEM0096,"lagi saldo gopay terpotong dua kali, minta refund pls",saldo gopay potong kali minta refund,Pembayaran,"saldo gopay terpotong dua kali, minta refund",train
+PEM0002,hari ini ada biaya tambahan yang ga dijelaskan kapan dibenerin,hari biaya tambah gak jelas kapan dibenerin,Pembayaran,ada biaya tambahan yang gak dijelaskan,val
+ORD0093,mohon gagal order karena koneksi apliksi banget,gagal order koneksi aplikasi,Order,gagal order karena koneksi aplikasi,train
+DRI0044,hari ini driver minta alamat lengkap padahal sudah di maps tlg dibantu,hari driver minta alamat lengkap padahal maps bantu,Driver,driver minta alamat lengkap padahal sudah di maps,train
+PEM0090,"hai pembayaran cash ditolak driver, harus transfer frustasi banget",bayar cash tolak driver transfer,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+PRO0139,kenapa promo stack gak bisa digabung kecewa,promo stack gak gabung,Promo,promo stack gak bisa digabung,val
+PEM0148,lagi pembayaran cashless sering bermasalah kecewa,bayar cashless sering masalah,Pembayaran,pembayaran cashless sering bermasalah,train
+APL0058,"hari ini notifikasi order gak masuk, ketinggalan kecewa",hari notifikasi order gak masuk tinggal,Aplikasi,"notifikasi order gak masuk, ketinggalan",test
+APL0048,tlg aplikasi force close terus saat pembayaran kecewa,aplikasi force close terus bayar,Aplikasi,aplikasi force close terus saat pembayaran,val
+PRO0068,kenapa kode promo expired padahal baru didapat tolong dibantu,kode promo expired padahal baru dapat bantu,Promo,kode promo expired padahal baru didapat,val
+ORD0066,tlg sistem order sering error di jam peak dong,sistem order sering error jam peak,Order,sistem order sering error di jam peak,val
+PEM0028,hai pembayaran qris gagal terus nih,bayar qris gagal terus,Pembayaran,pembayaran qris gagal terus,train
+PEM0149,mohon tagihan lebih mahal dari yang tertera di aplikasi pls,tagih lebih mahal tera aplikasi,Pembayaran,tagihan lebih mahal dari yang tertera di aplikasi,train
+PRO0026,barusan cashback promo lama cairnya,barusan cashback promo lama cair,Promo,cashback promo lama cairnya,test
+ORD0133,"hai orderan hilang di sistem, gak ada konfirmasi",order hilang sistem gak konfirmasi,Order,"orderan hilang di sistem, gak ada konfirmasi",train
+LAI0076,barusan ada perubahan tarif mendadak dong,barusan ubah tarif dadak,Lainnya,ada perubahan tarif mendadak,val
+PEM0014,udah biaya admin aneh muncul tiba-tiba kecewa,udah biaya admin aneh muncul tiba tiba,Pembayaran,biaya admin aneh muncul tiba-tiba,train
+DRI0136,"kenapa driver ngegas terus, bikin deg-degan",driver ngegas terus bikin deg degan,Driver,"driver ngegas terus, bikin deg-degan",train
+LAI0093,mohon ada fitur yang dijanjikan tapi belum ada dong,fitur janji,Lainnya,ada fitur yang dijanjikan tapi belum ada,train
+PEM0061,hari ini pembayaran dengan kartu kredit error pls,hari bayar kartu kredit error,Pembayaran,pembayaran dengan kartu kredit error,train
+ORD0043,hari ini estimasi waktu order gak akurat sama sekali kapan dibenerin,hari estimasi waktu order gak akurat sama sekali kapan dibenerin,Order,estimasi waktu order gak akurat sama sekali,train
+DRI0060,kenapa driver minta tip padahal tarif sudah sesuai aplikasi frustasi banget,driver minta tip padahal tarif sesuai aplikasi,Driver,driver minta tip padahal tarif sudah sesuai aplikasi,train
+PRO0064,barusan cashback promo lama cairnya kapan dibenerin,barusan cashback promo lama cair kapan dibenerin,Promo,cashback promo lama cairnya,test
+ORD0075,mohon order history hilang di aplikasi pls,order history hilang aplikasi,Order,order history hilang di aplikasi,train
+APL0024,aplikasi hang saat pilih metode bayar banget,aplikasi hang pilih metode bayar,Aplikasi,aplikasi hang saat pilih metode bayar,val
+ORD0086,barusan order cancel tapi saldo tetap terpotong banget,barusan order cancel saldo tetap potong,Order,order cancel tapi saldo tetap terpotong,train
+DRI0066,baru aja driver bilang orderan sepi jadi minta naik tarif ya,baru aja driver bilang order sepi jadi minta naik tarif,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+LAI0070,udah fitur loyalty point kurang menarik pls,udah fitur loyalty point kurang tarik,Lainnya,fitur loyalty point kurang menarik,train
+LAI0027,tolong fitur baru malah bikin ribet nih,fitur baru malah bikin ribet,Lainnya,fitur baru malah bikin ribet,train
+PEM0081,"baru aja metode pembayaran error, coba berkali-kali gagal nih",baru aja metode bayar error coba kali kali gagal,Pembayaran,"metode pembayaran error, coba berkali-kali gagal",test
+ORD0035,tolong order dibatalkan sistem tanpa alasan kecewa,order batal sistem alas,Order,order dibatalkan sistem tanpa alasan,train
+APL0068,baru aja apliksi keluar sendiri tanpa alasan nih,baru aja aplikasi keluar sendiri alas,Aplikasi,aplikasi keluar sendiri tanpa alasan,train
+ORD0125,barusan gak bisa order karena error lokasi,barusan gak order error lokasi,Order,gak bisa order karena error lokasi,train
+PEM0046,"baru aja metode pembayaran error, coba berkali-kali gagal nih",baru aja metode bayar error coba kali kali gagal,Pembayaran,"metode pembayaran error, coba berkali-kali gagal",test
+ORD0095,baru aja gagal order karena koneksi aplikasi kecewa,baru aja gagal order koneksi aplikasi,Order,gagal order karena koneksi aplikasi,train
+LAI0050,lagi ada isu privasi yang mengkhawatirkan tolong dibantu,isu privasi khawatir bantu,Lainnya,ada isu privasi yang mengkhawatirkan,train
+LAI0059,baru aja cs lambat merespon keluhan saya kapan dibenerin,baru aja lambat merespon keluh kapan dibenerin,Lainnya,cs lambat merespon keluhan saya,train
+LAI0028,hari ini ada perubahan tarif mendadak pls,hari ubah tarif dadak,Lainnya,ada perubahan tarif mendadak,val
+PEM0098,mohon gopay saya di-hold tanpa pemberitahuan,gopay hold pemberitahuan,Pembayaran,gopay saya di-hold tanpa pemberitahuan,test
+DRI0076,udah driver minta dibayar cash padahal pilih gopay nih,udah driver minta bayar cash padahal pilih gopay,Driver,driver minta dibayar cash padahal pilih gopay,train
+APL0046,"tolong notifikasi order ga masuk, ketinggalan dong",notifikasi order gak masuk tinggal,Aplikasi,"notifikasi order gak masuk, ketinggalan",test
+PRO0031,"tlg promo area terbatas, ga cover lokasi saya dong",promo area batas gak cover lokasi,Promo,"promo area terbatas, gak cover lokasi saya",train
+LAI0001,lagi ada bug di fitur chat cs dong,bug fitur chat,Lainnya,ada bug di fitur chat cs,test
+ORD0120,udah order dibatalkan driver setelah lama nunggu,udah order batal driver lama nunggu,Order,order dibatalkan driver setelah lama nunggu,val
+PEM0105,tlg saldo ovo gak terdeteksi di aplikasi nih,saldo ovo gak deteksi aplikasi,Pembayaran,saldo ovo gak terdeteksi di aplikasi,train
+ORD0062,hari ini status order stuck di mencari driver nih,hari status order stuck cari driver,Order,status order stuck di mencari driver,test
+PEM0038,tolong saldo terpotong tapi orderan ga jalan tolong dibantu,saldo potong order gak jalan bantu,Pembayaran,saldo terpotong tapi orderan gak jalan,train
+LAI0145,lagi fitur loyalty point kurang menarik dong,fitur loyalty point kurang tarik,Lainnya,fitur loyalty point kurang menarik,train
+APL0077,"barusan maps di aplikasi gak akurat, lokasi driver salah ya",barusan maps aplikasi gak akurat lokasi driver salah,Aplikasi,"maps di aplikasi gak akurat, lokasi driver salah",train
+PRO0069,hai promo gak bisa dipakai padahal syarat terpenuhi banget,promo gak pakai padahal syarat penuh,Promo,promo gak bisa dipakai padahal syarat terpenuhi,train
+APL0054,hai aplikasi gak bisa refresh lokasi banget,aplikasi gak refresh lokasi,Aplikasi,aplikasi gak bisa refresh lokasi,train
+PRO0145,tolong voucher gratis ongkir ga berfungsi ya,voucher gratis ongkir gak fungsi,Promo,voucher gratis ongkir gak berfungsi,train
+APL0042,tolong apliksi ga support bahasa Indonesia dengan baik pls,aplikasi gak support bahasa indonesia baik,Aplikasi,aplikasi gak support bahasa indonesia dengan baik,train
+LAI0124,kenapa pelayanan customer service kurang memuaskan tolong dibantu,layan customer service kurang muas bantu,Lainnya,pelayanan customer service kurang memuaskan,train
+LAI0044,baru aja fitur baru malah bikin ribet frustasi banget,baru aja fitur baru malah bikin ribet,Lainnya,fitur baru malah bikin ribet,train
+LAI0024,ada bug di fitur chat cs kecewa,bug fitur chat,Lainnya,ada bug di fitur chat cs,test
+ORD0031,udah orderan masuk tapi driver gak datang dong,udah order masuk driver gak datang,Order,orderan masuk tapi driver gak datang,train
+LAI0084,udah pengalaman overall kurang nyaman kecewa,udah alam overall kurang nyaman,Lainnya,pengalaman overall kurang nyaman,train
+ORD0015,hai gak ada driver di area saya padahal jam sepi tolong dibantu,gak driver area padahal jam sepi bantu,Order,gak ada driver di area saya padahal jam sepi,train
+LAI0057,kenapa dokumentasi bantuan kurang lengkap kapan dibenerin,dokumentasi bantu kurang lengkap kapan dibenerin,Lainnya,dokumentasi bantuan kurang lengkap,test
+LAI0135,hai ada perubahan tarif mendadak,ubah tarif dadak,Lainnya,ada perubahan tarif mendadak,val
+DRI0096,hai driver ngomel-ngomel karena macet,driver ngomel ngomel macet,Driver,driver ngomel-ngomel karena macet,train
+LAI0141,mohon kebijakan perusahaan kurang jelas frustasi banget,bijak usaha kurang jelas,Lainnya,kebijakan perusahaan kurang jelas,train
+PEM0026,mohon biaya admin aneh muncul tiba-tiba kecewa,biaya admin aneh muncul tiba tiba,Pembayaran,biaya admin aneh muncul tiba-tiba,train
+APL0144,hai aplikasi lambat banget loading driver ya,aplikasi lambat loading driver,Aplikasi,aplikasi lambat banget loading driver,train
+APL0060,barusan apliksi makan baterai banyak banget frustasi banget,barusan aplikasi makan baterai banyak,Aplikasi,aplikasi makan baterai banyak,val
+PEM0140,"tlg pembayaran double charge, minta bantuan cs kapan dibenerin",bayar double charge minta bantu kapan dibenerin,Pembayaran,"pembayaran double charge, minta bantuan cs",train
+LAI0033,barusan fitur loyalty point kurang menarik ya,barusan fitur loyalty point kurang tarik,Lainnya,fitur loyalty point kurang menarik,train
+DRI0078,"barusan drivernya nya kasar banget, bilang-bilang aneh pas di jalan ya",barusan driver kasar bilang bilang aneh pas jalan,Driver,"driver nya kasar banget, bilang-bilang aneh pas di jalan",test
+APL0115,"barusan gps di apliksi berantakan, drivernya susah cari kapan dibenerin",barusan gps aplikasi beranta driver susah cari kapan dibenerin,Aplikasi,"gps di aplikasi berantakan, driver susah cari",test
+LAI0079,kenapa keamanan data pribadi kurang dijaga,aman data pribadi kurang jaga,Lainnya,keamanan data pribadi kurang dijaga,test
+PEM0128,"baru aja metode pembayaran error, coba berkali-kali gagal ya",baru aja metode bayar error coba kali kali gagal,Pembayaran,"metode pembayaran error, coba berkali-kali gagal",test
+DRI0141,baru aja driver minta dibayar cash padahal pilih gopay nih,baru aja driver minta bayar cash padahal pilih gopay,Driver,driver minta dibayar cash padahal pilih gopay,train
+ORD0132,hai batasan order harian gak transparan nih,batas order hari gak transparan,Order,batasan order harian gak transparan,test
+PRO0143,baru aja promo minimal order terlalu tinggi pls,baru aja promo minimal order terlalu tinggi,Promo,promo minimal order terlalu tinggi,train
+PEM0063,"lagi pembayaran cash ditolak drivernya, harus transfer dong",bayar cash tolak driver transfer,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+DRI0065,"hari ini driver salah alamat drop off, bikin bingung kecewa",hari driver salah alamat drop off bikin bingung,Driver,"driver salah alamat drop off, bikin bingung",train
+LAI0039,hari ini layanan di daerah saya kurang bagus ya,hari layan daerah kurang bagus,Lainnya,layanan di daerah saya kurang bagus,train
+APL0141,lagi aplikasi gak bisa refresh lokasi dong,aplikasi gak refresh lokasi,Aplikasi,aplikasi gak bisa refresh lokasi,train
+PRO0003,hai batas pemakaian promo terlalu ketat ya,batas pakai promo terlalu ketat,Promo,batas pemakaian promo terlalu ketat,train
+LAI0107,kenapa saran untuk perbaikan sistem banget,saran baik sistem,Lainnya,saran untuk perbaikan sistem,val
+ORD0036,udah order cancel tapi saldo tetap terpotong tolong dibantu,udah order cancel saldo tetap potong bantu,Order,order cancel tapi saldo tetap terpotong,train
+APL0085,barusan apliksi ga bisa refresh lokasi dong,barusan aplikasi gak refresh lokasi,Aplikasi,aplikasi gak bisa refresh lokasi,train
+APL0100,"aplikasi sering crash di hp saya, frustasi nih",aplikasi sering crash,Aplikasi,"aplikasi sering crash di hp saya, frustasi",train
+DRI0049,"udah driver nyasar terus, gak ngerti jalan sama sekali",udah driver nyasar terus gak ngerti jalan sama sekali,Driver,"driver nyasar terus, gak ngerti jalan sama sekali",test
+PRO0057,hari ini promo gak berlaku untuk metode bayar tertentu nih,hari promo gak laku metode bayar tentu,Promo,promo gak berlaku untuk metode bayar tertentu,train
+PEM0009,baru aja voucher gak bisa dipakai padahal masih valid banget,baru aja voucher gak pakai padahal valid,Pembayaran,voucher gak bisa dipakai padahal masih valid,val
+PRO0109,hai promo yang diiklankan beda dengan realita dong,promo iklan beda realita,Promo,promo yang diiklankan beda dengan realita,val
+APL0125,kenapa apliksi force close terus saat pembayaran,aplikasi force close terus bayar,Aplikasi,aplikasi force close terus saat pembayaran,val
+LAI0144,baru aja ada bug di fitur chat cs nih,baru aja bug fitur chat,Lainnya,ada bug di fitur chat cs,test
+APL0015,udah aplikasi lambat banget loading driver,udah aplikasi lambat loading driver,Aplikasi,aplikasi lambat banget loading driver,train
+ORD0063,hai batasan order harian ga transparan nih,batas order hari gak transparan,Order,batasan order harian gak transparan,test
+DRI0033,drivernya bilang orderan sepi jadi minta naik tarif pls,driver bilang order sepi jadi minta naik tarif,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+DRI0031,"udah driver nya kasar banget, bilang-bilang aneh pas di jalan nih",udah driver kasar bilang bilang aneh pas jalan,Driver,"driver nya kasar banget, bilang-bilang aneh pas di jalan",test
+PRO0073,kenapa promo cashback ga masuk ke saldo kecewa,promo cashback gak masuk saldo,Promo,promo cashback gak masuk ke saldo,train
+PEM0104,"pembayaran cash ditolak driver, harus transfer ya",bayar cash tolak driver transfer,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+ORD0068,lagi status tracking order gak update tlg dibantu,status tracking order gak update bantu,Order,status tracking order gak update,train
+PEM0130,"udah saldo gopay terpotong dua kali, minta refund tolong dibantu",udah saldo gopay potong kali minta refund bantu,Pembayaran,"saldo gopay terpotong dua kali, minta refund",train
+DRI0109,tolong driver cancel orderan terus padahal udah nunggu lama kapan dibenerin,driver cancel order terus padahal udah nunggu lama kapan dibenerin,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+DRI0077,mohon driver tiba-tiba cancel tanpa alasan yang jelas dong,driver tiba tiba cancel alas jelas,Driver,driver tiba-tiba cancel tanpa alasan yang jelas,train
+PEM0112,saldo terpotong tapi orderan ga jalan tolong dibantu,saldo potong order gak jalan bantu,Pembayaran,saldo terpotong tapi orderan gak jalan,train
+PEM0012,lagi saldo ovo ga terdeteksi di apliksi tolong dibantu,saldo ovo gak deteksi aplikasi bantu,Pembayaran,saldo ovo gak terdeteksi di aplikasi,train
+DRI0082,hai driver gak bisa bahasa Indonesia dengan baik kecewa,driver gak bahasa indonesia baik,Driver,driver gak bisa bahasa indonesia dengan baik,val
+PEM0021,hai voucher ga bisa dipakai padahal masih valid frustasi bgt,voucher gak pakai padahal valid,Pembayaran,voucher gak bisa dipakai padahal masih valid,val
+PRO0049,lagi diskon 50% gak muncul di aplikasi nih,diskon gak muncul aplikasi,Promo,diskon 50% gak muncul di aplikasi,train
+PRO0093,"udah promo area terbatas, gak cover lokasi saya tolong dibantu",udah promo area batas gak cover lokasi bantu,Promo,"promo area terbatas, gak cover lokasi saya",train
+PEM0060,hari ini voucher gak bisa dipakai padahal masih valid ya,hari voucher gak pakai padahal valid,Pembayaran,voucher gak bisa dipakai padahal masih valid,val
+ORD0037,barusan orderan masuk tapi driver gak datang tlg dibantu,barusan order masuk driver gak datang bantu,Order,orderan masuk tapi driver gak datang,train
+ORD0014,udah orderan masuk tapi driver gak datang frustasi banget,udah order masuk driver gak datang,Order,orderan masuk tapi driver gak datang,train
+DRI0005,"udah driver nyasar terus, gak ngerti jalan sama sekali dong",udah driver nyasar terus gak ngerti jalan sama sekali,Driver,"driver nyasar terus, gak ngerti jalan sama sekali",test
+DRI0054,udah driver cancel orderan terus padahal udah nunggu lama,udah driver cancel order terus padahal udah nunggu lama,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+PRO0134,barusan cashback promo lama cairnya kapan dibenerin,barusan cashback promo lama cair kapan dibenerin,Promo,cashback promo lama cairnya,test
+ORD0012,mohon order cancel tapi saldo tetap terpotong nih,order cancel saldo tetap potong,Order,order cancel tapi saldo tetap terpotong,train
+PEM0023,kenapa biaya admin aneh muncul tiba-tiba dong,biaya admin aneh muncul tiba tiba,Pembayaran,biaya admin aneh muncul tiba-tiba,train
+PEM0067,baru aja saldo terpotong tapi orderan gak jalan tolong dibantu,baru aja saldo potong order gak jalan bantu,Pembayaran,saldo terpotong tapi orderan gak jalan,train
+DRI0097,kenapa drivernya cancel orderan terus padahal udah nunggu lama kapan dibenerin,driver cancel order terus padahal udah nunggu lama kapan dibenerin,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+PEM0144,"lagi pembayaran double charge, minta bantuan cs ya",bayar double charge minta bantu,Pembayaran,"pembayaran double charge, minta bantuan cs",train
+ORD0126,hai gagal order karena koneksi aplikasi nih,gagal order koneksi aplikasi,Order,gagal order karena koneksi aplikasi,train
+LAI0147,barusan pelayanan customer service kurang memuaskan banget,barusan layan customer service kurang muas,Lainnya,pelayanan customer service kurang memuaskan,train
+ORD0128,baru aja order food lama banget sampai kapan dibenerin,baru aja order food lama kapan dibenerin,Order,order food lama banget sampai,train
+LAI0029,tolong layanan di daerah saya kurang bagus dong,layan daerah kurang bagus,Lainnya,layanan di daerah saya kurang bagus,train
+DRI0025,"barusan drivernya motornya rusak, banyak getar kapan dibenerin",barusan driver motor rusak banyak getar kapan dibenerin,Driver,"driver motornya rusak, banyak getar",val
+DRI0084,tolong drivernya minta alamat lengkap padahal sudah di maps tolong dibantu,driver minta alamat lengkap padahal maps bantu,Driver,driver minta alamat lengkap padahal sudah di maps,train
+DRI0010,"udah drivernya motornya kotor dan bau, ga nyaman nih",udah driver motor kotor bau gak nyaman,Driver,"driver motornya kotor dan bau, gak nyaman",train
+PEM0034,hai saldo ovo ga terdeteksi di apliksi dong,saldo ovo gak deteksi aplikasi,Pembayaran,saldo ovo gak terdeteksi di aplikasi,train
+APL0094,"tolong aplikasi sering crash di hp saya, frustasi kapan dibenerin",aplikasi sering crash kapan dibenerin,Aplikasi,"aplikasi sering crash di hp saya, frustasi",train
+PRO0078,hari ini cashback promo lama cairnya nih,hari cashback promo lama cair,Promo,cashback promo lama cairnya,test
+PEM0006,hai saldo ovo gak terdeteksi di aplikasi frustasi bgt,saldo ovo gak deteksi aplikasi,Pembayaran,saldo ovo gak terdeteksi di aplikasi,train
+ORD0141,barusan order cancel tapi saldo tetap terpotong frustasi banget,barusan order cancel saldo tetap potong,Order,order cancel tapi saldo tetap terpotong,train
+DRI0118,hari ini driver minta alamat lengkap padahal sudah di maps ya,hari driver minta alamat lengkap padahal maps,Driver,driver minta alamat lengkap padahal sudah di maps,train
+APL0140,"udah aplikasi error terus pas mau order, loading lama nih",udah aplikasi error terus pas mau order loading lama,Aplikasi,"aplikasi error terus pas mau order, loading lama",test
+PEM0016,baru aja sistem pembayaran sering down ya,baru aja sistem bayar sering down,Pembayaran,sistem pembayaran sering down,train
+DRI0029,hari ini drivernya minta alamat lengkap padahal sudah di maps dong,hari driver minta alamat lengkap padahal maps,Driver,driver minta alamat lengkap padahal sudah di maps,train
+DRI0055,hai driver gak pakai masker dan kurang ramah pls,driver gak pakai masker kurang ramah,Driver,driver gak pakai masker dan kurang ramah,train
+PEM0117,tolong pembayaran gagal terus padahal saldo cukup nih,bayar gagal terus padahal saldo cukup,Pembayaran,pembayaran gagal terus padahal saldo cukup,test
+ORD0149,"kenapa orderan cancel otomatis terus, ga ada drivernya dong",order cancel otomatis terus gak driver,Order,"orderan cancel otomatis terus, gak ada driver",train
+LAI0100,udah overall service quality menurun ya,udah overall service quality turun,Lainnya,overall service quality menurun,train
+PEM0068,barusan tagihan lebih mahal dari yang tertera di aplikasi,barusan tagih lebih mahal tera aplikasi,Pembayaran,tagihan lebih mahal dari yang tertera di aplikasi,train
+DRI0081,hai driver bilang location salah terus padahal udah bener kecewa,driver bilang location salah terus padahal udah bener,Driver,driver bilang location salah terus padahal udah bener,train
+PRO0029,"lagi kode promo case sensitive, ribet pls",kode promo case sensitive ribet,Promo,"kode promo case sensitive, ribet",test
+PEM0075,tolong sistem pembayaran sering down pls,sistem bayar sering down,Pembayaran,sistem pembayaran sering down,train
+LAI0112,tolong fitur loyalty point kurang menarik tolong dibantu,fitur loyalty point kurang tarik bantu,Lainnya,fitur loyalty point kurang menarik,train
+PEM0126,voucher gak bisa dipakai padahal masih valid,voucher gak pakai padahal valid,Pembayaran,voucher gak bisa dipakai padahal masih valid,val
+LAI0037,barusan overall service quality menurun ya,barusan overall service quality turun,Lainnya,overall service quality menurun,train
+ORD0119,hai orderan masuk tapi driver gak datang nih,order masuk driver gak datang,Order,orderan masuk tapi driver gak datang,train
+PRO0097,hari ini promo gak berlaku untuk metode bayar tertentu kecewa,hari promo gak laku metode bayar tentu,Promo,promo gak berlaku untuk metode bayar tertentu,train
+APL0136,hai apliksi lambat banget loading drivernya kecewa,aplikasi lambat loading driver,Aplikasi,aplikasi lambat banget loading driver,train
+PRO0114,"hari ini syarat promo ribet banget, susah dipenuhi frustasi banget",hari syarat promo ribet susah penuh,Promo,"syarat promo ribet banget, susah dipenuhi",train
+ORD0089,"barusan minimal order gak jelas, tiba-tiba naik kapan dibenerin",barusan minimal order gak jelas tiba tiba naik kapan dibenerin,Order,"minimal order gak jelas, tiba-tiba naik",test
+PEM0057,"hari ini refund lama banget, udah seminggu belum masuk ya",hari refund lama udah minggu masuk,Pembayaran,"refund lama banget, udah seminggu belum masuk",train
+LAI0018,tolong ada isu privasi yang mengkhawatirkan kecewa,isu privasi khawatir,Lainnya,ada isu privasi yang mengkhawatirkan,train
+LAI0095,baru aja ada iklan terlalu banyak di apliksi kecewa,baru aja iklan terlalu banyak aplikasi,Lainnya,ada iklan terlalu banyak di aplikasi,train
+PRO0118,hari ini voucher hangus tanpa pemberitahuan dong,hari voucher hangus pemberitahuan,Promo,voucher hangus tanpa pemberitahuan,train
+PEM0094,"kenapa saldo gopay terpotong dua kali, minta refund banget",saldo gopay potong kali minta refund,Pembayaran,"saldo gopay terpotong dua kali, minta refund",train
+ORD0050,hai gak bisa order karena error lokasi kapan dibenerin,gak order error lokasi kapan dibenerin,Order,gak bisa order karena error lokasi,train
+PEM0065,tolong sistem pembayaran sering down frustasi banget,sistem bayar sering down,Pembayaran,sistem pembayaran sering down,train
+PRO0130,barusan promo yang diiklankan beda dengan realita banget,barusan promo iklan beda realita,Promo,promo yang diiklankan beda dengan realita,val
+ORD0032,barusan sistem order sering error di jam peak frustasi bgt,barusan sistem order sering error jam peak,Order,sistem order sering error di jam peak,val
+PEM0109,pembayaran gagal terus padahal saldo cukup banget,bayar gagal terus padahal saldo cukup,Pembayaran,pembayaran gagal terus padahal saldo cukup,test
+ORD0023,kenapa ga bisa order karena error lokasi tolong dibantu,gak order error lokasi bantu,Order,gak bisa order karena error lokasi,train
+APL0142,udah aplikasi hang saat pilih metode bayar ya,udah aplikasi hang pilih metode bayar,Aplikasi,aplikasi hang saat pilih metode bayar,val
+DRI0007,"kenapa driver ngegas terus, bikin deg-degan kapan dibenerin",driver ngegas terus bikin deg degan kapan dibenerin,Driver,"driver ngegas terus, bikin deg-degan",train
+ORD0001,"orderan cancel otomatis terus, gak ada driver tolong dibantu",order cancel otomatis terus gak driver bantu,Order,"orderan cancel otomatis terus, gak ada driver",train
+APL0005,kenapa apliksi force close terus saat pembayaran,aplikasi force close terus bayar,Aplikasi,aplikasi force close terus saat pembayaran,val
+PEM0051,hai ada biaya tambahan yang ga dijelaskan,biaya tambah gak jelas,Pembayaran,ada biaya tambahan yang gak dijelaskan,val
+PEM0129,refund ke rekening lama prosesnya ya,refund rekening lama proses,Pembayaran,refund ke rekening lama prosesnya,val
+DRI0101,"mohon drivernya nyasar terus, ga ngerti jalan sama sekali bgt",driver nyasar terus gak ngerti jalan sama sekali,Driver,"driver nyasar terus, gak ngerti jalan sama sekali",test
+APL0049,mohon aplikasi lambat banget loading driver kapan dibenerin,aplikasi lambat loading driver kapan dibenerin,Aplikasi,aplikasi lambat banget loading driver,train
+PRO0013,"udah promo area terbatas, gak cover lokasi saya ya",udah promo area batas gak cover lokasi,Promo,"promo area terbatas, gak cover lokasi saya",train
+ORD0078,lagi sistem order sering error di jam peak banget,sistem order sering error jam peak,Order,sistem order sering error di jam peak,val
+LAI0065,baru aja layanan di daerah saya kurang bagus ya,baru aja layan daerah kurang bagus,Lainnya,layanan di daerah saya kurang bagus,train
+PEM0080,baru aja tagihan lebih mahal dari yang tertera di aplikasi pls,baru aja tagih lebih mahal tera aplikasi,Pembayaran,tagihan lebih mahal dari yang tertera di aplikasi,train
+PEM0000,barusan invoice ga sesuai dengan yang dibayar pls,barusan invoice gak sesuai bayar,Pembayaran,invoice gak sesuai dengan yang dibayar,train
+PEM0116,"udah saldo gopay terpotong dua kali, minta refund nih",udah saldo gopay potong kali minta refund,Pembayaran,"saldo gopay terpotong dua kali, minta refund",train
+LAI0128,hai proses verifikasi akun lama kapan dibenerin,proses verifikasi akun lama kapan dibenerin,Lainnya,proses verifikasi akun lama,train
+PEM0019,pembayaran dengan kartu kredit error,bayar kartu kredit error,Pembayaran,pembayaran dengan kartu kredit error,train
+DRI0002,hari ini drivernya bilang location salah terus padahal udah bener tolong dibantu,hari driver bilang location salah terus padahal udah bener bantu,Driver,driver bilang location salah terus padahal udah bener,train
+APL0104,udah aplikasi update malah makin lemot pls,udah aplikasi update malah makin lambat,Aplikasi,aplikasi update malah makin lemot,train
+ORD0057,lagi sistem order sering error di jam peak banget,sistem order sering error jam peak,Order,sistem order sering error di jam peak,val
+ORD0049,udah order food lama banget sampai kecewa,udah order food lama,Order,order food lama banget sampai,train
+APL0116,kenapa aplikasi hang saat pilih metode bayar banget,aplikasi hang pilih metode bayar,Aplikasi,aplikasi hang saat pilih metode bayar,val
+APL0008,baru aja apliksi update malah makin lemot kapan dibenerin,baru aja aplikasi update malah makin lambat kapan dibenerin,Aplikasi,aplikasi update malah makin lemot,train
+ORD0071,udah sistem order sering error di jam peak ya,udah sistem order sering error jam peak,Order,sistem order sering error di jam peak,val
+LAI0086,hari ini ada fitur yang dijanjikan tapi belum ada pls,hari fitur janji,Lainnya,ada fitur yang dijanjikan tapi belum ada,train
+ORD0117,baru aja order dibatalkan driver setelah lama nunggu tlg dibantu,baru aja order batal driver lama nunggu bantu,Order,order dibatalkan driver setelah lama nunggu,val
+PEM0032,udah invoice gak sesuai dengan yang dibayar dong,udah invoice gak sesuai bayar,Pembayaran,invoice gak sesuai dengan yang dibayar,train
+PEM0132,hari ini ada biaya tambahan yang ga dijelaskan kapan dibenerin,hari biaya tambah gak jelas kapan dibenerin,Pembayaran,ada biaya tambahan yang gak dijelaskan,val
+PEM0005,hari ini sistem pembayaran sering down ya,hari sistem bayar sering down,Pembayaran,sistem pembayaran sering down,train
+PEM0136,lagi saldo terpotong tapi orderan gak jalan kecewa,saldo potong order gak jalan,Pembayaran,saldo terpotong tapi orderan gak jalan,train
+ORD0076,baru aja estimasi waktu order gak akurat sama sekali pls,baru aja estimasi waktu order gak akurat sama sekali,Order,estimasi waktu order gak akurat sama sekali,train
+PEM0108,hai gopay saya di-hold tanpa pemberitahuan kecewa,gopay hold pemberitahuan,Pembayaran,gopay saya di-hold tanpa pemberitahuan,test
+LAI0143,baru aja fitur baru malah bikin ribet pls,baru aja fitur baru malah bikin ribet,Lainnya,fitur baru malah bikin ribet,train
+PEM0059,udah ada biaya tambahan yang gak dijelaskan,udah biaya tambah gak jelas,Pembayaran,ada biaya tambahan yang gak dijelaskan,val
+ORD0135,lagi order dibatalkan sistem tanpa alasan tolong dibantu,order batal sistem alas bantu,Order,order dibatalkan sistem tanpa alasan,train
+PRO0055,"lagi promo area terbatas, gak cover lokasi saya kapan dibenerin",promo area batas gak cover lokasi kapan dibenerin,Promo,"promo area terbatas, gak cover lokasi saya",train
+PRO0059,"kenapa promo area terbatas, gak cover lokasi saya kapan dibenerin",promo area batas gak cover lokasi kapan dibenerin,Promo,"promo area terbatas, gak cover lokasi saya",train
+APL0062,hai aplikasi lambat banget loading driver frustasi banget,aplikasi lambat loading driver,Aplikasi,aplikasi lambat banget loading driver,train
+LAI0078,kenapa fitur loyalty point kurang menarik tolong dibantu,fitur loyalty point kurang tarik bantu,Lainnya,fitur loyalty point kurang menarik,train
+DRI0079,kenapa drivernya minta alamat lengkap padahal sudah di maps pls,driver minta alamat lengkap padahal maps,Driver,driver minta alamat lengkap padahal sudah di maps,train
+DRI0148,"tolong driver motornya rusak, banyak getar tolong dibantu",driver motor rusak banyak getar bantu,Driver,"driver motornya rusak, banyak getar",val
+APL0109,kenapa tampilan aplikasi berantakan di hp saya,tampil aplikasi beranta,Aplikasi,tampilan aplikasi berantakan di hp saya,train
+ORD0144,hai estimasi waktu order gak akurat sama sekali frustasi banget,estimasi waktu order gak akurat sama sekali,Order,estimasi waktu order gak akurat sama sekali,train
+LAI0092,mohon ada iklan terlalu banyak di aplikasi frustasi banget,iklan terlalu banyak aplikasi,Lainnya,ada iklan terlalu banyak di aplikasi,train
+PEM0082,baru aja invoice gak sesuai dengan yang dibayar pls,baru aja invoice gak sesuai bayar,Pembayaran,invoice gak sesuai dengan yang dibayar,train
+ORD0033,"udah orderan cancel otomatis terus, ga ada drivernya",udah order cancel otomatis terus gak driver,Order,"orderan cancel otomatis terus, gak ada driver",train
+DRI0133,"hari ini drivernya datang telat banget, lebih dari 20 menit ya",hari driver datang telat lebih menit,Driver,"driver datang telat banget, lebih dari 20 menit",val
+ORD0018,barusan order dibatalkan sistem tanpa alasan nih,barusan order batal sistem alas,Order,order dibatalkan sistem tanpa alasan,train
+ORD0098,gagal order karena koneksi aplikasi pls,gagal order koneksi aplikasi,Order,gagal order karena koneksi aplikasi,train
+ORD0056,hari ini order gak bisa diubah alamat drop kecewa,hari order gak ubah alamat drop,Order,order gak bisa diubah alamat drop,val
+PRO0053,tolong batas pemakaian promo terlalu ketat dong,batas pakai promo terlalu ketat,Promo,batas pemakaian promo terlalu ketat,train
+PRO0038,"udah kode promo case sensitive, ribet banget",udah kode promo case sensitive ribet,Promo,"kode promo case sensitive, ribet",test
+LAI0002,barusan ada bug di fitur chat cs kecewa,barusan bug fitur chat,Lainnya,ada bug di fitur chat cs,test
+APL0131,barusan tampilan apliksi berantakan di hp saya,barusan tampil aplikasi beranta,Aplikasi,tampilan aplikasi berantakan di hp saya,train
+PRO0087,lagi kode promo expired padahal baru didapat frustasi banget,kode promo expired padahal baru dapat,Promo,kode promo expired padahal baru didapat,val
+PRO0105,mohon diskon promo ga terapply di total bayar tolong dibantu,diskon promo gak terapply total bayar bantu,Promo,diskon promo gak terapply di total bayar,test
+APL0146,"baru aja apliksi ga bisa login, minta verifikasi terus pls",baru aja aplikasi gak login minta verifikasi terus,Aplikasi,"aplikasi gak bisa login, minta verifikasi terus",train
+APL0022,"kenapa maps di aplikasi gak akurat, lokasi driver salah kapan dibenerin",maps aplikasi gak akurat lokasi driver salah kapan dibenerin,Aplikasi,"maps di aplikasi gak akurat, lokasi driver salah",train
+LAI0113,lagi ada perubahan tarif mendadak ya,ubah tarif dadak,Lainnya,ada perubahan tarif mendadak,val
+ORD0017,"tolong orderan dobel, dua driver datang",order dobel driver datang,Order,"orderan dobel, dua driver datang",train
+LAI0062,barusan ada bug di fitur chat cs,barusan bug fitur chat,Lainnya,ada bug di fitur chat cs,test
+LAI0058,hai ada gangguan server sering frustasi banget,ganggu server sering,Lainnya,ada gangguan server sering,val
+DRI0090,"hai drivernya nya kasar banget, bilang-bilang aneh pas di jalan nih",driver kasar bilang bilang aneh pas jalan,Driver,"driver nya kasar banget, bilang-bilang aneh pas di jalan",test
+LAI0091,baru aja proses verifikasi akun lama,baru aja proses verifikasi akun lama,Lainnya,proses verifikasi akun lama,train
+APL0031,hari ini apliksi update malah makin lemot frustasi banget,hari aplikasi update malah makin lambat,Aplikasi,aplikasi update malah makin lemot,train
+LAI0111,baru aja keamanan data pribadi kurang dijaga kecewa,baru aja aman data pribadi kurang jaga,Lainnya,keamanan data pribadi kurang dijaga,test
+LAI0052,tolong keamanan data pribadi kurang dijaga tolong dibantu,aman data pribadi kurang jaga bantu,Lainnya,keamanan data pribadi kurang dijaga,test
+DRI0069,"mohon driver merokok di dalam mobil, bau banget dong",driver rokok mobil bau,Driver,"driver merokok di dalam mobil, bau",train
+DRI0131,"tolong drivernya ugal-ugalan, ngebut di jalanan sempit ya",driver ugal ugalan ngebut jalan sempit,Driver,"driver ugal-ugalan, ngebut di jalanan sempit",test
+ORD0148,order dibatalkan sistem tanpa alasan ya,order batal sistem alas,Order,order dibatalkan sistem tanpa alasan,train
+ORD0027,"mohon orderan hilang di sistem, ga ada konfirmasi kapan dibenerin",order hilang sistem gak konfirmasi kapan dibenerin,Order,"orderan hilang di sistem, gak ada konfirmasi",train
+DRI0135,"udah driver chat kasar, gak sopan sama penumpang kecewa",udah driver chat kasar gak sopan sama tumpang,Driver,"driver chat kasar, gak sopan sama penumpang",train
+APL0014,aplikasi keluar sendiri tanpa alasan kecewa,aplikasi keluar sendiri alas,Aplikasi,aplikasi keluar sendiri tanpa alasan,train
+DRI0028,hari ini drivernya bilang location salah terus padahal udah bener kapan dibenerin,hari driver bilang location salah terus padahal udah bener kapan dibenerin,Driver,driver bilang location salah terus padahal udah bener,train
+ORD0047,barusan order history hilang di apliksi kecewa,barusan order history hilang aplikasi,Order,order history hilang di aplikasi,train
+APL0043,tlg versi terbaru aplikasi malah banyak error kecewa,versi baru aplikasi malah banyak error,Aplikasi,versi terbaru aplikasi malah banyak error,train
+PEM0011,baru aja saldo terpotong tapi orderan ga jalan kapan dibenerin,baru aja saldo potong order gak jalan kapan dibenerin,Pembayaran,saldo terpotong tapi orderan gak jalan,train
+PRO0123,tolong voucher hangus tanpa pemberitahuan dong,voucher hangus pemberitahuan,Promo,voucher hangus tanpa pemberitahuan,train
+PRO0040,mohon kode referral gak valid terus frustasi banget,kode referral gak valid terus,Promo,kode referral gak valid terus,train
+ORD0087,"lagi orderan dobel, dua driver datang dong",order dobel driver datang,Order,"orderan dobel, dua driver datang",train
+DRI0140,tolong driver bilang location salah terus padahal udah bener frustasi banget,driver bilang location salah terus padahal udah bener,Driver,driver bilang location salah terus padahal udah bener,train
+APL0023,hari ini fitur chat di aplikasi sering error dong,hari fitur chat aplikasi sering error,Aplikasi,fitur chat di aplikasi sering error,train
+DRI0006,hai driver bilang location salah terus padahal udah bener,driver bilang location salah terus padahal udah bener,Driver,driver bilang location salah terus padahal udah bener,train
+ORD0131,baru aja order gak bisa diubah alamat drop pls,baru aja order gak ubah alamat drop,Order,order gak bisa diubah alamat drop,val
+PEM0077,"mohon pembayaran cash ditolak driver, harus transfer ya",bayar cash tolak driver transfer,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+DRI0073,"udah driver motornya kotor dan bau, gak nyaman ya",udah driver motor kotor bau gak nyaman,Driver,"driver motornya kotor dan bau, gak nyaman",train
+PRO0018,mohon promo ga bisa dipakai padahal syarat terpenuhi frustasi bgt,promo gak pakai padahal syarat penuh,Promo,promo gak bisa dipakai padahal syarat terpenuhi,train
+PEM0031,"kenapa saldo gopay terpotong dua kali, minta refund kapan dibenerin",saldo gopay potong kali minta refund kapan dibenerin,Pembayaran,"saldo gopay terpotong dua kali, minta refund",train
+LAI0136,lagi ada fitur yang dijanjikan tapi belum ada pls,fitur janji,Lainnya,ada fitur yang dijanjikan tapi belum ada,train
+DRI0145,mohon driver gak bisa bahasa Indonesia dengan baik dong,driver gak bahasa indonesia baik,Driver,driver gak bisa bahasa indonesia dengan baik,val
+APL0084,"hai maps di aplikasi gak akurat, lokasi driver salah nih",maps aplikasi gak akurat lokasi driver salah,Aplikasi,"maps di aplikasi gak akurat, lokasi driver salah",train
+APL0070,"tolong bug di aplikasi, orderan dobel terus kapan dibenerin",bug aplikasi order dobel terus kapan dibenerin,Aplikasi,"bug di aplikasi, orderan dobel terus",train
+ORD0134,mohon order history hilang di aplikasi,order history hilang aplikasi,Order,order history hilang di aplikasi,train
+LAI0053,baru aja kebijakan perusahaan kurang jelas frustasi banget,baru aja bijak usaha kurang jelas,Lainnya,kebijakan perusahaan kurang jelas,train
+DRI0132,"tolong driver motornya rusak, banyak getar banget",driver motor rusak banyak getar,Driver,"driver motornya rusak, banyak getar",val
+PRO0142,kenapa diskon promo gak terapply di total bayar pls,diskon promo gak terapply total bayar,Promo,diskon promo gak terapply di total bayar,test
+PEM0027,invoice gak sesuai dengan yang dibayar ya,invoice gak sesuai bayar,Pembayaran,invoice gak sesuai dengan yang dibayar,train
+APL0035,"lagi apliksi sering crash di hp saya, frustasi frustasi banget",aplikasi sering crash,Aplikasi,"aplikasi sering crash di hp saya, frustasi",train
+DRI0041,hai driver minta dibayar cash padahal pilih gopay dong,driver minta bayar cash padahal pilih gopay,Driver,driver minta dibayar cash padahal pilih gopay,train
+ORD0101,"lama banget dapet drivernya, nunggu 30 menit nih",lama dapet driver nunggu menit,Order,"lama banget dapet driver, nunggu 30 menit",train
+DRI0108,mohon driver minta tip padahal tarif sudah sesuai aplikasi kecewa,driver minta tip padahal tarif sesuai aplikasi,Driver,driver minta tip padahal tarif sudah sesuai aplikasi,train
+PEM0125,baru aja pembayaran qris gagal terus frustasi banget,baru aja bayar qris gagal terus,Pembayaran,pembayaran qris gagal terus,train
+DRI0056,"udah driver datang telat banget, lebih dari 20 menit pls",udah driver datang telat lebih menit,Driver,"driver datang telat banget, lebih dari 20 menit",val
+PRO0002,promo minimal order terlalu tinggi banget,promo minimal order terlalu tinggi,Promo,promo minimal order terlalu tinggi,train
+PEM0050,tolong saldo ovo ga terdeteksi di apliksi kecewa,saldo ovo gak deteksi aplikasi,Pembayaran,saldo ovo gak terdeteksi di aplikasi,train
+ORD0051,kenapa order gak bisa diubah alamat drop bgt,order gak ubah alamat drop,Order,order gak bisa diubah alamat drop,val
+DRI0024,"hai drivernya motornya kotor dan bau, ga nyaman frustasi banget",driver motor kotor bau gak nyaman,Driver,"driver motornya kotor dan bau, gak nyaman",train
+PRO0065,voucher gratis ongkir ga berfungsi frustasi banget,voucher gratis ongkir gak fungsi,Promo,voucher gratis ongkir gak berfungsi,train
+PEM0133,mohon saldo terpotong tapi orderan gak jalan frustasi banget,saldo potong order gak jalan,Pembayaran,saldo terpotong tapi orderan gak jalan,train
+PEM0139,"lagi saldo gopay terpotong dua kali, minta refund kecewa",saldo gopay potong kali minta refund,Pembayaran,"saldo gopay terpotong dua kali, minta refund",train
+DRI0051,hari ini driver tiba-tiba cancel tanpa alasan yang jelas tolong dibantu,hari driver tiba tiba cancel alas jelas bantu,Driver,driver tiba-tiba cancel tanpa alasan yang jelas,train
+PEM0111,barusan tagihan lebih mahal dari yang tertera di apliksi pls,barusan tagih lebih mahal tera aplikasi,Pembayaran,tagihan lebih mahal dari yang tertera di aplikasi,train
+LAI0073,mohon ada fitur yang dijanjikan tapi belum ada frustasi banget,fitur janji,Lainnya,ada fitur yang dijanjikan tapi belum ada,train
+PRO0120,"hari ini promo hanya untuk user baru, lama jadi gak dapat nih",hari promo user baru lama jadi gak,Promo,"promo hanya untuk user baru, lama jadi gak dapat",train
+APL0114,lagi versi terbaru aplikasi malah banyak error ya,versi baru aplikasi malah banyak error,Aplikasi,versi terbaru aplikasi malah banyak error,train
+PRO0092,hari ini promo cashback gak masuk ke saldo kecewa,hari promo cashback gak masuk saldo,Promo,promo cashback gak masuk ke saldo,train
+PRO0017,hari ini batas pemakaian promo terlalu ketat nih,hari batas pakai promo terlalu ketat,Promo,batas pemakaian promo terlalu ketat,train
+PRO0103,hari ini promo flash sale habis dalam hitungan detik,hari promo flash sale habis hitung detik,Promo,promo flash sale habis dalam hitungan detik,train
+PEM0055,hai pembayaran dengan kartu kredit error kapan dibenerin,bayar kartu kredit error kapan dibenerin,Pembayaran,pembayaran dengan kartu kredit error,train
+DRI0018,"barusan driver nya kasar bgt, bilang-bilang aneh pas di jalan pls",barusan driver kasar bilang bilang aneh pas jalan,Driver,"driver nya kasar banget, bilang-bilang aneh pas di jalan",test
+LAI0094,overall service quality menurun bgt,overall service quality turun,Lainnya,overall service quality menurun,train
+PEM0042,tolong pembayaran cashless sering bermasalah nih,bayar cashless sering masalah,Pembayaran,pembayaran cashless sering bermasalah,train
+DRI0083,"lagi driver salah alamat drop off, bikin bingung",driver salah alamat drop off bikin bingung,Driver,"driver salah alamat drop off, bikin bingung",train
+DRI0061,"mohon drivernya datang telat bgt, lebih dari 20 menit bgt",driver datang telat lebih menit,Driver,"driver datang telat banget, lebih dari 20 menit",val
+APL0122,tolong aplikasi keluar sendiri tanpa alasan tolong dibantu,aplikasi keluar sendiri alas bantu,Aplikasi,aplikasi keluar sendiri tanpa alasan,train
+APL0135,mohon fitur chat di aplikasi sering error kecewa,fitur chat aplikasi sering error,Aplikasi,fitur chat di aplikasi sering error,train
+PEM0062,baru aja saldo ovo ga terdeteksi di apliksi kecewa,baru aja saldo ovo gak deteksi aplikasi,Pembayaran,saldo ovo gak terdeteksi di aplikasi,train
+LAI0139,barusan kebijakan perusahaan kurang jelas ya,barusan bijak usaha kurang jelas,Lainnya,kebijakan perusahaan kurang jelas,train
+DRI0012,barusan driver minta dibayar cash padahal pilih gopay tolong dibantu,barusan driver minta bayar cash padahal pilih gopay bantu,Driver,driver minta dibayar cash padahal pilih gopay,train
+APL0032,tolong apliksi update malah makin lemot nih,aplikasi update malah makin lambat,Aplikasi,aplikasi update malah makin lemot,train
+PEM0088,hai kode promo gak terapply di pembayaran tolong dibantu,kode promo gak terapply bayar bantu,Pembayaran,kode promo gak terapply di pembayaran,train
+PRO0121,"lagi promo area terbatas, ga cover lokasi saya nih",promo area batas gak cover lokasi,Promo,"promo area terbatas, gak cover lokasi saya",train
+APL0073,lagi error 500 di apliksi pas checkout kapan dibenerin,error aplikasi pas checkout kapan dibenerin,Aplikasi,error 500 di aplikasi pas checkout,train
+ORD0108,hai order dibatalkan drivernya setelah lama nunggu pls,order batal driver lama nunggu,Order,order dibatalkan driver setelah lama nunggu,val
+PRO0033,baru aja kode referral gak valid terus ya,baru aja kode referral gak valid terus,Promo,kode referral gak valid terus,train
+PRO0044,kenapa diskon 50% gak muncul di aplikasi pls,diskon gak muncul aplikasi,Promo,diskon 50% gak muncul di aplikasi,train
+ORD0080,baru aja sistem order sering error di jam peak pls,baru aja sistem order sering error jam peak,Order,sistem order sering error di jam peak,val
+ORD0077,"lama banget dapet driver, nunggu 30 menit ya",lama dapet driver nunggu menit,Order,"lama banget dapet driver, nunggu 30 menit",train
+PRO0036,promo gak bisa dipakai padahal syarat terpenuhi bgt,promo gak pakai padahal syarat penuh,Promo,promo gak bisa dipakai padahal syarat terpenuhi,train
+APL0026,"udah notifikasi order gak masuk, ketinggalan frustasi banget",udah notifikasi order gak masuk tinggal,Aplikasi,"notifikasi order gak masuk, ketinggalan",test
+PRO0004,hai promo minimal order terlalu tinggi kapan dibenerin,promo minimal order terlalu tinggi kapan dibenerin,Promo,promo minimal order terlalu tinggi,train
+PEM0146,tolong invoice gak sesuai dengan yang dibayar tolong dibantu,invoice gak sesuai bayar bantu,Pembayaran,invoice gak sesuai dengan yang dibayar,train
+PEM0120,udah kode promo gak terapply di pembayaran pls,udah kode promo gak terapply bayar,Pembayaran,kode promo gak terapply di pembayaran,train
+APL0013,hai aplikasi makan baterai banyak bgt dong,aplikasi makan baterai banyak,Aplikasi,aplikasi makan baterai banyak,val
+APL0098,"mohon bug di aplikasi, orderan dobel terus ya",bug aplikasi order dobel terus,Aplikasi,"bug di aplikasi, orderan dobel terus",train
+PRO0140,hai cashback promo lama cairnya frustasi banget,cashback promo lama cair,Promo,cashback promo lama cairnya,test
+LAI0043,ada gangguan server sering dong,ganggu server sering,Lainnya,ada gangguan server sering,val
+DRI0074,"barusan driver ngegas terus, bikin deg-degan kecewa",barusan driver ngegas terus bikin deg degan,Driver,"driver ngegas terus, bikin deg-degan",train
+DRI0113,baru aja drivernya bilang orderan sepi jadi minta naik tarif tolong dibantu,baru aja driver bilang order sepi jadi minta naik tarif bantu,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+ORD0064,mohon orderan masuk tapi driver gak datang pls,order masuk driver gak datang,Order,orderan masuk tapi driver gak datang,train
+ORD0045,hai order food lama banget sampai banget,order food lama,Order,order food lama banget sampai,train
+DRI0104,"mohon drivernya motornya rusak, banyak getar tolong dibantu",driver motor rusak banyak getar bantu,Driver,"driver motornya rusak, banyak getar",val
+DRI0114,drivernya minta alamat lengkap padahal sudah di maps bgt,driver minta alamat lengkap padahal maps,Driver,driver minta alamat lengkap padahal sudah di maps,train
+ORD0000,"kenapa orderan cancel otomatis terus, ga ada drivernya bgt",order cancel otomatis terus gak driver,Order,"orderan cancel otomatis terus, gak ada driver",train
+DRI0092,kenapa drivernya minta alamat lengkap padahal sudah di maps nih,driver minta alamat lengkap padahal maps,Driver,driver minta alamat lengkap padahal sudah di maps,train
+LAI0047,hari ini saran untuk perbaikan sistem,hari saran baik sistem,Lainnya,saran untuk perbaikan sistem,val
+DRI0089,baru aja driver gak pakai masker dan kurang ramah frustasi banget,baru aja driver gak pakai masker kurang ramah,Driver,driver gak pakai masker dan kurang ramah,train
+PEM0036,"hai saldo gopay terpotong dua kali, minta refund pls",saldo gopay potong kali minta refund,Pembayaran,"saldo gopay terpotong dua kali, minta refund",train
+LAI0138,lagi ada gangguan server sering nih,ganggu server sering,Lainnya,ada gangguan server sering,val
+LAI0074,cs lambat merespon keluhan saya dong,lambat merespon keluh,Lainnya,cs lambat merespon keluhan saya,train
+LAI0085,hai ada isu privasi yang mengkhawatirkan frustasi banget,isu privasi khawatir,Lainnya,ada isu privasi yang mengkhawatirkan,train
+ORD0097,tlg order cancel tapi saldo tetap terpotong nih,order cancel saldo tetap potong,Order,order cancel tapi saldo tetap terpotong,train
+ORD0102,barusan status tracking order gak update frustasi bgt,barusan status tracking order gak update,Order,status tracking order gak update,train
+DRI0094,"hai drivernya datang telat banget, lebih dari 20 menit banget",driver datang telat lebih menit,Driver,"driver datang telat banget, lebih dari 20 menit",val
+DRI0011,udah drivernya ngomel-ngomel karena macet kapan dibenerin,udah driver ngomel ngomel macet kapan dibenerin,Driver,driver ngomel-ngomel karena macet,train
+LAI0148,hari ini keamanan data pribadi kurang dijaga kapan dibenerin,hari aman data pribadi kurang jaga kapan dibenerin,Lainnya,keamanan data pribadi kurang dijaga,test
+DRI0043,kenapa drivernya ga pakai masker dan kurang ramah,driver gak pakai masker kurang ramah,Driver,driver gak pakai masker dan kurang ramah,train
+DRI0042,"mohon driver motornya kotor dan bau, gak nyaman nih",driver motor kotor bau gak nyaman,Driver,"driver motornya kotor dan bau, gak nyaman",train
+PEM0029,tolong pembayaran qris gagal terus dong,bayar qris gagal terus,Pembayaran,pembayaran qris gagal terus,train
+APL0017,hai aplikasi lambat banget loading driver nih,aplikasi lambat loading driver,Aplikasi,aplikasi lambat banget loading driver,train
+LAI0035,tolong ada isu privasi yang mengkhawatirkan pls,isu privasi khawatir,Lainnya,ada isu privasi yang mengkhawatirkan,train
+ORD0091,"barusan minimal order ga jelas, tiba-tiba naik banget",barusan minimal order gak jelas tiba tiba naik,Order,"minimal order gak jelas, tiba-tiba naik",test
+PRO0122,udah kode referral gak valid terus,udah kode referral gak valid terus,Promo,kode referral gak valid terus,train
+LAI0098,lagi kebijakan perusahaan kurang jelas dong,bijak usaha kurang jelas,Lainnya,kebijakan perusahaan kurang jelas,train
+APL0028,udah tampilan apliksi berantakan di hp saya tolong dibantu,udah tampil aplikasi beranta bantu,Aplikasi,tampilan aplikasi berantakan di hp saya,train
+ORD0137,hari ini gak bisa order karena error lokasi ya,hari gak order error lokasi,Order,gak bisa order karena error lokasi,train
+LAI0040,udah ada fitur yang dijanjikan tapi belum ada tolong dibantu,udah fitur janji bantu,Lainnya,ada fitur yang dijanjikan tapi belum ada,train
+ORD0147,"tlg lama bgt dapet driver, nunggu 30 menit kecewa",lama dapet driver nunggu menit,Order,"lama banget dapet driver, nunggu 30 menit",train
+APL0027,versi terbaru apliksi malah banyak error tolong dibantu,versi baru aplikasi malah banyak error bantu,Aplikasi,versi terbaru aplikasi malah banyak error,train
+PRO0095,promo gak bisa dipakai padahal syarat terpenuhi nih,promo gak pakai padahal syarat penuh,Promo,promo gak bisa dipakai padahal syarat terpenuhi,train
+PRO0115,udah promo gak bisa dipakai padahal syarat terpenuhi kecewa,udah promo gak pakai padahal syarat penuh,Promo,promo gak bisa dipakai padahal syarat terpenuhi,train
+PRO0117,lagi kode referral ga valid terus dong,kode referral gak valid terus,Promo,kode referral gak valid terus,train
+PEM0083,refund ke rekening lama prosesnya dong,refund rekening lama proses,Pembayaran,refund ke rekening lama prosesnya,val
+APL0107,barusan versi terbaru aplikasi malah banyak error nih,barusan versi baru aplikasi malah banyak error,Aplikasi,versi terbaru aplikasi malah banyak error,train
+PEM0142,"lagi refund lama banget, udah seminggu belum masuk",refund lama udah minggu masuk,Pembayaran,"refund lama banget, udah seminggu belum masuk",train
+PEM0035,"hai pembayaran cash ditolak driver, harus transfer ya",bayar cash tolak driver transfer,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+PRO0116,mohon promo flash sale habis dalam hitungan detik kecewa,promo flash sale habis hitung detik,Promo,promo flash sale habis dalam hitungan detik,train
+DRI0015,"hari ini driver nyasar terus, gak ngerti jalan sama sekali nih",hari driver nyasar terus gak ngerti jalan sama sekali,Driver,"driver nyasar terus, gak ngerti jalan sama sekali",test
+DRI0003,lagi drivernya ga pakai masker dan kurang ramah nih,driver gak pakai masker kurang ramah,Driver,driver gak pakai masker dan kurang ramah,train
+PRO0062,"kenapa promo hanya untuk user baru, lama jadi gak dapat dong",promo user baru lama jadi gak,Promo,"promo hanya untuk user baru, lama jadi gak dapat",train
+APL0106,baru aja fitur promo di aplikasi gak bisa diklik ya,baru aja fitur promo aplikasi gak klik,Aplikasi,fitur promo di aplikasi gak bisa diklik,train
+ORD0006,"hai lama bgt dapet drivernya, nunggu 30 menit pls",lama dapet driver nunggu menit,Order,"lama banget dapet driver, nunggu 30 menit",train
+ORD0028,status tracking order gak update frustasi bgt,status tracking order gak update,Order,status tracking order gak update,train
+LAI0023,mohon fitur baru malah bikin ribet,fitur baru malah bikin ribet,Lainnya,fitur baru malah bikin ribet,train
+PEM0093,kenapa biaya admin aneh muncul tiba-tiba dong,biaya admin aneh muncul tiba tiba,Pembayaran,biaya admin aneh muncul tiba-tiba,train
+APL0072,hai aplikasi update malah makin lemot pls,aplikasi update malah makin lambat,Aplikasi,aplikasi update malah makin lemot,train
+ORD0079,udah order dibatalkan drivernya setelah lama nunggu banget,udah order batal driver lama nunggu,Order,order dibatalkan driver setelah lama nunggu,val
+ORD0007,kenapa gagal order karena koneksi apliksi nih,gagal order koneksi aplikasi,Order,gagal order karena koneksi aplikasi,train
+PEM0124,lagi biaya admin aneh muncul tiba-tiba tolong dibantu,biaya admin aneh muncul tiba tiba bantu,Pembayaran,biaya admin aneh muncul tiba-tiba,train
+PEM0024,udah pembayaran qris gagal terus frustasi banget,udah bayar qris gagal terus,Pembayaran,pembayaran qris gagal terus,train
+ORD0084,mohon status order stuck di mencari driver,status order stuck cari driver,Order,status order stuck di mencari driver,test
+DRI0009,"kenapa drivernya ngegas terus, bikin deg-degan frustasi banget",driver ngegas terus bikin deg degan,Driver,"driver ngegas terus, bikin deg-degan",train
+APL0099,"hai aplikasi error terus pas mau order, loading lama tolong dibantu",aplikasi error terus pas mau order loading lama bantu,Aplikasi,"aplikasi error terus pas mau order, loading lama",test
+DRI0022,hai drivernya minta alamat lengkap padahal sudah di maps banget,driver minta alamat lengkap padahal maps,Driver,driver minta alamat lengkap padahal sudah di maps,train
+PEM0056,voucher gak bisa dipakai padahal masih valid pls,voucher gak pakai padahal valid,Pembayaran,voucher gak bisa dipakai padahal masih valid,val
+APL0071,hai aplikasi gak bisa refresh lokasi tolong dibantu,aplikasi gak refresh lokasi bantu,Aplikasi,aplikasi gak bisa refresh lokasi,train
+PRO0005,hari ini promo stack gak bisa digabung tlg dibantu,hari promo stack gak gabung bantu,Promo,promo stack gak bisa digabung,val
+LAI0022,hari ini ada gangguan server sering nih,hari ganggu server sering,Lainnya,ada gangguan server sering,val
+LAI0133,hai komplain lewat app gak ditanggapi ya,komplain lewat aplikasi gak tanggap,Lainnya,komplain lewat app gak ditanggapi,train
+ORD0082,mohon gagal order karena koneksi aplikasi kapan dibenerin,gagal order koneksi aplikasi kapan dibenerin,Order,gagal order karena koneksi aplikasi,train
+PEM0040,baru aja biaya admin aneh muncul tiba-tiba kecewa,baru aja biaya admin aneh muncul tiba tiba,Pembayaran,biaya admin aneh muncul tiba-tiba,train
+PRO0149,kenapa notifikasi promo spam terus kecewa,notifikasi promo spam terus,Promo,notifikasi promo spam terus,train
+ORD0073,batasan order harian gak transparan ya,batas order hari gak transparan,Order,batasan order harian gak transparan,test
+APL0053,hai fitur promo di apliksi ga bisa diklik nih,fitur promo aplikasi gak klik,Aplikasi,fitur promo di aplikasi gak bisa diklik,train
+APL0087,hari ini aplikasi gak bisa refresh lokasi,hari aplikasi gak refresh lokasi,Aplikasi,aplikasi gak bisa refresh lokasi,train
+DRI0093,tolong drivernya bilang orderan sepi jadi minta naik tarif banget,driver bilang order sepi jadi minta naik tarif,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+ORD0088,barusan order ga bisa diubah alamat drop frustasi banget,barusan order gak ubah alamat drop,Order,order gak bisa diubah alamat drop,val
+PEM0145,tolong kode promo gak terapply di pembayaran frustasi banget,kode promo gak terapply bayar,Pembayaran,kode promo gak terapply di pembayaran,train
+PRO0082,hari ini diskon promo ga terapply di total bayar tolong dibantu,hari diskon promo gak terapply total bayar bantu,Promo,diskon promo gak terapply di total bayar,test
+APL0134,barusan error 500 di aplikasi pas checkout pls,barusan error aplikasi pas checkout,Aplikasi,error 500 di aplikasi pas checkout,train
+APL0034,"tolong bug di apliksi, orderan dobel terus kapan dibenerin",bug aplikasi order dobel terus kapan dibenerin,Aplikasi,"bug di aplikasi, orderan dobel terus",train
+LAI0049,udah ada isu privasi yang mengkhawatirkan frustasi bgt,udah isu privasi khawatir,Lainnya,ada isu privasi yang mengkhawatirkan,train
+PEM0134,baru aja sistem pembayaran sering down pls,baru aja sistem bayar sering down,Pembayaran,sistem pembayaran sering down,train
+PRO0135,barusan kode promo expired padahal baru didapat tolong dibantu,barusan kode promo expired padahal baru dapat bantu,Promo,kode promo expired padahal baru didapat,val
+APL0003,aplikasi gak support bahasa Indonesia dengan baik nih,aplikasi gak support bahasa indonesia baik,Aplikasi,aplikasi gak support bahasa indonesia dengan baik,train
+DRI0075,"driver ugal-ugalan, ngebut di jalanan sempit nih",driver ugal ugalan ngebut jalan sempit,Driver,"driver ugal-ugalan, ngebut di jalanan sempit",test
+LAI0129,lagi layanan di daerah saya kurang bagus pls,layan daerah kurang bagus,Lainnya,layanan di daerah saya kurang bagus,train
+ORD0104,"udah lama bgt dapet driver, nunggu 30 menit nih",udah lama dapet driver nunggu menit,Order,"lama banget dapet driver, nunggu 30 menit",train
+APL0127,hai fitur chat di apliksi sering error pls,fitur chat aplikasi sering error,Aplikasi,fitur chat di aplikasi sering error,train
+DRI0068,lagi driver minta dibayar cash padahal pilih gopay pls,driver minta bayar cash padahal pilih gopay,Driver,driver minta dibayar cash padahal pilih gopay,train
+ORD0118,"barusan orderan cancel otomatis terus, gak ada driver dong",barusan order cancel otomatis terus gak driver,Order,"orderan cancel otomatis terus, gak ada driver",train
+APL0038,"baru aja aplikasi sering crash di hp saya, frustasi dong",baru aja aplikasi sering crash,Aplikasi,"aplikasi sering crash di hp saya, frustasi",train
+APL0121,"aplikasi gak bisa login, minta verifikasi terus dong",aplikasi gak login minta verifikasi terus,Aplikasi,"aplikasi gak bisa login, minta verifikasi terus",train
+PRO0067,baru aja promo flash sale habis dalam hitungan detik pls,baru aja promo flash sale habis hitung detik,Promo,promo flash sale habis dalam hitungan detik,train
+ORD0109,mohon gak ada driver di area saya padahal jam sepi kecewa,gak driver area padahal jam sepi,Order,gak ada driver di area saya padahal jam sepi,train
+APL0086,lagi fitur promo di aplikasi gak bisa diklik ya,fitur promo aplikasi gak klik,Aplikasi,fitur promo di aplikasi gak bisa diklik,train
+DRI0088,kenapa drivernya ga bisa bahasa Indonesia dengan baik frustasi banget,driver gak bahasa indonesia baik,Driver,driver gak bisa bahasa indonesia dengan baik,val
+LAI0042,tlg fitur loyalty point kurang menarik nih,fitur loyalty point kurang tarik,Lainnya,fitur loyalty point kurang menarik,train
+DRI0117,"baru aja driver merokok di dalam mobil, bau banget nih",baru aja driver rokok mobil bau,Driver,"driver merokok di dalam mobil, bau",train
+DRI0125,"baru aja driver salah alamat drop off, bikin bingung",baru aja driver salah alamat drop off bikin bingung,Driver,"driver salah alamat drop off, bikin bingung",train
+PRO0137,udah notifikasi promo spam terus,udah notifikasi promo spam terus,Promo,notifikasi promo spam terus,train
+APL0139,udah fitur promo di aplikasi gak bisa diklik kapan dibenerin,udah fitur promo aplikasi gak klik kapan dibenerin,Aplikasi,fitur promo di aplikasi gak bisa diklik,train
+APL0088,"mohon bug di aplikasi, orderan dobel terus pls",bug aplikasi order dobel terus,Aplikasi,"bug di aplikasi, orderan dobel terus",train
+DRI0000,"drivernya nyasar terus, ga ngerti jalan sama sekali nih",driver nyasar terus gak ngerti jalan sama sekali,Driver,"driver nyasar terus, gak ngerti jalan sama sekali",test
+LAI0140,hai layanan di daerah saya kurang bagus,layan daerah kurang bagus,Lainnya,layanan di daerah saya kurang bagus,train
+PRO0001,lagi promo cashback gak masuk ke saldo kapan dibenerin,promo cashback gak masuk saldo kapan dibenerin,Promo,promo cashback gak masuk ke saldo,train
+LAI0105,mohon dokumentasi bantuan kurang lengkap kapan dibenerin,dokumentasi bantu kurang lengkap kapan dibenerin,Lainnya,dokumentasi bantuan kurang lengkap,test
+PEM0095,mohon pembayaran gagal terus padahal saldo cukup kapan dibenerin,bayar gagal terus padahal saldo cukup kapan dibenerin,Pembayaran,pembayaran gagal terus padahal saldo cukup,test
+ORD0085,hai status tracking order gak update,status tracking order gak update,Order,status tracking order gak update,train
+DRI0126,kenapa driver ngomel-ngomel karena macet pls,driver ngomel ngomel macet,Driver,driver ngomel-ngomel karena macet,train
+APL0128,"kenapa bug di aplikasi, orderan dobel terus kecewa",bug aplikasi order dobel terus,Aplikasi,"bug di aplikasi, orderan dobel terus",train
+PRO0096,"mohon promo hanya untuk user baru, lama jadi ga dapat pls",promo user baru lama jadi gak,Promo,"promo hanya untuk user baru, lama jadi gak dapat",train
+DRI0116,driver bilang orderan sepi jadi minta naik tarif frustasi banget,driver bilang order sepi jadi minta naik tarif,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+APL0078,aplikasi update malah makin lemot ya,aplikasi update malah makin lambat,Aplikasi,aplikasi update malah makin lemot,train
+LAI0063,tolong komplain lewat app ga ditanggapi kecewa,komplain lewat aplikasi gak tanggap,Lainnya,komplain lewat app gak ditanggapi,train
+PRO0060,udah promo gak bisa dipakai padahal syarat terpenuhi nih,udah promo gak pakai padahal syarat penuh,Promo,promo gak bisa dipakai padahal syarat terpenuhi,train
+DRI0057,"tolong driver ngegas terus, bikin deg-degan kecewa",driver ngegas terus bikin deg degan,Driver,"driver ngegas terus, bikin deg-degan",train
+LAI0034,kenapa fitur loyalty point kurang menarik kapan dibenerin,fitur loyalty point kurang tarik kapan dibenerin,Lainnya,fitur loyalty point kurang menarik,train
+APL0124,aplikasi keluar sendiri tanpa alasan ya,aplikasi keluar sendiri alas,Aplikasi,aplikasi keluar sendiri tanpa alasan,train
+PEM0018,"pembayaran cash ditolak driver, harus transfer banget",bayar cash tolak driver transfer,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+PRO0030,"mohon syarat promo ribet banget, susah dipenuhi banget",syarat promo ribet susah penuh,Promo,"syarat promo ribet banget, susah dipenuhi",train
+DRI0144,"lagi driver ngegas terus, bikin deg-degan dong",driver ngegas terus bikin deg degan,Driver,"driver ngegas terus, bikin deg-degan",train
+PRO0113,hai diskon 50% gak muncul di aplikasi nih,diskon gak muncul aplikasi,Promo,diskon 50% gak muncul di aplikasi,train
+ORD0145,hai batasan order harian gak transparan banget,batas order hari gak transparan,Order,batasan order harian gak transparan,test
+LAI0066,tolong overall service quality menurun kapan dibenerin,overall service quality turun kapan dibenerin,Lainnya,overall service quality menurun,train
+LAI0031,udah update kebijakan privacy memberatkan ya,udah update bijak privacy berat,Lainnya,update kebijakan privacy memberatkan,train
+PEM0069,kenapa sistem pembayaran sering down ya,sistem bayar sering down,Pembayaran,sistem pembayaran sering down,train
+APL0118,aplikasi hang saat pilih metode bayar nih,aplikasi hang pilih metode bayar,Aplikasi,aplikasi hang saat pilih metode bayar,val
+PRO0028,hai promo flash sale habis dalam hitungan detik tolong dibantu,promo flash sale habis hitung detik bantu,Promo,promo flash sale habis dalam hitungan detik,train
+PEM0007,barusan pembayaran cashless sering bermasalah,barusan bayar cashless sering masalah,Pembayaran,pembayaran cashless sering bermasalah,train
+PEM0123,"barusan pembayaran double charge, minta bantuan cs",barusan bayar double charge minta bantu,Pembayaran,"pembayaran double charge, minta bantuan cs",train
+PEM0010,kenapa kode promo gak terapply di pembayaran tolong dibantu,kode promo gak terapply bayar bantu,Pembayaran,kode promo gak terapply di pembayaran,train
+PEM0054,"lagi pembayaran cash ditolak driver, harus transfer nih",bayar cash tolak driver transfer,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+DRI0046,lagi driver cancel orderan terus padahal udah nunggu lama banget,driver cancel order terus padahal udah nunggu lama,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+PEM0049,lagi pembayaran gagal terus padahal saldo cukup frustasi banget,bayar gagal terus padahal saldo cukup,Pembayaran,pembayaran gagal terus padahal saldo cukup,test
+PEM0071,hari ini refund ke rekening lama prosesnya bgt,hari refund rekening lama proses,Pembayaran,refund ke rekening lama prosesnya,val
+ORD0029,hari ini order dibatalkan sistem tanpa alasan kecewa,hari order batal sistem alas,Order,order dibatalkan sistem tanpa alasan,train
+ORD0130,mohon estimasi waktu order ga akurat sama sekali tolong dibantu,estimasi waktu order gak akurat sama sekali bantu,Order,estimasi waktu order gak akurat sama sekali,train
+APL0111,"aplikasi gak bisa login, minta verifikasi terus kecewa",aplikasi gak login minta verifikasi terus,Aplikasi,"aplikasi gak bisa login, minta verifikasi terus",train
+APL0045,kenapa aplikasi lambat banget loading driver ya,aplikasi lambat loading driver,Aplikasi,aplikasi lambat banget loading driver,train
+LAI0149,lagi ada gangguan server sering kecewa,ganggu server sering,Lainnya,ada gangguan server sering,val
+LAI0000,fitur baru malah bikin ribet pls,fitur baru malah bikin ribet,Lainnya,fitur baru malah bikin ribet,train
+DRI0107,hai drivernya minta alamat lengkap padahal sudah di maps kecewa,driver minta alamat lengkap padahal maps,Driver,driver minta alamat lengkap padahal sudah di maps,train
+LAI0125,hai ada perubahan tarif mendadak kecewa,ubah tarif dadak,Lainnya,ada perubahan tarif mendadak,val
+DRI0059,hari ini driver bilang location salah terus padahal udah bener kapan dibenerin,hari driver bilang location salah terus padahal udah bener kapan dibenerin,Driver,driver bilang location salah terus padahal udah bener,train
+PRO0091,udah cashback promo lama cairnya dong,udah cashback promo lama cair,Promo,cashback promo lama cairnya,test
+APL0113,"tolong apliksi sering crash di hp saya, frustasi frustasi banget",aplikasi sering crash,Aplikasi,"aplikasi sering crash di hp saya, frustasi",train
+ORD0122,hari ini gagal order karena koneksi apliksi ya,hari gagal order koneksi aplikasi,Order,gagal order karena koneksi aplikasi,train
+DRI0100,kenapa driver minta alamat lengkap padahal sudah di maps kecewa,driver minta alamat lengkap padahal maps,Driver,driver minta alamat lengkap padahal sudah di maps,train
+PEM0143,hai saldo ovo gak terdeteksi di aplikasi pls,saldo ovo gak deteksi aplikasi,Pembayaran,saldo ovo gak terdeteksi di aplikasi,train
+ORD0040,hari ini order dibatalkan sistem tanpa alasan banget,hari order batal sistem alas,Order,order dibatalkan sistem tanpa alasan,train
+PRO0011,"barusan promo area terbatas, gak cover lokasi saya nih",barusan promo area batas gak cover lokasi,Promo,"promo area terbatas, gak cover lokasi saya",train
+LAI0056,lagi ada gangguan server sering dong,ganggu server sering,Lainnya,ada gangguan server sering,val
+LAI0048,mohon cs lambat merespon keluhan saya tolong dibantu,lambat merespon keluh bantu,Lainnya,cs lambat merespon keluhan saya,train
+APL0019,"tolong aplikasi error terus pas mau order, loading lama ya",aplikasi error terus pas mau order loading lama,Aplikasi,"aplikasi error terus pas mau order, loading lama",test
+APL0029,lagi error 500 di aplikasi pas checkout dong,error aplikasi pas checkout,Aplikasi,error 500 di aplikasi pas checkout,train
+PEM0004,kenapa biaya admin aneh muncul tiba-tiba ya,biaya admin aneh muncul tiba tiba,Pembayaran,biaya admin aneh muncul tiba-tiba,train
+PEM0041,lagi pembayaran qris gagal terus kecewa,bayar qris gagal terus,Pembayaran,pembayaran qris gagal terus,train
+LAI0117,mohon layanan di daerah saya kurang bagus pls,layan daerah kurang bagus,Lainnya,layanan di daerah saya kurang bagus,train
+DRI0149,lagi driver cancel orderan terus padahal udah nunggu lama banget,driver cancel order terus padahal udah nunggu lama,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+DRI0124,tolong driver cancel orderan terus padahal udah nunggu lama frustasi banget,driver cancel order terus padahal udah nunggu lama,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+PRO0108,barusan notifikasi promo spam terus frustasi bgt,barusan notifikasi promo spam terus,Promo,notifikasi promo spam terus,train
+DRI0050,"mohon driver chat kasar, gak sopan sama penumpang",driver chat kasar gak sopan sama tumpang,Driver,"driver chat kasar, gak sopan sama penumpang",train
+PEM0053,saldo ovo ga terdeteksi di apliksi kapan dibenerin,saldo ovo gak deteksi aplikasi kapan dibenerin,Pembayaran,saldo ovo gak terdeteksi di aplikasi,train
+LAI0080,baru aja kebijakan perusahaan kurang jelas dong,baru aja bijak usaha kurang jelas,Lainnya,kebijakan perusahaan kurang jelas,train
+DRI0142,"mohon driver merokok di dalam mobil, bau banget tolong dibantu",driver rokok mobil bau bantu,Driver,"driver merokok di dalam mobil, bau",train
+ORD0020,barusan batasan order harian gak transparan frustasi bgt,barusan batas order hari gak transparan,Order,batasan order harian gak transparan,test
+PEM0099,udah saldo terpotong tapi orderan gak jalan tlg dibantu,udah saldo potong order gak jalan bantu,Pembayaran,saldo terpotong tapi orderan gak jalan,train
+LAI0101,barusan keamanan data pribadi kurang dijaga nih,barusan aman data pribadi kurang jaga,Lainnya,keamanan data pribadi kurang dijaga,test
+PEM0020,hari ini gopay saya di-hold tanpa pemberitahuan nih,hari gopay hold pemberitahuan,Pembayaran,gopay saya di-hold tanpa pemberitahuan,test
+DRI0019,mohon driver cancel orderan terus padahal udah nunggu lama kecewa,driver cancel order terus padahal udah nunggu lama,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+LAI0061,kenapa ada fitur yang dijanjikan tapi belum ada,fitur janji,Lainnya,ada fitur yang dijanjikan tapi belum ada,train
+PRO0112,hai diskon promo ga terapply di total bayar,diskon promo gak terapply total bayar,Promo,diskon promo gak terapply di total bayar,test
+PRO0128,lagi promo gak bisa dipakai padahal syarat terpenuhi tolong dibantu,promo gak pakai padahal syarat penuh bantu,Promo,promo gak bisa dipakai padahal syarat terpenuhi,train
+PEM0107,hari ini refund ke rekening lama prosesnya pls,hari refund rekening lama proses,Pembayaran,refund ke rekening lama prosesnya,val
+LAI0071,udah saran untuk perbaikan sistem kecewa,udah saran baik sistem,Lainnya,saran untuk perbaikan sistem,val
+DRI0038,barusan driver minta alamat lengkap padahal sudah di maps kecewa,barusan driver minta alamat lengkap padahal maps,Driver,driver minta alamat lengkap padahal sudah di maps,train
+APL0025,tlg fitur chat di apliksi sering error nih,fitur chat aplikasi sering error,Aplikasi,fitur chat di aplikasi sering error,train
+APL0095,"lagi bug di apliksi, orderan dobel terus tolong dibantu",bug aplikasi order dobel terus bantu,Aplikasi,"bug di aplikasi, orderan dobel terus",train
+PRO0146,kenapa cashback promo lama cairnya ya,cashback promo lama cair,Promo,cashback promo lama cairnya,test
+PRO0006,"udah kode promo case sensitive, ribet pls",udah kode promo case sensitive ribet,Promo,"kode promo case sensitive, ribet",test
+PRO0079,"lagi promo area terbatas, ga cover lokasi saya kapan dibenerin",promo area batas gak cover lokasi kapan dibenerin,Promo,"promo area terbatas, gak cover lokasi saya",train
+LAI0020,hari ini ada perubahan tarif mendadak nih,hari ubah tarif dadak,Lainnya,ada perubahan tarif mendadak,val
+APL0004,hai apliksi force close terus saat pembayaran,aplikasi force close terus bayar,Aplikasi,aplikasi force close terus saat pembayaran,val
+APL0137,tolong aplikasi keluar sendiri tanpa alasan ya,aplikasi keluar sendiri alas,Aplikasi,aplikasi keluar sendiri tanpa alasan,train
+ORD0094,tolong order dibatalkan sistem tanpa alasan frustasi banget,order batal sistem alas,Order,order dibatalkan sistem tanpa alasan,train
+DRI0017,"hari ini drivernya datang telat banget, lebih dari 20 menit kecewa",hari driver datang telat lebih menit,Driver,"driver datang telat banget, lebih dari 20 menit",val
+DRI0127,udah driver bilang orderan sepi jadi minta naik tarif pls,udah driver bilang order sepi jadi minta naik tarif,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+PEM0022,udah gopay saya di-hold tanpa pemberitahuan dong,udah gopay hold pemberitahuan,Pembayaran,gopay saya di-hold tanpa pemberitahuan,test
+APL0105,hari ini aplikasi gak support bahasa Indonesia dengan baik tlg dibantu,hari aplikasi gak support bahasa indonesia baik bantu,Aplikasi,aplikasi gak support bahasa indonesia dengan baik,train
+ORD0146,baru aja sistem order sering error di jam peak banget,baru aja sistem order sering error jam peak,Order,sistem order sering error di jam peak,val
+LAI0115,tolong overall service quality menurun kecewa,overall service quality turun,Lainnya,overall service quality menurun,train
+APL0040,lagi aplikasi force close terus saat pembayaran pls,aplikasi force close terus bayar,Aplikasi,aplikasi force close terus saat pembayaran,val
+DRI0115,hai driver ngomel-ngomel karena macet,driver ngomel ngomel macet,Driver,driver ngomel-ngomel karena macet,train
+ORD0107,tolong estimasi waktu order ga akurat sama sekali frustasi banget,estimasi waktu order gak akurat sama sekali,Order,estimasi waktu order gak akurat sama sekali,train
+APL0030,"udah maps di aplikasi gak akurat, lokasi driver salah nih",udah maps aplikasi gak akurat lokasi driver salah,Aplikasi,"maps di aplikasi gak akurat, lokasi driver salah",train
+PEM0001,kenapa ada biaya tambahan yang ga dijelaskan nih,biaya tambah gak jelas,Pembayaran,ada biaya tambahan yang gak dijelaskan,val
+PRO0084,tolong voucher gratis ongkir ga berfungsi,voucher gratis ongkir gak fungsi,Promo,voucher gratis ongkir gak berfungsi,train
+PRO0043,promo cashback gak masuk ke saldo banget,promo cashback gak masuk saldo,Promo,promo cashback gak masuk ke saldo,train
+PRO0132,baru aja voucher hangus tanpa pemberitahuan kapan dibenerin,baru aja voucher hangus pemberitahuan kapan dibenerin,Promo,voucher hangus tanpa pemberitahuan,train
+PRO0020,kenapa diskon promo gak terapply di total bayar tolong dibantu,diskon promo gak terapply total bayar bantu,Promo,diskon promo gak terapply di total bayar,test
+LAI0088,proses verifikasi akun lama tolong dibantu,proses verifikasi akun lama bantu,Lainnya,proses verifikasi akun lama,train
+ORD0067,baru aja estimasi waktu order ga akurat sama sekali nih,baru aja estimasi waktu order gak akurat sama sekali,Order,estimasi waktu order gak akurat sama sekali,train
+LAI0134,hari ini update kebijakan privacy memberatkan ya,hari update bijak privacy berat,Lainnya,update kebijakan privacy memberatkan,train
+DRI0045,lagi driver cancel orderan terus padahal udah nunggu lama kecewa,driver cancel order terus padahal udah nunggu lama,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+LAI0064,barusan kebijakan perusahaan kurang jelas ya,barusan bijak usaha kurang jelas,Lainnya,kebijakan perusahaan kurang jelas,train
+APL0007,kenapa fitur promo di aplikasi gak bisa diklik kapan dibenerin,fitur promo aplikasi gak klik kapan dibenerin,Aplikasi,fitur promo di aplikasi gak bisa diklik,train
+PRO0070,hai cashback promo lama cairnya frustasi banget,cashback promo lama cair,Promo,cashback promo lama cairnya,test
+APL0021,"barusan bug di apliksi, orderan dobel terus kecewa",barusan bug aplikasi order dobel terus,Aplikasi,"bug di aplikasi, orderan dobel terus",train
+DRI0016,driver minta alamat lengkap padahal sudah di maps nih,driver minta alamat lengkap padahal maps,Driver,driver minta alamat lengkap padahal sudah di maps,train
+ORD0061,baru aja order cancel tapi saldo tetap terpotong ya,baru aja order cancel saldo tetap potong,Order,order cancel tapi saldo tetap terpotong,train
+DRI0048,"lagi driver ugal-ugalan, ngebut di jalanan sempit tolong dibantu",driver ugal ugalan ngebut jalan sempit bantu,Driver,"driver ugal-ugalan, ngebut di jalanan sempit",test
+LAI0132,hai fitur loyalty point kurang menarik dong,fitur loyalty point kurang tarik,Lainnya,fitur loyalty point kurang menarik,train
+LAI0005,hari ini update kebijakan privacy memberatkan banget,hari update bijak privacy berat,Lainnya,update kebijakan privacy memberatkan,train
+ORD0065,"baru aja orderan dobel, dua drivernya datang pls",baru aja order dobel driver datang,Order,"orderan dobel, dua driver datang",train
+PRO0021,hai promo gak bisa dipakai padahal syarat terpenuhi dong,promo gak pakai padahal syarat penuh,Promo,promo gak bisa dipakai padahal syarat terpenuhi,train
+ORD0030,"baru aja lama banget dapet driver, nunggu 30 menit",baru aja lama dapet driver nunggu menit,Order,"lama banget dapet driver, nunggu 30 menit",train
+APL0133,kenapa aplikasi update malah makin lemot pls,aplikasi update malah makin lambat,Aplikasi,aplikasi update malah makin lemot,train
+ORD0143,baru aja status tracking order gak update kapan dibenerin,baru aja status tracking order gak update kapan dibenerin,Order,status tracking order gak update,train
+APL0075,"barusan notifikasi order ga masuk, ketinggalan kapan dibenerin",barusan notifikasi order gak masuk tinggal kapan dibenerin,Aplikasi,"notifikasi order gak masuk, ketinggalan",test
+DRI0026,"udah driver nyasar terus, gak ngerti jalan sama sekali pls",udah driver nyasar terus gak ngerti jalan sama sekali,Driver,"driver nyasar terus, gak ngerti jalan sama sekali",test
+PRO0104,"tolong promo hanya untuk user baru, lama jadi gak dapat",promo user baru lama jadi gak,Promo,"promo hanya untuk user baru, lama jadi gak dapat",train
+PEM0137,kenapa biaya admin aneh muncul tiba-tiba frustasi banget,biaya admin aneh muncul tiba tiba,Pembayaran,biaya admin aneh muncul tiba-tiba,train
+LAI0102,kenapa fitur baru malah bikin ribet frustasi banget,fitur baru malah bikin ribet,Lainnya,fitur baru malah bikin ribet,train
+PEM0064,udah pembayaran qris gagal terus kecewa,udah bayar qris gagal terus,Pembayaran,pembayaran qris gagal terus,train
+APL0079,"baru aja gps di aplikasi berantakan, driver susah cari banget",baru aja gps aplikasi beranta driver susah cari,Aplikasi,"gps di aplikasi berantakan, driver susah cari",test
+DRI0037,udah driver minta dibayar cash padahal pilih gopay ya,udah driver minta bayar cash padahal pilih gopay,Driver,driver minta dibayar cash padahal pilih gopay,train
+LAI0116,mohon ada gangguan server sering kecewa,ganggu server sering,Lainnya,ada gangguan server sering,val
+PEM0074,"mohon pembayaran cash ditolak driver, harus transfer banget",bayar cash tolak driver transfer,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+ORD0019,udah gagal order karena koneksi aplikasi frustasi banget,udah gagal order koneksi aplikasi,Order,gagal order karena koneksi aplikasi,train
+LAI0118,udah cs lambat merespon keluhan saya,udah lambat merespon keluh,Lainnya,cs lambat merespon keluhan saya,train
+LAI0014,baru aja fitur baru malah bikin ribet ya,baru aja fitur baru malah bikin ribet,Lainnya,fitur baru malah bikin ribet,train
+PRO0056,hari ini voucher gratis ongkir gak berfungsi ya,hari voucher gratis ongkir gak fungsi,Promo,voucher gratis ongkir gak berfungsi,train
+APL0044,"tolong bug di apliksi, orderan dobel terus frustasi banget",bug aplikasi order dobel terus,Aplikasi,"bug di aplikasi, orderan dobel terus",train
+LAI0016,mohon cs lambat merespon keluhan saya kecewa,lambat merespon keluh,Lainnya,cs lambat merespon keluhan saya,train
+LAI0075,kenapa layanan di daerah saya kurang bagus nih,layan daerah kurang bagus,Lainnya,layanan di daerah saya kurang bagus,train
+ORD0053,"hari ini lama banget dapet driver, nunggu 30 menit banget",hari lama dapet driver nunggu menit,Order,"lama banget dapet driver, nunggu 30 menit",train
+LAI0120,hai layanan di daerah saya kurang bagus frustasi banget,layan daerah kurang bagus,Lainnya,layanan di daerah saya kurang bagus,train
+LAI0114,baru aja fitur loyalty point kurang menarik tolong dibantu,baru aja fitur loyalty point kurang tarik bantu,Lainnya,fitur loyalty point kurang menarik,train
+ORD0129,barusan order history hilang di aplikasi pls,barusan order history hilang aplikasi,Order,order history hilang di aplikasi,train
+LAI0119,udah dokumentasi bantuan kurang lengkap kapan dibenerin,udah dokumentasi bantu kurang lengkap kapan dibenerin,Lainnya,dokumentasi bantuan kurang lengkap,test
+APL0012,hai aplikasi gak bisa refresh lokasi pls,aplikasi gak refresh lokasi,Aplikasi,aplikasi gak bisa refresh lokasi,train
+PRO0035,"udah promo area terbatas, gak cover lokasi saya ya",udah promo area batas gak cover lokasi,Promo,"promo area terbatas, gak cover lokasi saya",train
+APL0002,"hari ini maps di aplikasi gak akurat, lokasi driver salah banget",hari maps aplikasi gak akurat lokasi driver salah,Aplikasi,"maps di aplikasi gak akurat, lokasi driver salah",train
+PRO0016,kenapa diskon promo gak terapply di total bayar banget,diskon promo gak terapply total bayar,Promo,diskon promo gak terapply di total bayar,test
+PRO0034,tolong promo yang diiklankan beda dengan realita,promo iklan beda realita,Promo,promo yang diiklankan beda dengan realita,val
+PRO0080,tolong promo ga berlaku untuk metode bayar tertentu kapan dibenerin,promo gak laku metode bayar tentu kapan dibenerin,Promo,promo gak berlaku untuk metode bayar tertentu,train
+DRI0111,"udah drivernya motornya kotor dan bau, ga nyaman kapan dibenerin",udah driver motor kotor bau gak nyaman kapan dibenerin,Driver,"driver motornya kotor dan bau, gak nyaman",train
+APL0076,barusan versi terbaru aplikasi malah banyak error,barusan versi baru aplikasi malah banyak error,Aplikasi,versi terbaru aplikasi malah banyak error,train
+PRO0022,"kenapa promo area terbatas, gak cover lokasi saya bgt",promo area batas gak cover lokasi,Promo,"promo area terbatas, gak cover lokasi saya",train
+DRI0103,"kenapa driver chat kasar, gak sopan sama penumpang nih",driver chat kasar gak sopan sama tumpang,Driver,"driver chat kasar, gak sopan sama penumpang",train
+PEM0121,hai invoice ga sesuai dengan yang dibayar ya,invoice gak sesuai bayar,Pembayaran,invoice gak sesuai dengan yang dibayar,train
+PEM0119,barusan invoice gak sesuai dengan yang dibayar,barusan invoice gak sesuai bayar,Pembayaran,invoice gak sesuai dengan yang dibayar,train
+ORD0136,hari ini order ga bisa diubah alamat drop frustasi banget,hari order gak ubah alamat drop,Order,order gak bisa diubah alamat drop,val
+DRI0119,udah driver minta dibayar cash padahal pilih gopay pls,udah driver minta bayar cash padahal pilih gopay,Driver,driver minta dibayar cash padahal pilih gopay,train
+DRI0053,"udah driver motornya kotor dan bau, gak nyaman kecewa",udah driver motor kotor bau gak nyaman,Driver,"driver motornya kotor dan bau, gak nyaman",train
+APL0001,barusan fitur chat di apliksi sering error,barusan fitur chat aplikasi sering error,Aplikasi,fitur chat di aplikasi sering error,train
+PEM0103,pembayaran cashless sering bermasalah nih,bayar cashless sering masalah,Pembayaran,pembayaran cashless sering bermasalah,train
+LAI0097,barusan ada iklan terlalu banyak di apliksi frustasi banget,barusan iklan terlalu banyak aplikasi,Lainnya,ada iklan terlalu banyak di aplikasi,train
+APL0057,"baru aja notifikasi order gak masuk, ketinggalan kapan dibenerin",baru aja notifikasi order gak masuk tinggal kapan dibenerin,Aplikasi,"notifikasi order gak masuk, ketinggalan",test
+LAI0008,baru aja ada fitur yang dijanjikan tapi belum ada frustasi banget,baru aja fitur janji,Lainnya,ada fitur yang dijanjikan tapi belum ada,train
+LAI0103,baru aja kebijakan perusahaan kurang jelas kecewa,baru aja bijak usaha kurang jelas,Lainnya,kebijakan perusahaan kurang jelas,train
+DRI0008,hai driver minta dibayar cash padahal pilih gopay kecewa,driver minta bayar cash padahal pilih gopay,Driver,driver minta dibayar cash padahal pilih gopay,train
+LAI0009,mohon ada bug di fitur chat cs,bug fitur chat,Lainnya,ada bug di fitur chat cs,test
+DRI0036,"barusan driver motornya rusak, banyak getar frustasi banget",barusan driver motor rusak banyak getar,Driver,"driver motornya rusak, banyak getar",val
+ORD0002,lagi order dibatalkan driver setelah lama nunggu frustasi banget,order batal driver lama nunggu,Order,order dibatalkan driver setelah lama nunggu,val
+APL0103,"udah maps di aplikasi gak akurat, lokasi driver salah frustasi banget",udah maps aplikasi gak akurat lokasi driver salah,Aplikasi,"maps di aplikasi gak akurat, lokasi driver salah",train
+PEM0003,udah kode promo ga terapply di pembayaran tolong dibantu,udah kode promo gak terapply bayar bantu,Pembayaran,kode promo gak terapply di pembayaran,train
+PRO0072,"promo area terbatas, gak cover lokasi saya banget",promo area batas gak cover lokasi,Promo,"promo area terbatas, gak cover lokasi saya",train
+ORD0121,tolong gak ada driver di area saya padahal jam sepi nih,gak driver area padahal jam sepi,Order,gak ada driver di area saya padahal jam sepi,train
+PRO0023,tolong kode referral gak valid terus tolong dibantu,kode referral gak valid terus bantu,Promo,kode referral gak valid terus,train
+PRO0089,hai promo minimal order terlalu tinggi bgt,promo minimal order terlalu tinggi,Promo,promo minimal order terlalu tinggi,train
+PRO0050,"barusan promo area terbatas, gak cover lokasi saya frustasi banget",barusan promo area batas gak cover lokasi,Promo,"promo area terbatas, gak cover lokasi saya",train
+APL0112,tolong aplikasi gak bisa refresh lokasi tolong dibantu,aplikasi gak refresh lokasi bantu,Aplikasi,aplikasi gak bisa refresh lokasi,train
+PRO0010,tolong promo minimal order terlalu tinggi tolong dibantu,promo minimal order terlalu tinggi bantu,Promo,promo minimal order terlalu tinggi,train
+APL0147,barusan apliksi ga bisa refresh lokasi,barusan aplikasi gak refresh lokasi,Aplikasi,aplikasi gak bisa refresh lokasi,train
+PEM0114,mohon pembayaran cashless sering bermasalah kapan dibenerin,bayar cashless sering masalah kapan dibenerin,Pembayaran,pembayaran cashless sering bermasalah,train
+APL0000,hari ini apliksi lambat banget loading drivernya pls,hari aplikasi lambat loading driver,Aplikasi,aplikasi lambat banget loading driver,train
+PRO0110,"barusan promo area terbatas, gak cover lokasi saya",barusan promo area batas gak cover lokasi,Promo,"promo area terbatas, gak cover lokasi saya",train
+LAI0046,ada fitur yang dijanjikan tapi belum ada kecewa,fitur janji,Lainnya,ada fitur yang dijanjikan tapi belum ada,train
+ORD0100,"udah lama banget dapet driver, nunggu 30 menit tolong dibantu",udah lama dapet driver nunggu menit bantu,Order,"lama banget dapet driver, nunggu 30 menit",train
+ORD0038,barusan batasan order harian ga transparan nih,barusan batas order hari gak transparan,Order,batasan order harian gak transparan,test
+DRI0147,"hari ini driver chat kasar, gak sopan sama penumpang ya",hari driver chat kasar gak sopan sama tumpang,Driver,"driver chat kasar, gak sopan sama penumpang",train
+DRI0146,hai drivernya ga pakai masker dan kurang ramah ya,driver gak pakai masker kurang ramah,Driver,driver gak pakai masker dan kurang ramah,train
+PRO0051,"kenapa promo hanya untuk user baru, lama jadi ga dapat dong",promo user baru lama jadi gak,Promo,"promo hanya untuk user baru, lama jadi gak dapat",train
+LAI0083,tolong ada gangguan server sering,ganggu server sering,Lainnya,ada gangguan server sering,val
+PRO0066,cashback promo lama cairnya bgt,cashback promo lama cair,Promo,cashback promo lama cairnya,test
+PEM0048,baru aja pembayaran cashless sering bermasalah kecewa,baru aja bayar cashless sering masalah,Pembayaran,pembayaran cashless sering bermasalah,train
+ORD0013,hari ini status tracking order gak update tolong dibantu,hari status tracking order gak update bantu,Order,status tracking order gak update,train
+PEM0025,udah pembayaran dengan kartu kredit error pls,udah bayar kartu kredit error,Pembayaran,pembayaran dengan kartu kredit error,train
+APL0036,hai aplikasi hang saat pilih metode bayar dong,aplikasi hang pilih metode bayar,Aplikasi,aplikasi hang saat pilih metode bayar,val
+DRI0123,udah driver ngomel-ngomel karena macet tolong dibantu,udah driver ngomel ngomel macet bantu,Driver,driver ngomel-ngomel karena macet,train
+LAI0015,update kebijakan privacy memberatkan frustasi banget,update bijak privacy berat,Lainnya,update kebijakan privacy memberatkan,train
+PRO0008,udah notifikasi promo spam terus nih,udah notifikasi promo spam terus,Promo,notifikasi promo spam terus,train
+DRI0143,"kenapa drivernya nya kasar banget, bilang-bilang aneh pas di jalan frustasi banget",driver kasar bilang bilang aneh pas jalan,Driver,"driver nya kasar banget, bilang-bilang aneh pas di jalan",test
+LAI0109,baru aja layanan di daerah saya kurang bagus kecewa,baru aja layan daerah kurang bagus,Lainnya,layanan di daerah saya kurang bagus,train
+APL0047,fitur promo di aplikasi gak bisa diklik pls,fitur promo aplikasi gak klik,Aplikasi,fitur promo di aplikasi gak bisa diklik,train
+PRO0009,hari ini promo minimal order terlalu tinggi,hari promo minimal order terlalu tinggi,Promo,promo minimal order terlalu tinggi,train
+APL0129,lagi fitur promo di aplikasi gak bisa diklik dong,fitur promo aplikasi gak klik,Aplikasi,fitur promo di aplikasi gak bisa diklik,train
+APL0143,baru aja versi terbaru aplikasi malah banyak error tolong dibantu,baru aja versi baru aplikasi malah banyak error bantu,Aplikasi,versi terbaru aplikasi malah banyak error,train
+PEM0100,"kenapa pembayaran cash ditolak driver, harus transfer dong",bayar cash tolak driver transfer,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+DRI0122,"barusan drivernya chat kasar, ga sopan sama penumpang tolong dibantu",barusan driver chat kasar gak sopan sama tumpang bantu,Driver,"driver chat kasar, gak sopan sama penumpang",train
+APL0033,baru aja aplikasi makan baterai banyak banget kecewa,baru aja aplikasi makan baterai banyak,Aplikasi,aplikasi makan baterai banyak,val
+APL0052,"kenapa notifikasi order gak masuk, ketinggalan",notifikasi order gak masuk tinggal,Aplikasi,"notifikasi order gak masuk, ketinggalan",test
+PEM0138,lagi pembayaran qris gagal terus ya,bayar qris gagal terus,Pembayaran,pembayaran qris gagal terus,train
+APL0096,"baru aja apliksi ga bisa login, minta verifikasi terus dong",baru aja aplikasi gak login minta verifikasi terus,Aplikasi,"aplikasi gak bisa login, minta verifikasi terus",train
+PEM0115,"pembayaran cash ditolak drivernya, harus transfer tolong dibantu",bayar cash tolak driver transfer bantu,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+LAI0045,kenapa pengalaman overall kurang nyaman kecewa,alam overall kurang nyaman,Lainnya,pengalaman overall kurang nyaman,train
+DRI0129,"hai drivernya nyasar terus, ga ngerti jalan sama sekali kapan dibenerin",driver nyasar terus gak ngerti jalan sama sekali kapan dibenerin,Driver,"driver nyasar terus, gak ngerti jalan sama sekali",test
+PRO0037,kenapa notifikasi promo spam terus banget,notifikasi promo spam terus,Promo,notifikasi promo spam terus,train
+PEM0102,mohon ada biaya tambahan yang ga dijelaskan,biaya tambah gak jelas,Pembayaran,ada biaya tambahan yang gak dijelaskan,val
+PRO0106,"barusan kode promo case sensitive, ribet",barusan kode promo case sensitive ribet,Promo,"kode promo case sensitive, ribet",test
+PRO0094,"udah syarat promo ribet banget, susah dipenuhi frustasi banget",udah syarat promo ribet susah penuh,Promo,"syarat promo ribet banget, susah dipenuhi",train
+LAI0067,tolong fitur loyalty point kurang menarik banget,fitur loyalty point kurang tarik,Lainnya,fitur loyalty point kurang menarik,train
+APL0069,"kenapa bug di aplikasi, orderan dobel terus dong",bug aplikasi order dobel terus,Aplikasi,"bug di aplikasi, orderan dobel terus",train
+PRO0041,tolong promo gak bisa dipakai padahal syarat terpenuhi tolong dibantu,promo gak pakai padahal syarat penuh bantu,Promo,promo gak bisa dipakai padahal syarat terpenuhi,train
+LAI0069,udah ada isu privasi yang mengkhawatirkan kapan dibenerin,udah isu privasi khawatir kapan dibenerin,Lainnya,ada isu privasi yang mengkhawatirkan,train
+PRO0077,"syarat promo ribet bgt, susah dipenuhi tlg dibantu",syarat promo ribet susah penuh bantu,Promo,"syarat promo ribet banget, susah dipenuhi",train
+LAI0072,kenapa ada iklan terlalu banyak di aplikasi kecewa,iklan terlalu banyak aplikasi,Lainnya,ada iklan terlalu banyak di aplikasi,train
+PRO0024,hari ini promo minimal order terlalu tinggi nih,hari promo minimal order terlalu tinggi,Promo,promo minimal order terlalu tinggi,train
+LAI0003,hai pelayanan customer service kurang memuaskan nih,layan customer service kurang muas,Lainnya,pelayanan customer service kurang memuaskan,train
+PRO0085,baru aja voucher hangus tanpa pemberitahuan frustasi banget,baru aja voucher hangus pemberitahuan,Promo,voucher hangus tanpa pemberitahuan,train
+PEM0086,"mohon pembayaran double charge, minta bantuan cs tolong dibantu",bayar double charge minta bantu bantu,Pembayaran,"pembayaran double charge, minta bantuan cs",train
+LAI0122,barusan fitur loyalty point kurang menarik kecewa,barusan fitur loyalty point kurang tarik,Lainnya,fitur loyalty point kurang menarik,train
+ORD0059,"udah lama banget dapet driver, nunggu 30 menit nih",udah lama dapet driver nunggu menit,Order,"lama banget dapet driver, nunggu 30 menit",train
+APL0117,"kenapa gps di aplikasi berantakan, driver susah cari dong",gps aplikasi beranta driver susah cari,Aplikasi,"gps di aplikasi berantakan, driver susah cari",test
+LAI0004,kenapa keamanan data pribadi kurang dijaga kapan dibenerin,aman data pribadi kurang jaga kapan dibenerin,Lainnya,keamanan data pribadi kurang dijaga,test
+PEM0141,baru aja saldo terpotong tapi orderan gak jalan,baru aja saldo potong order gak jalan,Pembayaran,saldo terpotong tapi orderan gak jalan,train
+ORD0046,kenapa status tracking order ga update kecewa,status tracking order gak update,Order,status tracking order gak update,train
+DRI0112,lagi driver minta tip padahal tarif sudah sesuai aplikasi nih,driver minta tip padahal tarif sesuai aplikasi,Driver,driver minta tip padahal tarif sudah sesuai aplikasi,train
+APL0082,mohon fitur promo di aplikasi gak bisa diklik dong,fitur promo aplikasi gak klik,Aplikasi,fitur promo di aplikasi gak bisa diklik,train
+LAI0030,fitur baru malah bikin ribet kapan dibenerin,fitur baru malah bikin ribet kapan dibenerin,Lainnya,fitur baru malah bikin ribet,train
+PRO0007,tolong promo stack gak bisa digabung nih,promo stack gak gabung,Promo,promo stack gak bisa digabung,val
+PRO0071,promo cashback gak masuk ke saldo frustasi banget,promo cashback gak masuk saldo,Promo,promo cashback gak masuk ke saldo,train
+PEM0073,"barusan metode pembayaran error, coba berkali-kali gagal pls",barusan metode bayar error coba kali kali gagal,Pembayaran,"metode pembayaran error, coba berkali-kali gagal",test
+LAI0131,hari ini proses verifikasi akun lama nih,hari proses verifikasi akun lama,Lainnya,proses verifikasi akun lama,train
+LAI0007,lagi overall service quality menurun nih,overall service quality turun,Lainnya,overall service quality menurun,train
+APL0083,hari ini aplikasi lambat banget loading driver kecewa,hari aplikasi lambat loading driver,Aplikasi,aplikasi lambat banget loading driver,train
+PRO0107,tolong voucher gratis ongkir gak berfungsi kapan dibenerin,voucher gratis ongkir gak fungsi kapan dibenerin,Promo,voucher gratis ongkir gak berfungsi,train
+PRO0076,baru aja voucher gratis ongkir gak berfungsi banget,baru aja voucher gratis ongkir gak fungsi,Promo,voucher gratis ongkir gak berfungsi,train
+PEM0017,hai pembayaran gagal terus padahal saldo cukup,bayar gagal terus padahal saldo cukup,Pembayaran,pembayaran gagal terus padahal saldo cukup,test
+PRO0048,barusan batas pemakaian promo terlalu ketat tlg dibantu,barusan batas pakai promo terlalu ketat bantu,Promo,batas pemakaian promo terlalu ketat,train
+PEM0110,udah sistem pembayaran sering down banget,udah sistem bayar sering down,Pembayaran,sistem pembayaran sering down,train
+LAI0123,baru aja saran untuk perbaikan sistem,baru aja saran baik sistem,Lainnya,saran untuk perbaikan sistem,val
+PEM0058,"tolong refund lama banget, udah seminggu belum masuk tolong dibantu",refund lama udah minggu masuk bantu,Pembayaran,"refund lama banget, udah seminggu belum masuk",train
+APL0108,kenapa tampilan aplikasi berantakan di hp saya kapan dibenerin,tampil aplikasi beranta kapan dibenerin,Aplikasi,tampilan aplikasi berantakan di hp saya,train
+PRO0027,"lagi promo hanya untuk user baru, lama jadi gak dapat tolong dibantu",promo user baru lama jadi gak bantu,Promo,"promo hanya untuk user baru, lama jadi gak dapat",train
+PRO0032,hari ini promo gak bisa dipakai padahal syarat terpenuhi,hari promo gak pakai padahal syarat penuh,Promo,promo gak bisa dipakai padahal syarat terpenuhi,train
+APL0132,baru aja apliksi update malah makin lemot nih,baru aja aplikasi update malah makin lambat,Aplikasi,aplikasi update malah makin lemot,train
+PEM0076,tolong voucher gak bisa dipakai padahal masih valid tolong dibantu,voucher gak pakai padahal valid bantu,Pembayaran,voucher gak bisa dipakai padahal masih valid,val
+PEM0084,"tolong metode pembayaran error, coba berkali-kali gagal nih",metode bayar error coba kali kali gagal,Pembayaran,"metode pembayaran error, coba berkali-kali gagal",test
+APL0074,"hai aplikasi sering crash di hp saya, frustasi tolong dibantu",aplikasi sering crash bantu,Aplikasi,"aplikasi sering crash di hp saya, frustasi",train
+LAI0104,hari ini cs lambat merespon keluhan saya banget,hari lambat merespon keluh,Lainnya,cs lambat merespon keluhan saya,train
+PRO0136,hari ini notifikasi promo spam terus,hari notifikasi promo spam terus,Promo,notifikasi promo spam terus,train
+ORD0022,udah status tracking order gak update nih,udah status tracking order gak update,Order,status tracking order gak update,train
+PEM0047,"mohon pembayaran double charge, minta bantuan cs nih",bayar double charge minta bantu,Pembayaran,"pembayaran double charge, minta bantuan cs",train
+ORD0055,hari ini order dibatalkan driver setelah lama nunggu kecewa,hari order batal driver lama nunggu,Order,order dibatalkan driver setelah lama nunggu,val
+PRO0039,tolong cashback promo lama cairnya kecewa,cashback promo lama cair,Promo,cashback promo lama cairnya,test
+LAI0137,kenapa fitur loyalty point kurang menarik kecewa,fitur loyalty point kurang tarik,Lainnya,fitur loyalty point kurang menarik,train
+LAI0099,hari ini saran untuk perbaikan sistem ya,hari saran baik sistem,Lainnya,saran untuk perbaikan sistem,val
+LAI0060,kenapa saran untuk perbaikan sistem nih,saran baik sistem,Lainnya,saran untuk perbaikan sistem,val
+PRO0019,"barusan promo hanya untuk user baru, lama jadi gak dapat ya",barusan promo user baru lama jadi gak,Promo,"promo hanya untuk user baru, lama jadi gak dapat",train
+LAI0017,komplain lewat app gak ditanggapi pls,komplain lewat aplikasi gak tanggap,Lainnya,komplain lewat app gak ditanggapi,train
+PRO0045,hai promo stack gak bisa digabung pls,promo stack gak gabung,Promo,promo stack gak bisa digabung,val
+LAI0010,udah update kebijakan privacy memberatkan,udah update bijak privacy berat,Lainnya,update kebijakan privacy memberatkan,train
+ORD0106,kenapa batasan order harian gak transparan kapan dibenerin,batas order hari gak transparan kapan dibenerin,Order,batasan order harian gak transparan,test
+LAI0108,hari ini pelayanan customer service kurang memuaskan ya,hari layan customer service kurang muas,Lainnya,pelayanan customer service kurang memuaskan,train
+ORD0127,lagi order food lama banget sampai ya,order food lama,Order,order food lama banget sampai,train
+DRI0085,baru aja driver bilang orderan sepi jadi minta naik tarif kapan dibenerin,baru aja driver bilang order sepi jadi minta naik tarif kapan dibenerin,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+APL0092,barusan fitur chat di aplikasi sering error tlg dibantu,barusan fitur chat aplikasi sering error bantu,Aplikasi,fitur chat di aplikasi sering error,train
+PRO0098,tolong voucher gratis ongkir gak berfungsi nih,voucher gratis ongkir gak fungsi,Promo,voucher gratis ongkir gak berfungsi,train
+APL0009,"kenapa notifikasi order gak masuk, ketinggalan kecewa",notifikasi order gak masuk tinggal,Aplikasi,"notifikasi order gak masuk, ketinggalan",test
+ORD0074,"kenapa orderan hilang di sistem, ga ada konfirmasi pls",order hilang sistem gak konfirmasi,Order,"orderan hilang di sistem, gak ada konfirmasi",train
+DRI0035,"barusan driver nyasar terus, gak ngerti jalan sama sekali bgt",barusan driver nyasar terus gak ngerti jalan sama sekali,Driver,"driver nyasar terus, gak ngerti jalan sama sekali",test
+ORD0090,hai order dibatalkan sistem tanpa alasan tolong dibantu,order batal sistem alas bantu,Order,order dibatalkan sistem tanpa alasan,train
+APL0020,mohon fitur promo di aplikasi gak bisa diklik tolong dibantu,fitur promo aplikasi gak klik bantu,Aplikasi,fitur promo di aplikasi gak bisa diklik,train
+PRO0054,baru aja promo flash sale habis dalam hitungan detik ya,baru aja promo flash sale habis hitung detik,Promo,promo flash sale habis dalam hitungan detik,train
+LAI0127,hari ini kebijakan perusahaan kurang jelas dong,hari bijak usaha kurang jelas,Lainnya,kebijakan perusahaan kurang jelas,train
+LAI0011,kenapa ada perubahan tarif mendadak nih,ubah tarif dadak,Lainnya,ada perubahan tarif mendadak,val
+LAI0096,barusan overall service quality menurun banget,barusan overall service quality turun,Lainnya,overall service quality menurun,train
+PRO0133,udah kode referral gak valid terus banget,udah kode referral gak valid terus,Promo,kode referral gak valid terus,train
+DRI0095,tlg drivernya bilang orderan sepi jadi minta naik tarif nih,driver bilang order sepi jadi minta naik tarif,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+ORD0113,hai orderan masuk tapi drivernya ga datang dong,order masuk driver gak datang,Order,orderan masuk tapi driver gak datang,train
+APL0090,barusan apliksi force close terus saat pembayaran kecewa,barusan aplikasi force close terus bayar,Aplikasi,aplikasi force close terus saat pembayaran,val
+ORD0124,"hari ini minimal order ga jelas, tiba-tiba naik ya",hari minimal order gak jelas tiba tiba naik,Order,"minimal order gak jelas, tiba-tiba naik",test
+PRO0090,hari ini promo cashback gak masuk ke saldo frustasi bgt,hari promo cashback gak masuk saldo,Promo,promo cashback gak masuk ke saldo,train
+ORD0010,udah gak ada driver di area saya padahal jam sepi kapan dibenerin,udah gak driver area padahal jam sepi kapan dibenerin,Order,gak ada driver di area saya padahal jam sepi,train
+ORD0103,tlg order ga bisa diubah alamat drop dong,order gak ubah alamat drop,Order,order gak bisa diubah alamat drop,val
+LAI0036,baru aja keamanan data pribadi kurang dijaga dong,baru aja aman data pribadi kurang jaga,Lainnya,keamanan data pribadi kurang dijaga,test
+APL0056,"hai bug di aplikasi, orderan dobel terus pls",bug aplikasi order dobel terus,Aplikasi,"bug di aplikasi, orderan dobel terus",train
+PEM0092,"hai pembayaran cash ditolak driver, harus transfer kecewa",bayar cash tolak driver transfer,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+PEM0097,tolong sistem pembayaran sering down kapan dibenerin,sistem bayar sering down kapan dibenerin,Pembayaran,sistem pembayaran sering down,train
+LAI0012,hai cs lambat merespon keluhan saya pls,lambat merespon keluh,Lainnya,cs lambat merespon keluhan saya,train
+APL0067,fitur chat di aplikasi sering error banget,fitur chat aplikasi sering error,Aplikasi,fitur chat di aplikasi sering error,train
+DRI0004,"hai driver ngegas terus, bikin deg-degan pls",driver ngegas terus bikin deg degan,Driver,"driver ngegas terus, bikin deg-degan",train
+PRO0042,baru aja diskon 50% ga muncul di apliksi nih,baru aja diskon gak muncul aplikasi,Promo,diskon 50% gak muncul di aplikasi,train
+LAI0054,udah kebijakan perusahaan kurang jelas kecewa,udah bijak usaha kurang jelas,Lainnya,kebijakan perusahaan kurang jelas,train
+PRO0012,baru aja notifikasi promo spam terus ya,baru aja notifikasi promo spam terus,Promo,notifikasi promo spam terus,train
+PRO0138,baru aja promo flash sale habis dalam hitungan detik tolong dibantu,baru aja promo flash sale habis hitung detik bantu,Promo,promo flash sale habis dalam hitungan detik,train
+ORD0096,"minimal order ga jelas, tiba-tiba naik frustasi banget",minimal order gak jelas tiba tiba naik,Order,"minimal order gak jelas, tiba-tiba naik",test
+PRO0125,tolong notifikasi promo spam terus banget,notifikasi promo spam terus,Promo,notifikasi promo spam terus,train
+PRO0083,lagi promo flash sale habis dalam hitungan detik tlg dibantu,promo flash sale habis hitung detik bantu,Promo,promo flash sale habis dalam hitungan detik,train
+DRI0098,tolong driver cancel orderan terus padahal udah nunggu lama ya,driver cancel order terus padahal udah nunggu lama,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+PRO0127,hai diskon 50% gak muncul di aplikasi frustasi banget,diskon gak muncul aplikasi,Promo,diskon 50% gak muncul di aplikasi,train
+ORD0123,hai gagal order karena koneksi apliksi nih,gagal order koneksi aplikasi,Order,gagal order karena koneksi aplikasi,train
+PEM0106,hari ini gopay saya di-hold tanpa pemberitahuan dong,hari gopay hold pemberitahuan,Pembayaran,gopay saya di-hold tanpa pemberitahuan,test
+ORD0052,barusan order dibatalkan sistem tanpa alasan tolong dibantu,barusan order batal sistem alas bantu,Order,order dibatalkan sistem tanpa alasan,train
+DRI0047,tolong driver gak bisa bahasa Indonesia dengan baik banget,driver gak bahasa indonesia baik,Driver,driver gak bisa bahasa indonesia dengan baik,val
+DRI0032,baru aja drivernya bilang orderan sepi jadi minta naik tarif ya,baru aja driver bilang order sepi jadi minta naik tarif,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+APL0050,"kenapa aplikasi gak bisa login, minta verifikasi terus kapan dibenerin",aplikasi gak login minta verifikasi terus kapan dibenerin,Aplikasi,"aplikasi gak bisa login, minta verifikasi terus",train
+DRI0134,kenapa driver gak pakai masker dan kurang ramah kapan dibenerin,driver gak pakai masker kurang ramah kapan dibenerin,Driver,driver gak pakai masker dan kurang ramah,train
+DRI0027,"driver nyasar terus, gak ngerti jalan sama sekali tolong dibantu",driver nyasar terus gak ngerti jalan sama sekali bantu,Driver,"driver nyasar terus, gak ngerti jalan sama sekali",test
+LAI0038,hai proses verifikasi akun lama nih,proses verifikasi akun lama,Lainnya,proses verifikasi akun lama,train
+APL0080,"hai notifikasi order ga masuk, ketinggalan kapan dibenerin",notifikasi order gak masuk tinggal kapan dibenerin,Aplikasi,"notifikasi order gak masuk, ketinggalan",test
+ORD0039,kenapa order food lama banget sampai nih,order food lama,Order,order food lama banget sampai,train
+PEM0078,"barusan pembayaran cash ditolak driver, harus transfer nih",barusan bayar cash tolak driver transfer,Pembayaran,"pembayaran cash ditolak driver, harus transfer",train
+APL0138,baru aja tampilan aplikasi berantakan di hp saya dong,baru aja tampil aplikasi beranta,Aplikasi,tampilan aplikasi berantakan di hp saya,train
+PEM0118,baru aja saldo ovo gak terdeteksi di aplikasi dong,baru aja saldo ovo gak deteksi aplikasi,Pembayaran,saldo ovo gak terdeteksi di aplikasi,train
+PRO0074,"barusan kode promo case sensitive, ribet ya",barusan kode promo case sensitive ribet,Promo,"kode promo case sensitive, ribet",test
+PEM0091,"tolong metode pembayaran error, coba berkali-kali gagal tolong dibantu",metode bayar error coba kali kali gagal bantu,Pembayaran,"metode pembayaran error, coba berkali-kali gagal",test
+ORD0142,"hari ini orderan hilang di sistem, gak ada konfirmasi nih",hari order hilang sistem gak konfirmasi,Order,"orderan hilang di sistem, gak ada konfirmasi",train
+ORD0048,hari ini order dibatalkan driver setelah lama nunggu nih,hari order batal driver lama nunggu,Order,order dibatalkan driver setelah lama nunggu,val
+DRI0138,tolong driver minta dibayar cash padahal pilih gopay dong,driver minta bayar cash padahal pilih gopay,Driver,driver minta dibayar cash padahal pilih gopay,train
+DRI0062,barusan driver gak pakai masker dan kurang ramah banget,barusan driver gak pakai masker kurang ramah,Driver,driver gak pakai masker dan kurang ramah,train
+ORD0021,barusan order history hilang di aplikasi dong,barusan order history hilang aplikasi,Order,order history hilang di aplikasi,train
+PRO0047,barusan voucher hangus tanpa pemberitahuan nih,barusan voucher hangus pemberitahuan,Promo,voucher hangus tanpa pemberitahuan,train
+DRI0128,hai driver gak bisa bahasa Indonesia dengan baik banget,driver gak bahasa indonesia baik,Driver,driver gak bisa bahasa indonesia dengan baik,val
+LAI0126,saran untuk perbaikan sistem dong,saran baik sistem,Lainnya,saran untuk perbaikan sistem,val
+ORD0070,tolong order food lama banget sampai dong,order food lama,Order,order food lama banget sampai,train
+DRI0064,hari ini driver cancel orderan terus padahal udah nunggu lama bgt,hari driver cancel order terus padahal udah nunggu lama,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+DRI0014,udah driver minta tip padahal tarif sudah sesuai aplikasi tolong dibantu,udah driver minta tip padahal tarif sesuai aplikasi bantu,Driver,driver minta tip padahal tarif sudah sesuai aplikasi,train
+APL0006,lagi error 500 di aplikasi pas checkout frustasi banget,error aplikasi pas checkout,Aplikasi,error 500 di aplikasi pas checkout,train
+DRI0040,"barusan drivernya datang telat banget, lebih dari 20 menit frustasi banget",barusan driver datang telat lebih menit,Driver,"driver datang telat banget, lebih dari 20 menit",val
+ORD0042,order dibatalkan driver setelah lama nunggu kecewa,order batal driver lama nunggu,Order,order dibatalkan driver setelah lama nunggu,val
+PEM0079,kenapa saldo terpotong tapi orderan gak jalan pls,saldo potong order gak jalan,Pembayaran,saldo terpotong tapi orderan gak jalan,train
+APL0037,"baru aja aplikasi sering crash di hp saya, frustasi kecewa",baru aja aplikasi sering crash,Aplikasi,"aplikasi sering crash di hp saya, frustasi",train
+LAI0013,lagi ada perubahan tarif mendadak pls,ubah tarif dadak,Lainnya,ada perubahan tarif mendadak,val
+APL0066,tolong apliksi makan baterai banyak banget ya,aplikasi makan baterai banyak,Aplikasi,aplikasi makan baterai banyak,val
+LAI0041,barusan keamanan data pribadi kurang dijaga kapan dibenerin,barusan aman data pribadi kurang jaga kapan dibenerin,Lainnya,keamanan data pribadi kurang dijaga,test
+DRI0052,tolong driver minta dibayar cash padahal pilih gopay kecewa,driver minta bayar cash padahal pilih gopay,Driver,driver minta dibayar cash padahal pilih gopay,train
+PEM0037,"udah pembayaran double charge, minta bantuan cs tolong dibantu",udah bayar double charge minta bantu bantu,Pembayaran,"pembayaran double charge, minta bantuan cs",train
+PRO0148,"barusan syarat promo ribet banget, susah dipenuhi kapan dibenerin",barusan syarat promo ribet susah penuh kapan dibenerin,Promo,"syarat promo ribet banget, susah dipenuhi",train
+PRO0119,mohon promo cashback gak masuk ke saldo frustasi banget,promo cashback gak masuk saldo,Promo,promo cashback gak masuk ke saldo,train
+PRO0124,"barusan promo hanya untuk user baru, lama jadi gak dapat ya",barusan promo user baru lama jadi gak,Promo,"promo hanya untuk user baru, lama jadi gak dapat",train
+APL0145,"kenapa aplikasi error terus pas mau order, loading lama kapan dibenerin",aplikasi error terus pas mau order loading lama kapan dibenerin,Aplikasi,"aplikasi error terus pas mau order, loading lama",test
+PRO0101,udah promo yang diiklankan beda dengan realita dong,udah promo iklan beda realita,Promo,promo yang diiklankan beda dengan realita,val
+APL0101,aplikasi keluar sendiri tanpa alasan dong,aplikasi keluar sendiri alas,Aplikasi,aplikasi keluar sendiri tanpa alasan,train
+PRO0126,hari ini promo flash sale habis dalam hitungan detik ya,hari promo flash sale habis hitung detik,Promo,promo flash sale habis dalam hitungan detik,train
+ORD0011,lagi gak bisa order karena error lokasi tolong dibantu,gak order error lokasi bantu,Order,gak bisa order karena error lokasi,train
+ORD0005,baru aja batasan order harian gak transparan,baru aja batas order hari gak transparan,Order,batasan order harian gak transparan,test
+LAI0146,ada bug di fitur chat cs tolong dibantu,bug fitur chat bantu,Lainnya,ada bug di fitur chat cs,test
+APL0119,mohon aplikasi makan baterai banyak banget banget,aplikasi makan baterai banyak,Aplikasi,aplikasi makan baterai banyak,val
+APL0051,kenapa error 500 di aplikasi pas checkout tolong dibantu,error aplikasi pas checkout bantu,Aplikasi,error 500 di aplikasi pas checkout,train
+APL0011,mohon aplikasi keluar sendiri tanpa alasan tolong dibantu,aplikasi keluar sendiri alas bantu,Aplikasi,aplikasi keluar sendiri tanpa alasan,train
+ORD0105,baru aja order food lama banget sampai ya,baru aja order food lama,Order,order food lama banget sampai,train
+PRO0129,"hai syarat promo ribet banget, susah dipenuhi ya",syarat promo ribet susah penuh,Promo,"syarat promo ribet banget, susah dipenuhi",train
+PEM0101,udah kode promo gak terapply di pembayaran kecewa,udah kode promo gak terapply bayar,Pembayaran,kode promo gak terapply di pembayaran,train
+PRO0102,hai promo stack gak bisa digabung banget,promo stack gak gabung,Promo,promo stack gak bisa digabung,val
+ORD0026,kenapa order dibatalkan sistem tanpa alasan kapan dibenerin,order batal sistem alas kapan dibenerin,Order,order dibatalkan sistem tanpa alasan,train
+LAI0021,hari ini fitur loyalty point kurang menarik,hari fitur loyalty point kurang tarik,Lainnya,fitur loyalty point kurang menarik,train
+DRI0105,driver minta tip padahal tarif sudah sesuai aplikasi ya,driver minta tip padahal tarif sesuai aplikasi,Driver,driver minta tip padahal tarif sudah sesuai aplikasi,train
+ORD0115,"hai minimal order ga jelas, tiba-tiba naik ya",minimal order gak jelas tiba tiba naik,Order,"minimal order gak jelas, tiba-tiba naik",test
+PEM0089,hai voucher gak bisa dipakai padahal masih valid pls,voucher gak pakai padahal valid,Pembayaran,voucher gak bisa dipakai padahal masih valid,val
+DRI0001,"udah drivernya motornya rusak, banyak getar",udah driver motor rusak banyak getar,Driver,"driver motornya rusak, banyak getar",val
+LAI0089,baru aja saran untuk perbaikan sistem dong,baru aja saran baik sistem,Lainnya,saran untuk perbaikan sistem,val
+ORD0111,udah order food lama banget sampai dong,udah order food lama,Order,order food lama banget sampai,train
+DRI0080,"hai drivernya datang telat banget, lebih dari 20 menit kecewa",driver datang telat lebih menit,Driver,"driver datang telat banget, lebih dari 20 menit",val
+APL0055,hari ini versi terbaru apliksi malah banyak error pls,hari versi baru aplikasi malah banyak error,Aplikasi,versi terbaru aplikasi malah banyak error,train
+DRI0034,hari ini driver cancel orderan terus padahal udah nunggu lama dong,hari driver cancel order terus padahal udah nunggu lama,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+LAI0025,ada bug di fitur chat cs kecewa,bug fitur chat,Lainnya,ada bug di fitur chat cs,test
+ORD0058,tolong estimasi waktu order gak akurat sama sekali banget,estimasi waktu order gak akurat sama sekali,Order,estimasi waktu order gak akurat sama sekali,train
+PEM0127,hai saldo ovo gak terdeteksi di aplikasi kecewa,saldo ovo gak deteksi aplikasi,Pembayaran,saldo ovo gak terdeteksi di aplikasi,train
+ORD0004,udah gak bisa order karena error lokasi ya,udah gak order error lokasi,Order,gak bisa order karena error lokasi,train
+PEM0066,pembayaran cashless sering bermasalah pls,bayar cashless sering masalah,Pembayaran,pembayaran cashless sering bermasalah,train
+DRI0091,hari ini driver ngomel-ngomel karena macet frustasi banget,hari driver ngomel ngomel macet,Driver,driver ngomel-ngomel karena macet,train
+PEM0039,tolong tagihan lebih mahal dari yang tertera di apliksi tolong dibantu,tagih lebih mahal tera aplikasi bantu,Pembayaran,tagihan lebih mahal dari yang tertera di aplikasi,train
+ORD0114,"mohon orderan hilang di sistem, gak ada konfirmasi banget",order hilang sistem gak konfirmasi,Order,"orderan hilang di sistem, gak ada konfirmasi",train
+PEM0045,hari ini invoice gak sesuai dengan yang dibayar ya,hari invoice gak sesuai bayar,Pembayaran,invoice gak sesuai dengan yang dibayar,train
+LAI0026,kenapa ada perubahan tarif mendadak nih,ubah tarif dadak,Lainnya,ada perubahan tarif mendadak,val
+APL0091,"apliksi sering crash di hp saya, frustasi dong",aplikasi sering crash,Aplikasi,"aplikasi sering crash di hp saya, frustasi",train
+DRI0013,hai driver ngomel-ngomel karena macet,driver ngomel ngomel macet,Driver,driver ngomel-ngomel karena macet,train
+PEM0015,baru aja pembayaran dengan kartu kredit error kapan dibenerin,baru aja bayar kartu kredit error kapan dibenerin,Pembayaran,pembayaran dengan kartu kredit error,train
+PRO0000,"udah promo hanya untuk user baru, lama jadi ga dapat kecewa",udah promo user baru lama jadi gak,Promo,"promo hanya untuk user baru, lama jadi gak dapat",train
+PEM0087,tolong tagihan lebih mahal dari yang tertera di apliksi kecewa,tagih lebih mahal tera aplikasi,Pembayaran,tagihan lebih mahal dari yang tertera di aplikasi,train
+APL0123,kenapa fitur chat di apliksi sering error pls,fitur chat aplikasi sering error,Aplikasi,fitur chat di aplikasi sering error,train
+APL0016,mohon fitur promo di aplikasi gak bisa diklik ya,fitur promo aplikasi gak klik,Aplikasi,fitur promo di aplikasi gak bisa diklik,train
+LAI0090,ada perubahan tarif mendadak kecewa,ubah tarif dadak,Lainnya,ada perubahan tarif mendadak,val
+LAI0142,hari ini fitur loyalty point kurang menarik ya,hari fitur loyalty point kurang tarik,Lainnya,fitur loyalty point kurang menarik,train
+PRO0046,tolong notifikasi promo spam terus nih,notifikasi promo spam terus,Promo,notifikasi promo spam terus,train
+LAI0068,tolong pelayanan customer service kurang memuaskan kapan dibenerin,layan customer service kurang muas kapan dibenerin,Lainnya,pelayanan customer service kurang memuaskan,train
+ORD0034,mohon estimasi waktu order gak akurat sama sekali nih,estimasi waktu order gak akurat sama sekali,Order,estimasi waktu order gak akurat sama sekali,train
+LAI0130,lagi keamanan data pribadi kurang dijaga pls,aman data pribadi kurang jaga,Lainnya,keamanan data pribadi kurang dijaga,test
+ORD0054,"orderan cancel otomatis terus, ga ada drivernya banget",order cancel otomatis terus gak driver,Order,"orderan cancel otomatis terus, gak ada driver",train
+LAI0081,hai ada gangguan server sering ya,ganggu server sering,Lainnya,ada gangguan server sering,val
+APL0093,baru aja aplikasi hang saat pilih metode bayar banget,baru aja aplikasi hang pilih metode bayar,Aplikasi,aplikasi hang saat pilih metode bayar,val
+ORD0116,"tolong lama banget dapet driver, nunggu 30 menit nih",lama dapet driver nunggu menit,Order,"lama banget dapet driver, nunggu 30 menit",train
+ORD0112,hari ini status tracking order gak update frustasi bgt,hari status tracking order gak update,Order,status tracking order gak update,train
+PRO0086,hai batas pemakaian promo terlalu ketat,batas pakai promo terlalu ketat,Promo,batas pemakaian promo terlalu ketat,train
+APL0039,aplikasi force close terus saat pembayaran banget,aplikasi force close terus bayar,Aplikasi,aplikasi force close terus saat pembayaran,val
+LAI0032,kenapa saran untuk perbaikan sistem pls,saran baik sistem,Lainnya,saran untuk perbaikan sistem,val
+PRO0099,barusan diskon promo gak terapply di total bayar tolong dibantu,barusan diskon promo gak terapply total bayar bantu,Promo,diskon promo gak terapply di total bayar,test
+ORD0025,kenapa order food lama banget sampai nih,order food lama,Order,order food lama banget sampai,train
+PRO0081,udah promo gak berlaku untuk metode bayar tertentu ya,udah promo gak laku metode bayar tentu,Promo,promo gak berlaku untuk metode bayar tertentu,train
+ORD0060,status order stuck di mencari driver,status order stuck cari driver,Order,status order stuck di mencari driver,test
+DRI0058,udah driver bilang location salah terus padahal udah bener kecewa,udah driver bilang location salah terus padahal udah bener,Driver,driver bilang location salah terus padahal udah bener,train
+ORD0024,lagi order dibatalkan drivernya setelah lama nunggu banget,order batal driver lama nunggu,Order,order dibatalkan driver setelah lama nunggu,val
+ORD0110,baru aja status tracking order gak update banget,baru aja status tracking order gak update,Order,status tracking order gak update,train
+LAI0106,tlg ada iklan terlalu banyak di aplikasi kapan dibenerin,iklan terlalu banyak aplikasi kapan dibenerin,Lainnya,ada iklan terlalu banyak di aplikasi,train
+PRO0147,kode referral gak valid terus kapan dibenerin,kode referral gak valid terus kapan dibenerin,Promo,kode referral gak valid terus,train
+APL0102,apliksi lambat banget loading drivernya tolong dibantu,aplikasi lambat loading driver bantu,Aplikasi,aplikasi lambat banget loading driver,train
+DRI0021,mohon driver bilang orderan sepi jadi minta naik tarif nih,driver bilang order sepi jadi minta naik tarif,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+PEM0013,hari ini gopay saya di-hold tanpa pemberitahuan kecewa,hari gopay hold pemberitahuan,Pembayaran,gopay saya di-hold tanpa pemberitahuan,test
+ORD0009,status order stuck di mencari drivernya banget,status order stuck cari driver,Order,status order stuck di mencari driver,test
+APL0010,kenapa fitur promo di aplikasi gak bisa diklik kapan dibenerin,fitur promo aplikasi gak klik kapan dibenerin,Aplikasi,fitur promo di aplikasi gak bisa diklik,train
+APL0126,hari ini error 500 di aplikasi pas checkout frustasi banget,hari error aplikasi pas checkout,Aplikasi,error 500 di aplikasi pas checkout,train
+APL0041,"hai bug di apliksi, orderan dobel terus pls",bug aplikasi order dobel terus,Aplikasi,"bug di aplikasi, orderan dobel terus",train
+PEM0085,kenapa saldo ovo gak terdeteksi di aplikasi dong,saldo ovo gak deteksi aplikasi,Pembayaran,saldo ovo gak terdeteksi di aplikasi,train
+LAI0055,kenapa dokumentasi bantuan kurang lengkap tolong dibantu,dokumentasi bantu kurang lengkap bantu,Lainnya,dokumentasi bantuan kurang lengkap,test
+PEM0113,hari ini tagihan lebih mahal dari yang tertera di apliksi kapan dibenerin,hari tagih lebih mahal tera aplikasi kapan dibenerin,Pembayaran,tagihan lebih mahal dari yang tertera di aplikasi,train
+ORD0041,tolong order food lama banget sampai,order food lama,Order,order food lama banget sampai,train
+PEM0043,"udah refund lama banget, udah seminggu belum masuk pls",udah refund lama udah minggu masuk,Pembayaran,"refund lama banget, udah seminggu belum masuk",train
+LAI0019,kenapa pelayanan customer service kurang memuaskan tolong dibantu,layan customer service kurang muas bantu,Lainnya,pelayanan customer service kurang memuaskan,train
+PEM0008,mohon pembayaran dengan kartu kredit error pls,bayar kartu kredit error,Pembayaran,pembayaran dengan kartu kredit error,train
+PRO0061,hari ini promo stack gak bisa digabung tlg dibantu,hari promo stack gak gabung bantu,Promo,promo stack gak bisa digabung,val
+DRI0130,kenapa driver cancel orderan terus padahal udah nunggu lama pls,driver cancel order terus padahal udah nunggu lama,Driver,driver cancel orderan terus padahal udah nunggu lama,train
+PRO0063,kenapa notifikasi promo spam terus tlg dibantu,notifikasi promo spam terus bantu,Promo,notifikasi promo spam terus,train
+LAI0121,kenapa saran untuk perbaikan sistem bgt,saran baik sistem,Lainnya,saran untuk perbaikan sistem,val
+DRI0099,udah driver bilang orderan sepi jadi minta naik tarif kecewa,udah driver bilang order sepi jadi minta naik tarif,Driver,driver bilang orderan sepi jadi minta naik tarif,train
+PEM0072,baru aja pembayaran gagal terus padahal saldo cukup nih,baru aja bayar gagal terus padahal saldo cukup,Pembayaran,pembayaran gagal terus padahal saldo cukup,test
+DRI0087,"baru aja drivernya nya kasar banget, bilang-bilang aneh pas di jalan pls",baru aja driver kasar bilang bilang aneh pas jalan,Driver,"driver nya kasar banget, bilang-bilang aneh pas di jalan",test
+ORD0008,tolong sistem order sering error di jam peak,sistem order sering error jam peak,Order,sistem order sering error di jam peak,val
+PEM0030,hai biaya admin aneh muncul tiba-tiba pls,biaya admin aneh muncul tiba tiba,Pembayaran,biaya admin aneh muncul tiba-tiba,train
+APL0064,"lagi maps di aplikasi gak akurat, lokasi driver salah banget",maps aplikasi gak akurat lokasi driver salah,Aplikasi,"maps di aplikasi gak akurat, lokasi driver salah",train
+ORD0016,barusan order history hilang di apliksi ya,barusan order history hilang aplikasi,Order,order history hilang di aplikasi,train
+DRI0121,lagi driver ngomel-ngomel karena macet pls,driver ngomel ngomel macet,Driver,driver ngomel-ngomel karena macet,train
+PRO0014,hai promo cashback gak masuk ke saldo banget,promo cashback gak masuk saldo,Promo,promo cashback gak masuk ke saldo,train
+DRI0020,"tlg driver merokok di dalam mobil, bau bgt kapan dibenerin",driver rokok mobil bau kapan dibenerin,Driver,"driver merokok di dalam mobil, bau",train
+PRO0100,baru aja promo cashback gak masuk ke saldo kecewa,baru aja promo cashback gak masuk saldo,Promo,promo cashback gak masuk ke saldo,train
+DRI0071,"baru aja driver ngegas terus, bikin deg-degan",baru aja driver ngegas terus bikin deg degan,Driver,"driver ngegas terus, bikin deg-degan",train
+DRI0106,"baru aja driver nyasar terus, gak ngerti jalan sama sekali nih",baru aja driver nyasar terus gak ngerti jalan sama sekali,Driver,"driver nyasar terus, gak ngerti jalan sama sekali",test
+APL0120,barusan apliksi update malah makin lemot kecewa,barusan aplikasi update malah makin lambat,Aplikasi,aplikasi update malah makin lemot,train
+LAI0110,lagi ada iklan terlalu banyak di apliksi banget,iklan terlalu banyak aplikasi,Lainnya,ada iklan terlalu banyak di aplikasi,train
+PEM0135,"lagi saldo gopay terpotong dua kali, minta refund kecewa",saldo gopay potong kali minta refund,Pembayaran,"saldo gopay terpotong dua kali, minta refund",train
+DRI0102,tolong driver minta tip padahal tarif sudah sesuai aplikasi,driver minta tip padahal tarif sesuai aplikasi,Driver,driver minta tip padahal tarif sudah sesuai aplikasi,train

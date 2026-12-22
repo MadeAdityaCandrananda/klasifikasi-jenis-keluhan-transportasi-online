@@ -1,0 +1,41 @@
+waktu,request_id,model_version,teks_anonim,prediksi,label_koreksi,benar
+2026-12-20T05:21:34,c78256667d69,v1,gk bs bayar pake qris dr kmrn,Pembayaran,Pembayaran,True
+2026-12-20T05:21:35,a019782f50f7,v1,drvr nya gk sopan bgt pas nganter,Driver,Driver,True
+2026-12-20T05:21:35,53178cd044c1,v1,apk ny force close mulu tiap mau pesen,Lainnya,Aplikasi,False
+2026-12-20T05:21:35,857e2800bdad,v1,udh 40 mnt gk dpt driver,Driver,Order,False
+2026-12-20T05:21:35,68cae5c3fd19,v1,kode promonya gk bs dipake,Promo,Promo,True
+2026-12-20T05:21:35,70907b24904e,v1,cs ny ga bales2 chat saya,Lainnya,Lainnya,True
+2026-12-20T05:21:35,9f3b99f9ef0b,v1,pengemudi ngebut dan ugal ugalan,Pembayaran,Driver,False
+2026-12-20T05:21:35,cb1c4700cf77,v1,sopir taksinya bau rokok,Driver,Driver,True
+2026-12-20T05:21:35,de2bae1891a7,v1,aplikasinya sering error pas login,Aplikasi,Aplikasi,True
+2026-12-20T05:21:35,6c18caf91ce6,v1,orderan ny gk masuk2 ke driver,Order,Order,True
+2026-12-20T05:21:36,c033411881c6,v1,voucher diskon ongkir gk muncul,Promo,Promo,True
+2026-12-20T05:21:36,74f6fcde0967,v1,refund blm masuk udh 5 hari,Pembayaran,Pembayaran,True
+2026-12-20T05:21:36,6fd5e0292a86,v1,data saya dijual ke pihak ketiga,Order,Lainnya,False
+2026-12-20T05:21:36,b7c3e9dd2ca2,v1,pesanan makanan ga dateng2,Lainnya,Order,False
+2026-12-20T05:21:36,a77c85b7c041,v1,app lemot bgt abis update,Lainnya,Aplikasi,False
+2026-12-20T05:21:36,4b344b5a748a,v1,promo cashback gk cair2,Promo,Promo,True
+2026-12-20T05:21:36,ef6e228cb348,v1,tarif tiba2 naik tanpa info,Driver,Lainnya,False
+2026-12-20T05:21:36,e5e4bf7f4ca2,v1,byr pake kartu kredit gagal trs,Pembayaran,Pembayaran,True
+2026-12-20T05:21:36,5464513659c9,v1,ojol nya nyasar mulu,Pembayaran,Driver,False
+2026-12-20T05:21:36,cac794f94038,v1,driver minta saya bayar tunai padahal sudah pakai gopay,Driver,Driver,True
+2026-12-20T05:21:54,26553743a7d8,v2,gk bs bayar pake qris dr kmrn,Pembayaran,Pembayaran,True
+2026-12-20T05:21:54,deffa535a67c,v2,drvr nya gk sopan bgt pas nganter,Driver,Driver,True
+2026-12-20T05:21:54,5cd47a0f948d,v2,apk ny force close mulu tiap mau pesen,Aplikasi,Aplikasi,True
+2026-12-20T05:21:54,e9dd4ea03026,v2,udh 40 mnt gk dpt driver,Order,Order,True
+2026-12-20T05:21:55,7dec0fbf0207,v2,kode promonya gk bs dipake,Promo,Promo,True
+2026-12-20T05:21:55,a44846031e0c,v2,cs ny ga bales2 chat saya,Promo,Lainnya,False
+2026-12-20T05:21:55,d1f32edef19f,v2,pengemudi ngebut dan ugal ugalan,Driver,Driver,True
+2026-12-20T05:21:55,2f402ddea59e,v2,sopir taksinya bau rokok,Driver,Driver,True
+2026-12-20T05:21:55,46718be235d0,v2,aplikasinya sering error pas login,Aplikasi,Aplikasi,True
+2026-12-20T05:21:55,3b7592f438a3,v2,orderan ny gk masuk2 ke driver,Order,Order,True
+2026-12-20T05:21:55,a3246809cc7b,v2,voucher diskon ongkir gk muncul,Promo,Promo,True
+2026-12-20T05:21:55,415cdae06842,v2,refund blm masuk udh 5 hari,Pembayaran,Pembayaran,True
+2026-12-20T05:21:55,9663e58cb2ac,v2,data saya dijual ke pihak ketiga,Lainnya,Lainnya,True
+2026-12-20T05:21:55,36c2e007a6a1,v2,pesanan makanan ga dateng2,Order,Order,True
+2026-12-20T05:21:55,b33078165a02,v2,app lemot bgt abis update,Aplikasi,Aplikasi,True
+2026-12-20T05:21:55,e5f308d261dc,v2,promo cashback gk cair2,Promo,Promo,True
+2026-12-20T05:21:55,4faeabc2a44a,v2,tarif tiba2 naik tanpa info,Lainnya,Lainnya,True
+2026-12-20T05:21:55,330b7d0b4ff2,v2,byr pake kartu kredit gagal trs,Pembayaran,Pembayaran,True
+2026-12-20T05:21:55,b236f85a9b19,v2,ojol nya nyasar mulu,Driver,Driver,True
+2026-12-20T05:21:55,5c0411866f75,v2,driver minta saya bayar tunai padahal sudah pakai gopay,Driver,Driver,True

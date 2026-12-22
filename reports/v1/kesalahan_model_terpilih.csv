@@ -1,0 +1,64 @@
+set,teks_asli,label_benar,prediksi,conf_prediksi,kandidat_ke2,conf_ke2,teks_clean
+test_heldout,tolong gopay saya di-hold tanpa pemberitahuan tolong dibantu,Pembayaran,Promo,0.396,Pembayaran,0.191,gopay hold pemberitahuan bantu
+test_heldout,"barusan minimal order gak jelas, tiba-tiba naik kapan dibenerin",Order,Pembayaran,0.218,Order,0.211,barusan minimal order gak jelas tiba tiba naik kapan dibenerin
+test_heldout,"hari ini notifikasi order gak masuk, ketinggalan kecewa",Aplikasi,Order,0.354,Promo,0.343,hari notifikasi order gak masuk tinggal
+test_heldout,mohon gopay saya di-hold tanpa pemberitahuan,Pembayaran,Promo,0.433,Pembayaran,0.159,gopay hold pemberitahuan
+test_heldout,"tolong notifikasi order ga masuk, ketinggalan dong",Aplikasi,Order,0.364,Promo,0.297,notifikasi order masuk tinggal
+test_heldout,"barusan minimal order gak jelas, tiba-tiba naik kapan dibenerin",Order,Pembayaran,0.218,Order,0.211,barusan minimal order gak jelas tiba tiba naik kapan dibenerin
+test_heldout,hai gopay saya di-hold tanpa pemberitahuan kecewa,Pembayaran,Promo,0.433,Pembayaran,0.159,gopay hold pemberitahuan
+test_heldout,mohon diskon promo ga terapply di total bayar tolong dibantu,Promo,Pembayaran,0.535,Promo,0.314,diskon promo terapply total bayar bantu
+test_heldout,kenapa diskon promo gak terapply di total bayar pls,Promo,Pembayaran,0.474,Promo,0.389,diskon promo gak terapply total bayar
+test_heldout,"udah notifikasi order gak masuk, ketinggalan frustasi banget",Aplikasi,Order,0.363,Promo,0.301,udah notifikasi order gak masuk tinggal
+test_heldout,"barusan minimal order ga jelas, tiba-tiba naik banget",Order,Pembayaran,0.228,Driver,0.21,barusan minimal order jelas tiba tiba naik
+test_heldout,hari ini diskon promo ga terapply di total bayar tolong dibantu,Promo,Pembayaran,0.486,Promo,0.349,hari diskon promo terapply total bayar bantu
+test_heldout,hari ini gopay saya di-hold tanpa pemberitahuan nih,Pembayaran,Promo,0.449,Pembayaran,0.144,hari gopay hold pemberitahuan
+test_heldout,hai diskon promo ga terapply di total bayar,Promo,Pembayaran,0.496,Promo,0.355,diskon promo terapply total bayar
+test_heldout,udah gopay saya di-hold tanpa pemberitahuan dong,Pembayaran,Promo,0.396,Pembayaran,0.174,udah gopay hold pemberitahuan
+test_heldout,kenapa diskon promo gak terapply di total bayar tolong dibantu,Promo,Pembayaran,0.514,Promo,0.345,diskon promo gak terapply total bayar bantu
+test_heldout,"barusan notifikasi order ga masuk, ketinggalan kapan dibenerin",Aplikasi,Order,0.311,Promo,0.271,barusan notifikasi order masuk tinggal kapan dibenerin
+test_heldout,kenapa diskon promo gak terapply di total bayar banget,Promo,Pembayaran,0.474,Promo,0.389,diskon promo gak terapply total bayar
+test_heldout,"baru aja notifikasi order gak masuk, ketinggalan kapan dibenerin",Aplikasi,Order,0.305,Promo,0.299,baru aja notifikasi order gak masuk tinggal kapan dibenerin
+test_heldout,"kenapa notifikasi order gak masuk, ketinggalan",Aplikasi,Order,0.38,Promo,0.318,notifikasi order gak masuk tinggal
+test_heldout,"kenapa notifikasi order gak masuk, ketinggalan kecewa",Aplikasi,Order,0.38,Promo,0.318,notifikasi order gak masuk tinggal
+test_heldout,"hari ini minimal order ga jelas, tiba-tiba naik ya",Order,Driver,0.237,Pembayaran,0.211,hari minimal order jelas tiba tiba naik
+test_heldout,"minimal order ga jelas, tiba-tiba naik frustasi banget",Order,Pembayaran,0.231,Driver,0.225,minimal order jelas tiba tiba naik
+test_heldout,hari ini gopay saya di-hold tanpa pemberitahuan dong,Pembayaran,Promo,0.449,Pembayaran,0.144,hari gopay hold pemberitahuan
+test_heldout,"hai notifikasi order ga masuk, ketinggalan kapan dibenerin",Aplikasi,Order,0.313,Promo,0.272,notifikasi order masuk tinggal kapan dibenerin
+test_heldout,"hai minimal order ga jelas, tiba-tiba naik ya",Order,Pembayaran,0.231,Driver,0.225,minimal order jelas tiba tiba naik
+test_heldout,barusan diskon promo gak terapply di total bayar tolong dibantu,Promo,Pembayaran,0.486,Promo,0.354,barusan diskon promo gak terapply total bayar bantu
+test_heldout,hari ini gopay saya di-hold tanpa pemberitahuan kecewa,Pembayaran,Promo,0.449,Pembayaran,0.144,hari gopay hold pemberitahuan
+data_uji_baru,driver memaksa saya bayar lebih karena katanya jalannya jauh,Driver,Pembayaran,0.706,Driver,0.158,driver paksa bayar lebih kata jalan jauh
+data_uji_baru,"sopir mobilnya ketiduran pas lampu merah, saya takut",Driver,Lainnya,0.299,Driver,0.253,sopir mobil tidur pas lampu merah takut
+data_uji_baru,mobil yang datang beda plat nomor dengan yang di aplikasi,Driver,Aplikasi,0.476,Order,0.159,mobil datang beda plat nomor aplikasi
+data_uji_baru,tombol pesan tidak bisa ditekan sama sekali,Aplikasi,Order,0.285,Pembayaran,0.239,tombol pesan tekan sama sekali
+data_uji_baru,"peta tidak muncul, cuma abu-abu doang",Aplikasi,Promo,0.357,Pembayaran,0.237,peta muncul cuma abu abu doang
+data_uji_baru,kode otp tidak pernah masuk jadi gagal masuk akun,Aplikasi,Promo,0.291,Pembayaran,0.224,kode otp pernah masuk jadi gagal masuk akun
+data_uji_baru,app sering not responding kalau dibuka lama,Aplikasi,Lainnya,0.275,Pembayaran,0.226,app sering not responding kalau buka lama
+data_uji_baru,"tulisan di menu ketumpuk, tampilannya kacau",Aplikasi,Lainnya,0.192,Promo,0.187,tulis menu tumpuk tampil kacau
+data_uji_baru,fitur chat dengan driver tidak bisa kirim pesan,Aplikasi,Driver,0.326,Lainnya,0.28,fitur chat driver kirim pesan
+data_uji_baru,muncul pesan error koneksi padahal internet lancar,Aplikasi,Order,0.283,Promo,0.209,muncul pesan error koneksi padahal internet lancar
+data_uji_baru,mode gelap bikin teks tidak kelihatan,Aplikasi,Lainnya,0.287,Driver,0.214,mode gelap bikin teks lihat
+data_uji_baru,pengembalian dana belum diterima sampai sekarang,Pembayaran,Lainnya,0.257,Order,0.201,kembali dana terima sekarang
+data_uji_baru,sudah setengah jam tidak dapat driver juga,Order,Driver,0.419,Order,0.274,tengah jam driver
+data_uji_baru,pesanan makanan saya tidak kunjung diantar,Order,Lainnya,0.277,Pembayaran,0.2,pesan makan kunjung antar
+data_uji_baru,pesanan tiba-tiba hilang dari daftar,Order,Pembayaran,0.356,Driver,0.181,pesan tiba tiba hilang daftar
+data_uji_baru,statusnya masih mencari pengemudi terus,Order,Promo,0.252,Order,0.205,status cari kemudi terus
+data_uji_baru,waktu tiba yang diperkirakan meleset jauh,Order,Pembayaran,0.295,Lainnya,0.214,waktu tiba kira meleset jauh
+data_uji_baru,tidak bisa pesan untuk orang lain,Order,Lainnya,0.376,Order,0.206,pesan orang
+data_uji_baru,dapat dua driver sekaligus untuk satu pesanan,Order,Driver,0.352,Order,0.284,driver sekaligus satu pesan
+data_uji_baru,pesanan dibatalkan padahal driver sudah dekat,Order,Driver,0.706,Order,0.141,pesan batal padahal driver dekat
+data_uji_baru,ganti titik jemput tidak bisa setelah pesan,Order,Promo,0.245,Lainnya,0.23,ganti titik jemput pesan
+data_uji_baru,potongan harga tidak muncul saat checkout,Promo,Pembayaran,0.376,Promo,0.251,potong harga muncul checkout
+data_uji_baru,diskon yang dijanjikan di iklan beda dengan di aplikasi,Promo,Lainnya,0.454,Aplikasi,0.181,diskon janji iklan beda aplikasi
+data_uji_baru,potongan 30 persen tidak masuk ke total harga,Promo,Pembayaran,0.422,Promo,0.18,potong persen masuk total harga
+data_uji_baru,data pribadi saya bocor dan dipakai orang lain,Lainnya,Promo,0.259,Driver,0.197,data pribadi bocor pakai orang
+data_uji_baru,tarif naik tiba-tiba tanpa pengumuman,Lainnya,Driver,0.326,Pembayaran,0.307,tarif naik tiba tiba umum
+data_uji_baru,laporan saya diabaikan berhari-hari,Lainnya,Promo,0.22,Lainnya,0.213,lapor abai hari hari
+data_uji_baru,nomor telepon saya disebar ke pihak lain,Lainnya,Promo,0.262,Pembayaran,0.23,nomor telepon sebar pihak
+data_uji_baru,cs cuma membalas dengan template otomatis,Lainnya,Order,0.357,Lainnya,0.187,cuma balas template otomatis
+slang_check,sopirnya gk tau jln muter2 mulu,Driver,Lainnya,0.229,Promo,0.213,sopir tau jln muter mulu
+slang_check,apk ny ngehang trs pas dibuka,Aplikasi,Driver,0.192,Lainnya,0.186,apk ngehang trs pas buka
+slang_check,app gk bs dibuka abis update,Aplikasi,Lainnya,0.28,Order,0.188,app buka abis update
+slang_check,udh sejam gk dpt driver,Order,Driver,0.439,Order,0.301,udh jam dpt driver
+slang_check,pesanan gk nyampe2 udh 1 jam,Order,Lainnya,0.269,Order,0.205,pesan nyampe udh jam
+slang_check,data pribadi gw disebar2,Lainnya,Promo,0.221,Lainnya,0.205,data pribadi sebar

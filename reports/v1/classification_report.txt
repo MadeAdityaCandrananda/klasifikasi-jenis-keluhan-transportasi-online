@@ -1,0 +1,42 @@
+===== v1 | test_heldout =====
+              precision    recall  f1-score   support
+
+    Aplikasi     1.0000    0.4667    0.6364        15
+      Driver     0.9545    1.0000    0.9767        21
+     Lainnya     1.0000    1.0000    1.0000        22
+       Order     0.6000    0.6667    0.6316        18
+  Pembayaran     0.5000    0.6316    0.5581        19
+       Promo     0.7083    0.7083    0.7083        24
+
+    accuracy                         0.7647       119
+   macro avg     0.7938    0.7455    0.7519       119
+weighted avg     0.7928    0.7647    0.7650       119
+
+===== v1 | data_uji_baru =====
+              precision    recall  f1-score   support
+
+    Aplikasi     0.8750    0.4667    0.6087        15
+      Driver     0.7059    0.8000    0.7500        15
+     Lainnya     0.5556    0.6667    0.6061        15
+       Order     0.6667    0.4000    0.5000        15
+  Pembayaran     0.7368    0.9333    0.8235        15
+       Promo     0.6316    0.8000    0.7059        15
+
+    accuracy                         0.6778        90
+   macro avg     0.6953    0.6778    0.6657        90
+weighted avg     0.6953    0.6778    0.6657        90
+
+===== v1 | slang_check =====
+              precision    recall  f1-score   support
+
+    Aplikasi     1.0000    0.3333    0.5000         3
+      Driver     0.5000    0.6667    0.5714         3
+     Lainnya     0.4000    0.6667    0.5000         3
+       Order     1.0000    0.3333    0.5000         3
+  Pembayaran     1.0000    1.0000    1.0000         3
+       Promo     0.7500    1.0000    0.8571         3
+
+    accuracy                         0.6667        18
+   macro avg     0.7750    0.6667    0.6548        18
+weighted avg     0.7750    0.6667    0.6548        18
+

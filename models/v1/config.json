@@ -1,0 +1,138 @@
+{
+  "model_version": "v1",
+  "created_utc": "2026-12-20T05:21:33+00:00",
+  "seed": 42,
+  "task": "klasifikasi multi-kelas jenis keluhan transportasi online (6 kelas)",
+  "selected": {
+    "fitur": "F_char_wb25",
+    "tfidf_params": {
+      "analyzer": "char_wb",
+      "ngram_range": [
+        2,
+        5
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "sublinear_tf": true
+    },
+    "model": "LogisticRegression",
+    "params": {
+      "C": 1.0
+    },
+    "val_macro_f1": 0.534
+  },
+  "selection_rule": "macro-F1 tertinggi pada validation (test tidak dipakai untuk memilih)",
+  "test_macro_f1": {
+    "test_heldout": 0.7519,
+    "data_uji_baru": 0.6657,
+    "slang_check": 0.6548
+  },
+  "low_confidence_threshold": 0.45,
+  "train_size": 655,
+  "feedback_rows_added": 0,
+  "data_md5": {
+    "raw": "d82f73c29582845fee226c2a16c23296",
+    "data_uji_baru": "8e7f2a36461e461dc44335412028de1a"
+  },
+  "split_info": {
+    "seed": 42,
+    "method": "group split per label: 14/3/3 kalimat dasar (train/val/test)",
+    "sizes": {
+      "train": 655,
+      "val": 126,
+      "test": 119
+    },
+    "label_counts": {
+      "train": {
+        "Aplikasi": 117,
+        "Promo": 113,
+        "Pembayaran": 112,
+        "Driver": 108,
+        "Order": 106,
+        "Lainnya": 99
+      },
+      "val": {
+        "Lainnya": 29,
+        "Order": 26,
+        "Driver": 21,
+        "Pembayaran": 19,
+        "Aplikasi": 18,
+        "Promo": 13
+      },
+      "test": {
+        "Promo": 24,
+        "Lainnya": 22,
+        "Driver": 21,
+        "Pembayaran": 19,
+        "Order": 18,
+        "Aplikasi": 15
+      }
+    },
+    "groups_shared_train_val": 0,
+    "groups_shared_train_test": 0,
+    "groups_shared_val_test": 0,
+    "uts_random_split_leakage": {
+      "uts_test_rows": 135,
+      "uts_test_rows_whose_base_sentence_in_train": 1.0,
+      "uts_test_rows_exact_duplicate_in_train": 0.037
+    }
+  },
+  "data_quality": {
+    "n_rows": 900,
+    "missing_per_column": {
+      "id": 0,
+      "teks": 0,
+      "label": 0,
+      "rating": 0,
+      "aplikasi": 0,
+      "tanggal": 0,
+      "panjang_karakter": 0,
+      "group": 0
+    },
+    "exact_duplicate_texts": 24,
+    "near_duplicate_groups": 120,
+    "rows_per_group_min_median_max": [
+      2,
+      7.0,
+      14
+    ],
+    "label_distribution": {
+      "Driver": 150,
+      "Lainnya": 150,
+      "Aplikasi": 150,
+      "Order": 150,
+      "Promo": 150,
+      "Pembayaran": 150
+    },
+    "groups_per_label": {
+      "Aplikasi": 20,
+      "Driver": 20,
+      "Lainnya": 20,
+      "Order": 20,
+      "Pembayaran": 20,
+      "Promo": 20
+    },
+    "text_length_chars": {
+      "count": 900.0,
+      "mean": 51.6,
+      "std": 9.4,
+      "min": 27.0,
+      "25%": 44.0,
+      "50%": 51.0,
+      "75%": 58.0,
+      "max": 82.0
+    },
+    "privacy_email_found": 0,
+    "privacy_phone_found": 0,
+    "privacy_note": "Kolom id/aplikasi/tanggal tidak dipakai sebagai fitur; teks tidak memuat nama/email/nomor HP.",
+    "empty_after_preprocessing": 0
+  },
+  "libraries": {
+    "python": "3.13.18",
+    "scikit-learn": "1.10.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0"
+  },
+  "runtime_seconds": 13.5
+}

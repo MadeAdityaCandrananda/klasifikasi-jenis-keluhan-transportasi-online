@@ -1,0 +1,7 @@
+,macro_f1,macro_f1,accuracy,accuracy
+model,v1,v2,v1,v2
+set,,,,
+data_uji_baru,0.6657,0.7525,0.6778,0.7556
+sesi_demo_umpan_balik*,,,0.6,0.95
+slang_check,0.6548,0.8917,0.6667,0.8889
+test_heldout,0.7519,0.7474,0.7647,0.7647

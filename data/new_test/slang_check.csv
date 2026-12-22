@@ -1,0 +1,19 @@
+id,teks,label
+SC01,drvr ny ngebut2 gk ati2,Driver
+SC02,abang ojol nya ngomel trs smp tujuan,Driver
+SC03,sopirnya gk tau jln muter2 mulu,Driver
+SC04,apk ny ngehang trs pas dibuka,Aplikasi
+SC05,app gk bs dibuka abis update,Aplikasi
+SC06,aplikasinya lelet bgt loading ny lama,Aplikasi
+SC07,saldo kepotong 2x tp blm dibalikin,Pembayaran
+SC08,gk bs byr pke gopay dr td,Pembayaran
+SC09,refund ny blm masuk udh seminggu,Pembayaran
+SC10,udh sejam gk dpt driver,Order
+SC11,orderan ny ilang gk ada kabar,Order
+SC12,pesanan gk nyampe2 udh 1 jam,Order
+SC13,vocer ny gk bs dipake pdhl msh berlaku,Promo
+SC14,diskon ny gk masuk pas checkout,Promo
+SC15,cb promo blm cair smp skrg,Promo
+SC16,cs ny gk bales2 dr kmrn,Lainnya
+SC17,data pribadi gw disebar2,Lainnya
+SC18,iklan nya kebanyakan ganggu bgt,Lainnya
